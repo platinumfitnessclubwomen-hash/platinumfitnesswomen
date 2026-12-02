@@ -58,12 +58,7 @@ const branches = [
     slug: 'malakpet',
     short: 'Malakpet',
     initials: 'M',
-    img: {
-      hero: 'assets/img/src/w-power.jpg',
-      story: 'assets/img/src/w-weights.jpg',
-      work: ['w-latpull', 'w-class1', 'w-incl', 'w-senior1'],
-      gallery: ['w-trainer', 'w-class1', 'w-senior2']
-    },
+    img: { hero: 'assets/img/src/w-power.jpg', story: 'assets/img/src/w-weights.jpg', work: ['w-latpull', 'w-class1', 'w-incl', 'w-senior1'], gallery: ['w-trainer', 'w-class1', 'w-senior2'] },
     title: "Women's Gym in Malakpet, Hyderabad | Platinum Fitness Club",
     meta: 'Women-only gym in Malakpet, Hyderabad. 4.7 from 307 Google reviews, 500+ members. Clinical training, female trainers, free trial.',
     rating: '4.7',
@@ -130,12 +125,7 @@ const branches = [
     slug: 'attapur',
     short: 'Attapur',
     initials: 'A',
-    img: {
-      hero: 'assets/img/src/w-group.jpg',
-      story: 'assets/img/src/w-trainer.jpg',
-      work: ['w-lift', 'w-class2', 'w-group', 'w-trainer2'],
-      gallery: ['w-class2', 'w-group', 'w-trainer2']
-    },
+    img: { hero: 'assets/img/src/w-group.jpg', story: 'assets/img/src/w-trainer.jpg', work: ['w-lift', 'w-class2', 'w-group', 'w-trainer2'], gallery: ['w-class2', 'w-group', 'w-trainer2'] },
     title: "Women's Gym in Attapur, Hyderabad | Platinum Fitness Club",
     meta: 'Women-only gym in Attapur, Hyderabad. 4.9 from 666 Google reviews, 500+ members. EMS, Pilates, clinical training, free trial.',
     rating: '4.9',
@@ -202,12 +192,7 @@ const branches = [
     slug: 'saidabad',
     short: 'Saidabad',
     initials: 'S',
-    img: {
-      hero: 'assets/img/src/w-cardio.jpg',
-      story: 'assets/img/src/w-bike.jpg',
-      work: ['w-weights', 'w-cardio', 'w-latpull', 'w-bike'],
-      gallery: ['w-cardio', 'w-bike', 'w-incl']
-    },
+    img: { hero: 'assets/img/src/w-cardio.jpg', story: 'assets/img/src/w-bike.jpg', work: ['w-weights', 'w-cardio', 'w-latpull', 'w-bike'], gallery: ['w-cardio', 'w-bike', 'w-incl'] },
     title: "Women's Gym in Saidabad, Hyderabad | Neo Platinum Fitness",
     meta: 'Women-only gym in Saidabad, Hyderabad. 5.0 from 40 Google reviews, 500+ members. Gym-only floor, female trainers, free trial.',
     rating: '5.0',
@@ -251,6 +236,14 @@ const branches = [
       { title: 'Mobility & stretching', desc: 'One-to-one mobility and stretching work for posture, joints and the kind of calm a busy week takes away.', tags: ['1:1', 'Mobility'] },
       { title: 'Cardio & conditioning', desc: 'Treadmills, cross trainers and cycles for heart health and stamina, with a trainer on hand to set the pace.', tags: ['Cardio', 'All ages'] }
     ],
+    offer: {
+      tag: 'Saidabad · limited seats',
+      timerLabel: 'Saidabad offer resets at midnight',
+      plans: [
+        { name: '6 + 1 months', price: '₹10,000/-', total: '7 months · personal training focused', detail: 'Saidabad personal training plan for six months plus one month free. Trainer-led strength, cardio and mobility at the Saidabad branch. Limited seats.' },
+        { name: '3 + 1 months', price: '₹7,500/-', total: '4 months · personal training focused', detail: 'Saidabad personal training plan for three months plus one month free. Trainer-led strength, cardio and mobility at the Saidabad branch. Limited seats.' }
+      ]
+    },
     quotes: [
       { text: 'Excellent gym with top-notch equipment and very flexible timings! The machines are all well-maintained and modern, perfect for both beginners and pros. Trainers are supportive and the atmosphere is very motivating.', who: 'Hena marryam', rating: 5 },
       { text: 'Feeling so delighted and healthy after joining here — from equipment to ambience everything is modern, the trainers and staff are also so knowledgeable and approachable. I definitely recommend to everyone.', who: 'porika shilpa', rating: 5 },
@@ -280,7 +273,7 @@ const enquiryModal = () => `
     <button class="enquiry__close" type="button" data-enquiry-close aria-label="Close enquiry form">&times;</button>
     <div class="enquiry__head">
       <img class="enquiry__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="180" height="46">
-      <p class="eyebrow">Women-only · Hyderabad</p>
+      <p class="eyebrow">Women-only &middot; Hyderabad</p>
       <h2 class="display-m" id="enquiry-title">Start with a <em class="serif-italic">conversation.</em></h2>
       <p id="enquiry-desc">Tell us what you're looking for. Your answers open in WhatsApp, ready to send to ${WA_DISPLAY}.</p>
     </div>
@@ -300,9 +293,9 @@ const enquiryModal = () => `
       <label>
         <span>I'm interested in</span>
         <select name="interest">
-          <option>Free trial &amp; body assessment</option>
+          <option>Free trial & body assessment</option>
           <option>Membership / 3 months + 1 free</option>
-          <option>Strength &amp; conditioning</option>
+          <option>Strength & conditioning</option>
           <option>PCOS, thyroid or hormonal training</option>
           <option>Pilates, yoga or classes at Malakpet / Attapur</option>
           <option>Personal training</option>
@@ -311,13 +304,13 @@ const enquiryModal = () => `
       </label>
       <label>
         <span>Anything else?</span>
-        <textarea name="message" rows="3" placeholder="Your goals, age group, health considerations…"></textarea>
+        <textarea name="message" rows="3" placeholder="Your goals, age group, health considerations&hellip;"></textarea>
       </label>
       <button class="btn btn--teal enquiry__submit" type="submit">
         Continue to WhatsApp
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
       </button>
-      <a class="enquiry__fallback" id="enquiry-fallback" href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp only · ${WA_DISPLAY} ↗</a>
+      <a class="enquiry__fallback" id="enquiry-fallback" href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp only &middot; ${WA_DISPLAY} &rarr;</a>
     </form>
   </div>
 </div>`;
@@ -328,703 +321,366 @@ const openingScene = () => `
     <img class="opening__logo" src="assets/img/src/logo-web.png" alt="" width="420" height="190">
     <span class="opening__label">Platinum Fitness Club</span>
   </div>
-  <div class="opening__side opening__side--cream">
-    <img class="opening__logo" src="assets/img/src/stronger-every-day.png" alt="" width="420" height="241">
-    <span class="opening__label">Stronger Every Day</span>
+  <div class="opening__side opening__side--light">
+    <img class="opening__logo" src="assets/img/src/logo-plain.png" alt="" width="420" height="190">
+    <span class="opening__label">Women Exclusive</span>
   </div>
-  <div class="opening__rule" aria-hidden="true"></div>
-  <button class="opening__skip" type="button">Skip intro</button>
 </div>`;
 
 const headerNumbers = () => `
-<div class="header__numbers">
-  <div class="wrap header__numbers-inner">
-    <span class="header__numbers-label">Call us</span>
-    <a href="tel:+919281022896"><span>Malakpet</span>092810 22896</a>
-    <a href="tel:+919849340257"><span>Attapur</span>098493 40257</a>
-    <a href="tel:+919281022891"><span>Saidabad</span>092810 22891</a>
-    <a href="https://wa.me/${WA}" target="_blank" rel="noopener"><span>WhatsApp</span>98493 40257</a>
-  </div>
+<div class="header__numbers" aria-label="Branch phone numbers">
+  <div class="header__num"><span>${ico.phone}</span><span>Malakpet</span><a href="tel:+919281022896">092810 22896</a></div>
+  <div class="header__num"><span>${ico.phone}</span><span>Attapur</span><a href="tel:+919849340257">098493 40257</a></div>
+  <div class="header__num"><span>${ico.phone}</span><span>Saidabad</span><a href="tel:+919281022891">092810 22891</a></div>
+  <div class="header__num header__num--wa"><span>${ico.phone}</span><span>WhatsApp</span><a href="https://wa.me/${WA}" target="_blank" rel="noopener">98493 40257</a></div>
 </div>`;
 
-const header = (branch) => `
-<a class="skip" href="#main">Skip to content</a>
-<header class="header header--over-hero" id="site-header">
+const header = (b) => `
+<header class="header" role="banner">
   ${headerNumbers()}
-  <div class="wrap header__inner">
-    <a class="brand" href="index.html" aria-label="Platinum Fitness Club Women Exclusive — home">
-      <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
-      <span class="brand__divider" aria-hidden="true"></span>
-      <img class="brand__logo brand__logo--second" src="assets/img/src/stronger-every-day.png" alt="Stronger Every Day" width="150" height="86">
+  <div class="header__row">
+    <a class="header__brand" href="${b.slug === 'malakpet' ? '' : '../'}index.html" aria-label="Platinum Fitness Club — Women Exclusive">
+      <img src="assets/img/src/logo-web.png" alt="" width="180" height="46">
     </a>
-    <nav class="nav" aria-label="Primary">
-      <a class="nav__link" href="index.html">Home</a>
-      <a class="nav__link" href="malakpet.html"${branch.slug === 'malakpet' ? ' aria-current="page"' : ''}>Malakpet</a>
-      <a class="nav__link" href="attapur.html"${branch.slug === 'attapur' ? ' aria-current="page"' : ''}>Attapur</a>
-      <a class="nav__link" href="saidabad.html"${branch.slug === 'saidabad' ? ' aria-current="page"' : ''}>Saidabad</a>
-      <a class="nav__link" href="index.html#membership">Membership</a>
-      <a class="nav__link" href="index.html#faq">FAQ</a>
+    <nav class="header__nav" aria-label="Main navigation">
+      <a href="${b.slug === 'malakpet' ? '' : '../'}index.html">Home</a>
+      <a href="${b.slug === 'malakpet' ? '' : '../'}malakpet.html">Malakpet</a>
+      <a href="${b.slug === 'attapur' ? '' : '../'}attapur.html">Attapur</a>
+      <a href="${b.slug === 'saidabad' ? '' : '../'}saidabad.html">Saidabad</a>
+      <a href="${b.slug === 'malakpet' ? '' : '../'}#enquiry" class="header__cta">Enquire</a>
     </nav>
-    <div class="header__cta">
-      <a class="header__phone" href="tel:${branch.phoneRaw}">
-        ${ico.phone}
-        ${branch.phoneDisplay}
-      </a>
-      <button class="btn btn--ghost btn--sm js-enquire" type="button">Enquire</button>
-      <button class="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
+  </div>
+</header>`;
+
+const footer = (b) => `
+<footer class="footer" role="contentinfo">
+  <div class="footer__grid">
+    <div>
+      <img src="assets/img/src/logo-web.png" alt="" width="180" height="46">
+      <p class="footer__tag">Women-only fitness. Clinically informed training. Hyderabad.</p>
     </div>
-  </div>
-</header>
-
-<div class="drawer" id="drawer" aria-hidden="true">
-  <nav class="drawer__nav" aria-label="Mobile">
-    <a class="drawer__link" href="index.html"><span>01</span>Home</a>
-    <a class="drawer__link" href="malakpet.html"><span>02</span>Malakpet</a>
-    <a class="drawer__link" href="attapur.html"><span>03</span>Attapur</a>
-    <a class="drawer__link" href="saidabad.html"><span>04</span>Saidabad</a>
-    <a class="drawer__link" href="index.html#membership"><span>05</span>Membership</a>
-  </nav>
-  <div class="drawer__brand">
-    <img class="brand__logo" src="assets/img/src/logo-web.png" alt="" width="190" height="48">
-  </div>
-  <div class="drawer__foot">
-    <p class="micro" style="color:var(--muted-light)">${branch.short} · Women-only</p>
-    <a class="drawer__phone" href="tel:${branch.phoneRaw}">${branch.phoneDisplay}</a>
-  </div>
-</div>`;
-
-const footer = (branch) => `
-<footer class="footer">
-  <div class="wrap">
-    <div class="footer__grid">
-      <div class="footer__brand">
-        <a class="brand" href="index.html" aria-label="Platinum Fitness Club Women Exclusive — home">
-          <img class="brand__logo brand__logo--footer" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
-        </a>
-        <p class="footer__blurb">A women-only fitness club in Hyderabad. Three branches, female trainers, and programmes built around real women's bodies and schedules.</p>
-        <div class="footer__social">
-          <a href="https://wa.me/${branch.wa}" target="_blank" rel="noopener" aria-label="WhatsApp ${branch.short}">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5 0a6.5 6.5 0 0 1-1.9-1.2 7.2 7.2 0 0 1-1.3-1.7c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.5c0-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4 5.3 5.3 0 0 0 3.2.6 2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .2-1.3c-.1-.1-.2-.2-.4-.3Z"/></svg>
-          </a>
-          <a href="${SOCIAL.facebook}" target="_blank" rel="noopener" aria-label="Platinum Fitness Club on Facebook">${socialIcons.facebook}</a>
-          <a href="${SOCIAL.instagram}" target="_blank" rel="noopener" aria-label="Platinum Fitness Club on Instagram">${socialIcons.instagram}</a>
-          <a href="https://www.google.com/maps/search/${encodeURIComponent('Platinum Fitness Club Women Exclusive ' + branch.short + ' Hyderabad')}" target="_blank" rel="noopener" aria-label="Google reviews for ${branch.short}">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="m12 2 3 6.6 7 .9-5.2 4.9 1.4 7L12 18l-6.2 3.4 1.4-7L2 9.5l7-.9Z"/></svg>
-          </a>
-          <a href="tel:${branch.phoneRaw}" aria-label="Call ${branch.short}">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 3.5 9 8l-2 1.6a12.5 12.5 0 0 0 6.9 6.9L15.5 14l4.5 2.4v3.1a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3.5 5.7a2 2 0 0 1 2-2.2h1.1Z"/></svg>
-          </a>
-        </div>
-      </div>
-      <div>
-        <div class="footer__h">Our Branches</div>
-        <div class="footer__list">
-          <a href="malakpet.html">Malakpet</a>
-          <a href="attapur.html">Attapur</a>
-          <a href="saidabad.html">Saidabad</a>
-        </div>
-      </div>
-      <div>
-        <div class="footer__h">The club</div>
-        <div class="footer__list">
-          <a href="index.html#programmes">Programmes</a>
-          <a href="index.html#membership">Membership</a>
-          <a href="index.html#reviews">Reviews</a>
-          <a href="index.html#faq">FAQ</a>
-        </div>${socialLinks}
-      </div>
-      <div>
-        <div class="footer__h">${branch.short} branch</div>
-        <div class="footer__list">
-          <span>${branch.addressShort}</span>
-          <a href="tel:${branch.phoneRaw}">${branch.phoneDisplay}</a>
-          <span>Mon–Sat · ${branch.open.replace(':', '.')} – ${branch.closeLabel}<br>Sunday closed</span>
-        </div>
+    <nav class="footer__nav" aria-label="Footer navigation">
+      <div class="footer__h">Our Branches</div>
+      <ul class="footer__list">
+        <li><a href="${b.slug === 'malakpet' ? '' : '../'}malakpet.html">Malakpet</a></li>
+        <li><a href="${b.slug === 'attapur' ? '' : '../'}attapur.html">Attapur</a></li>
+        <li><a href="${b.slug === 'saidabad' ? '' : '../'}saidabad.html">Saidabad</a></li>
+      </ul>
+    </nav>
+    <div>
+      <div class="footer__h">Contact</div>
+      <div class="footer__list">
+        <a href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp &middot; ${WA_DISPLAY}</a>
+        <a href="tel:+919281022896">Malakpet &middot; 092810 22896</a>
+        <a href="tel:+919849340257">Attapur &middot; 098493 40257</a>
+        <a href="tel:+919281022891">Saidabad &middot; 092810 22891</a>
       </div>
     </div>
-    <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Platinum Fitness Club — Women Exclusive. All rights reserved.</span>
-      <span>Malakpet · Attapur · Saidabad, Hyderabad</span>
+    <div>
+      ${socialLinks}
     </div>
   </div>
-</footer>
+  <div class="footer__bottom">
+    <p>&copy; ${new Date().getFullYear()} Platinum Fitness Club — Women Exclusive. All rights reserved.</p>
+  </div>
+</footer>`;
 
-<div class="mobile-cta" aria-label="Quick actions">
-  <a href="tel:${branch.phoneRaw}">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.6 3.5 9 8l-2 1.6a12.5 12.5 0 0 0 6.9 6.9L15.5 14l4.5 2.4v3.1a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3.5 5.7a2 2 0 0 1 2-2.2h1.1Z"/></svg>
-    Call
-  </a>
-  <a href="https://wa.me/${branch.wa}?text=${encodeURIComponent(`Hi, I'd like to book a free trial at the ${branch.short} branch.`)}" target="_blank" rel="noopener">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
-    WhatsApp
-  </a>
-  <a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(branch.address)}" target="_blank" rel="noopener">
-    ${ico.north}
-    Directions
-  </a>
-</div>`;
-
-function page(b) {
+const writePage = (b) => {
   const url = `${BASE}/${b.slug}.html`;
-  const mapSrc = `https://maps.google.com/maps?q=${b.geo.lat},${b.geo.lng}&z=17&hl=en&output=embed`;
-  const dirUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(b.address)}`;
-  const gbpUrl = `https://www.google.com/maps/search/${encodeURIComponent('Platinum Fitness Club Women Exclusive ' + b.short + ' Hyderabad')}`;
-  const waUrl = `https://wa.me/${b.wa}?text=${encodeURIComponent(`Hi, I'd like to book a free trial at the ${b.short} branch.`)}`;
+  const isMalakpet = b.slug === 'malakpet';
+  const isSaidabad = b.slug === 'saidabad';
+  const baseHref = '';
 
-  const schema = {
-    '@context': 'https://schema.org',
-    '@graph': [
-      {
-        '@type': 'HealthClub',
-        '@id': `${url}#gym`,
-        name: `Platinum Fitness Club Women Exclusive — ${b.short}`,
-        alternateName: b.slug === 'saidabad' ? 'Neo Platinum Fitness Club - Women Exclusive' : undefined,
-        description: `${b.meta} Located at ${b.addressShort}.`,
-        url,
-        telephone: b.phoneRaw,
-        image: `${BASE}/assets/img/og.png`,
-        logo: `${BASE}/assets/img/logo.svg`,
-        priceRange: '₹₹',
-        currenciesAccepted: 'INR',
-        paymentAccepted: 'Cash, UPI, Card',
-        address: {
-          '@type': 'PostalAddress',
-          streetAddress: b.address,
-          addressLocality: b.locality,
-          addressRegion: 'Telangana',
-          postalCode: b.postal,
-          addressCountry: 'IN'
-        },
-        geo: { '@type': 'GeoCoordinates', latitude: b.geo.lat, longitude: b.geo.lng },
-        hasMap: gbpUrl,
-        sameAs: [gbpUrl, SOCIAL.facebook, SOCIAL.instagram, ...(b.slug === 'saidabad' ? [SOCIAL.instagramSaidabad] : [])],
-        openingHoursSpecification: [
-          {
-            '@type': 'OpeningHoursSpecification',
-            dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-            opens: b.open,
-            closes: b.close
-          }
-        ],
-        aggregateRating: { '@type': 'AggregateRating', ratingValue: b.rating, reviewCount: b.reviews, bestRating: '5' },
-        review: b.quotes.map((q) => ({
-          '@type': 'Review',
-          author: { '@type': 'Person', name: q.who },
-          reviewRating: { '@type': 'Rating', ratingValue: String(q.rating || 5), bestRating: '5' },
-          reviewBody: q.text
-        })),
-        amenityFeature: b.amenities.map((a) => ({ '@type': 'LocationFeatureSpecification', name: a, value: true })),
-        areaServed: b.nearby.map((n) => ({ '@type': 'Place', name: n })),
-        slogan: 'Women exclusive. Every age.',
-        knowsAbout: [
-          'Clinical fitness',
-          'PCOS training',
-          'Thyroid friendly training',
-          'Menopause and bone health',
-          'Post-partum recovery',
-          'Strength training for women',
-          ...(b.slug === 'attapur' ? ['EMS training'] : [])
-        ],
-        additionalProperty: [
-          { '@type': 'PropertyValue', name: 'Active members', value: b.members },
-          { '@type': 'PropertyValue', name: 'Minimum age', value: '18' }
-        ],
-        makesOffer: [
-          {
-            '@type': 'Offer',
-            name: 'Free trial and body assessment',
-            description: 'One complimentary trial session with a body assessment and branch walkthrough, Monday to Saturday.',
-            category: 'Trial membership',
-            availability: 'https://schema.org/InStock'
-          },
-          {
-            '@type': 'Offer',
-            name: '3 months + 1 month free',
-            description: 'Current offer for new members: pay for three months and train for four, subject to seats available.',
-            category: 'Membership',
-            availability: 'https://schema.org/LimitedAvailability'
-          }
-        ],
-        isAccessibleForFree: false,
-        publicAccess: false,
-        smokingAllowed: false,
-        parentOrganization: { '@id': `${BASE}/#organization` }
-      },
-      {
-        '@type': 'BreadcrumbList',
-        itemListElement: [
-          { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE}/` },
-          { '@type': 'ListItem', position: 2, name: 'Our Branches', item: `${BASE}/#branches` },
-          { '@type': 'ListItem', position: 3, name: b.short, item: url }
-        ]
-      },
-      {
-        '@type': 'FAQPage',
-        mainEntity: b.faq.map(([q, a]) => ({
-          '@type': 'Question',
-          name: q,
-          acceptedAnswer: { '@type': 'Answer', text: a }
-        }))
-      }
-    ]
-  };
+  let offerHtml = '';
+  if (isSaidabad && b.offer) {
+    offerHtml = `
+  <section class="offer" aria-labelledby="offer-title">
+    <div class="container">
+      <div class="offer__head">
+        <span class="offer__tag">${b.offer.tag}</span>
+        <h2 class="offer__title" id="offer-title">Limited seats &middot; Personal training focused</h2>
+        <div class="offer__timer" aria-live="polite" aria-label="${b.offer.timerLabel}">
+          <div class="offer__timer-row">
+            <span class="offer__timer-val" id="offer-days">00</span>
+            <span class="offer__timer-label">Days</span>
+            <span class="offer__timer-val" id="offer-hours">00</span>
+            <span class="offer__timer-label">Hours</span>
+            <span class="offer__timer-val" id="offer-mins">00</span>
+            <span class="offer__timer-label">Mins</span>
+            <span class="offer__timer-val" id="offer-secs">00</span>
+            <span class="offer__timer-label">Secs</span>
+          </div>
+          <p class="offer__reset">${b.offer.timerLabel}</p>
+        </div>
+      </div>
+      <div class="offer__plans">
+        ${b.offer.plans.map(p => `
+        <article class="offer__card">
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">${p.name}</h3>
+            <div class="offer__card-price">${p.price}</div>
+          </div>
+          <p class="offer__card-total">${p.total}</p>
+          <p class="offer__card-detail">${p.detail}</p>
+          <button class="btn btn--teal offer__btn" type="button" data-branch="${b.slug}" data-plan="${p.name}">Book via WhatsApp</button>
+        </article>
+        `).join('')}
+      </div>
+    </div>
+  </section>`;
+  }
 
   return `<!DOCTYPE html>
-<html lang="en-IN">
+<html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${b.title}</title>
-<meta name="description" content="${b.meta}">
-<link rel="canonical" href="${url}">
-<meta name="robots" content="index,follow,max-image-preview:large">
-<meta name="theme-color" content="#160F1A">
-<meta name="geo.region" content="IN-TG">
-<meta name="geo.placename" content="${b.locality}, Hyderabad">
-<meta name="geo.position" content="${b.geo.lat};${b.geo.lng}">
-<meta name="ICBM" content="${b.geo.lat}, ${b.geo.lng}">
-<link rel="preload" as="image" href="${b.img.hero}">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="${BRAND}">
-<meta property="og:title" content="${b.title}">
-<meta property="og:description" content="${b.meta}">
-<meta property="og:url" content="${url}">
-<meta property="og:image" content="${BASE}/assets/img/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${BRAND} — ${b.short}">
-<meta property="og:locale" content="en_IN">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="${b.title}">
-<meta name="twitter:description" content="${b.meta}">
-<meta name="twitter:image" content="${BASE}/assets/img/og.png">
-<meta name="twitter:image:alt" content="${BRAND} — ${b.short}">
-
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=2">
-<script>document.documentElement.classList.add('js');</script>
-<script type="application/ld+json">
-${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
-</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${b.title}</title>
+  <meta name="description" content="${b.meta}">
+  <link rel="canonical" href="${url}">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${b.title}">
+  <meta property="og:description" content="${b.meta}">
+  <meta property="og:url" content="${url}">
+  <meta property="og:image" content="${BASE}${b.img.hero.replace('assets/', '/assets/')}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="${baseHref}assets/css/styles.css">
+  <script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'SportsActivityLocation',
+    name: b.short === 'Saidabad' ? 'Neo Platinum Fitness — Women Exclusive' : 'Platinum Fitness Club — Women Exclusive',
+    alternateName: 'Platinum Fitness Club Women Exclusive',
+    description: b.meta,
+    url: url,
+    telephone: b.phoneRaw,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: b.addressShort.split(',')[0],
+      addressLocality: b.locality,
+      addressRegion: 'Telangana',
+      postalCode: b.postal,
+      addressCountry: 'IN'
+    },
+    geo: {
+      '@type': 'GeoCoordinates',
+      latitude: b.geo.lat,
+      longitude: b.geo.lng
+    },
+    openingHoursSpecification: [{
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
+      opens: b.open,
+      closes: b.close
+    }],
+    sameAs: [SOCIAL.facebook, SOCIAL.instagram],
+    image: `${BASE}${b.img.hero.replace('assets/', '/assets/')}`,
+    priceRange: '₹₹',
+    aggregateRating: {
+      '@type': 'AggregateRating',
+      ratingValue: b.rating,
+      reviewCount: parseInt(b.reviews, 10)
+    }
+  }, null, 2)}</script>
+  <script type="application/ld+json">${JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'Platinum Fitness Club — Women Exclusive',
+    url: BASE,
+    potentialAction: {
+      '@type': 'SearchAction',
+      target: {
+        '@type': 'EntryPoint',
+        urlTemplate: `${BASE}/?q={search_term_string}`
+      },
+      'query-input': 'required name=search_term_string'
+    }
+  }, null, 2)}</script>
 </head>
-<body data-page="${b.slug}">
-${header(b)}
-
-<main id="main">
-
-  <section class="branch-hero grain">
-    <div class="branch-hero__photo" style="background-image:url('${b.img.hero}')" aria-hidden="true"></div>
-    <div class="hero__glow" aria-hidden="true"></div>
-    <div class="wrap branch-hero__inner">
-      <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a>
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
-        <a href="index.html#branches">Our Branches</a>
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
-        <span>${b.short}</span>
-      </nav>
-
-      <div class="branch-hero__grid">
-        <div>
-          <p class="eyebrow" data-reveal>Women-exclusive branch · ${b.locality}</p>
-          <h1 class="branch-hero__title" data-reveal data-reveal-delay="1">
-            ${b.short}
-            <span>Platinum Fitness Club · Women Exclusive</span>
-          </h1>
-          <div class="branch-hero__badges" data-reveal data-reveal-delay="2">
-            <span class="pill">
-              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7 .9-5.2 4.9 1.4 7L12 18l-6.2 3.4 1.4-7L2 9.5l7-.9Z"/></svg>
-              ${b.rating} · ${b.reviews} Google reviews
-            </span>
-            <span class="pill pill--live" data-hours data-open="${b.open}" data-close="${b.close}">Open · closes ${b.closeLabel}</span>
-            <span class="pill">Free trial &amp; body assessment</span>
-            <span class="pill">${b.members} active members</span>
-          </div>
-          <p class="branch-hero__addr" data-reveal data-reveal-delay="2">${b.addressShort}</p>
-          <div class="branch-hero__actions" data-reveal data-reveal-delay="3">
-            <a class="btn btn--teal" href="${waUrl}" target="_blank" rel="noopener">
-              Book a free trial
-              ${ico.arrow}
-            </a>
-            <a class="btn btn--outline-light" href="${dirUrl}" target="_blank" rel="noopener">Get directions</a>
-          </div>
+<body>
+  ${openingScene()}
+  ${header(b)}
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title" style="background-image: url('${b.img.hero}');">
+      <div class="hero__overlay"></div>
+      <div class="container hero__inner">
+        <p class="eyebrow">${b.short} &middot; Hyderabad</p>
+        <h1 class="display-l" id="hero-title">Stronger, <em class="serif-italic">every day.</em></h1>
+        <div class="hero__badges">
+          <span class="badge">${stars(5)} ${b.rating} Google (${b.reviews} reviews)</span>
+          <span class="badge">${b.members} active members</span>
+          ${isSaidabad ? '<span class="badge badge--saida">Gym-only · No group classes</span>' : ''}
         </div>
-
-        <aside class="branch-panel" data-reveal data-reveal-delay="2" aria-label="Branch details">
-          <div class="branch-panel__brand">
-            <img class="brand__logo" src="assets/img/src/logo-web.png" alt="" width="180" height="46">
-            <span class="micro">${b.short} branch</span>
+        <div class="hero__actions">
+          <a href="#enquiry" class="btn btn--teal" data-enquiry-open>
+            Book free trial & assessment
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+          </a>
+          <a href="https://wa.me/${WA}" class="btn btn--outline" target="_blank" rel="noopener">
+            WhatsApp ${WA_DISPLAY}
+            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 12 12 4M6 4h6v6"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+${offerHtml}
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="container">
+        <h2 class="display-m" id="intro-title">Welcome to ${b.short}</h2>
+        <div class="intro__grid">
+          <div class="intro__copy">
+            <p>${b.intro}</p>
+            ${b.story.map(s => `<p>${s}</p>`).join('')}
           </div>
-          <dl style="margin:0">
-            <div class="branch-panel__row">
-              <dt>Rating</dt>
-              <dd>${b.rating} / 5 · ${b.reviews} reviews</dd>
-            </div>
-            <div class="branch-panel__row">
-              <dt>Members</dt>
-              <dd>${b.members} active</dd>
-            </div>
-            <div class="branch-panel__row">
-              <dt>Mon – Sat</dt>
-              <dd>${fmt12(b.open)} – ${fmt12(b.close)}</dd>
-            </div>
-            <div class="branch-panel__row">
-              <dt>Sunday</dt>
-              <dd>Closed</dd>
-            </div>
-            <div class="branch-panel__row">
-              <dt>Phone</dt>
-              <dd><a href="tel:${b.phoneRaw}">${b.phoneDisplay}</a></dd>
-            </div>
-            <div class="branch-panel__row">
+          <figure class="intro__img">
+            <img src="${b.img.story}" alt="${b.short} branch interior" width="640" height="480" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+    <section class="reasons" aria-labelledby="reasons-title">
+      <div class="container">
+        <h2 class="display-m" id="reasons-title">Why women choose ${b.short}</h2>
+        <div class="reasons__grid">
+          ${b.reasons.map(([title, desc]) => `
+          <article class="reason">
+            <h3 class="reason__title">${title}</h3>
+            <p class="reason__desc">${desc}</p>
+          </article>
+          `).join('')}
+        </div>
+      </div>
+    </section>
+    <section class="amenities" aria-labelledby="amenities-title">
+      <div class="container">
+        <h2 class="display-m" id="amenities-title">What you'll find</h2>
+        <ul class="amenities__list">
+          ${b.amenities.map(a => `<li><span>${ico.check}</span>${a}</li>`).join('')}
+        </ul>
+      </div>
+    </section>
+    <section class="programmes" aria-labelledby="programmes-title">
+      <div class="container">
+        <h2 class="display-m" id="programmes-title">Training programmes</h2>
+        <div class="programmes__grid">
+          ${b.programmes.map(p => `
+          <article class="programme">
+            <h3 class="programme__title">${p.title}</h3>
+            <p class="programme__desc">${p.desc}</p>
+            <ul class="programme__tags">
+              ${p.tags.map(t => `<li>${t}</li>`).join('')}
+            </ul>
+          </article>
+          `).join('')}
+        </div>
+      </div>
+    </section>
+    <section class="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <h2 class="display-m" id="reviews-title">What members say about ${b.short}</h2>
+        <div class="reviews__grid">
+          ${b.quotes.map(q => `
+          <article class="review">
+            <div class="review__stars">${stars(q.rating)}</div>
+            <blockquote class="review__text">"${q.text}"</blockquote>
+            <footer class="review__footer">
+              <cite class="review__who">&mdash; ${q.who}</cite>
+            </footer>
+          </article>
+          `).join('')}
+        </div>
+      </div>
+    </section>
+    <section class="local" aria-labelledby="local-title">
+      <div class="container">
+        <h2 class="display-m" id="local-title">${b.short} &mdash; local guide</h2>
+        <div class="local__grid">
+          <div class="local__copy">
+            ${b.local.map(l => `<p>${l}</p>`).join('')}
+          </div>
+          <aside class="local__meta">
+            <dl class="local__dl">
+              <dt>Address</dt>
+              <dd>${b.addressShort}</dd>
+              <dt>Landmark</dt>
+              <dd>${b.landmark}</dd>
+              <dt>Metro / travel</dt>
+              <dd>${b.metro}</dd>
+              <dt>Hours</dt>
+              <dd>Mon&ndash;Sat ${fmt12(b.open)} &ndash; ${b.closeLabel}</dd>
+              <dt>Closed</dt>
+              <dd>Sunday</dd>
               <dt>Plus code</dt>
-              <dd>${b.plus} ${b.locality}</dd>
+              <dd>${b.plus}</dd>
+            </dl>
+            <div class="local__nearby">
+              <strong>Nearby areas we serve:</strong>
+              ${b.nearby.map(n => `<span>${n}</span>`).join('')}
             </div>
-          </dl>
-          <a class="btn btn--light btn--block" href="tel:${b.phoneRaw}">Call the branch</a>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <section class="facts">
-    <div class="wrap facts__grid">
-      <div class="fact">
-        ${ico.clock}
-        <div><div class="fact__k">Timings</div><div class="fact__v">Mon – Sat<small>${fmt12(b.open)} – ${fmt12(b.close)} · Sunday closed</small></div></div>
-      </div>
-      <div class="fact">
-        ${ico.phone}
-        <div><div class="fact__k">Direct line</div><div class="fact__v"><a href="tel:${b.phoneRaw}">${b.phoneDisplay}</a><small>Call · WhatsApp ${WA_DISPLAY}</small></div></div>
-      </div>
-      <div class="fact">
-        ${ico.check}
-        <div><div class="fact__k">First visit</div><div class="fact__v">Free trial<small>With body assessment</small></div></div>
-      </div>
-      <div class="fact">
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="6" cy="5.2" r="2.2"/><path d="M2 13v-1.4a4 4 0 0 1 8 0V13M11 4.2a2 2 0 0 1 0 4M12 13v-1.4a4 4 0 0 0-1.4-3"/></svg>
-        <div><div class="fact__k">Members</div><div class="fact__v">${b.members} active<small>All ages · women-only floor</small></div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap story">
-      <div data-reveal>
-        <p class="eyebrow">The branch</p>
-        <h2 class="display-m" style="margin-top:18px">A women-only floor in the middle of ${b.locality}.</h2>
-        <p class="lede" style="margin-top:22px">${b.intro}</p>
-        <p class="body-muted" style="font-size:.95rem">${b.story[0]}</p>
-        <p class="body-muted" style="font-size:.95rem">${b.story[1]}</p>
-        <div class="amenities">
-          ${b.amenities.map((a) => `<span class="amenity">${ico.check}${a}</span>`).join('\n          ')}
+          </aside>
         </div>
       </div>
-      <div class="story__art" data-reveal data-reveal-delay="2">
-        <div class="story__photo" style="background-image:url('${b.img.story}')" role="img" aria-label="Women training at the ${b.short} branch"></div>
-        <div class="story__frame" aria-hidden="true"></div>
-        <span class="story__monogram" aria-hidden="true">${b.initials}</span>
-        <div class="story__caption">
-          <span class="micro">${b.short} branch</span>
-          <p>${b.metro}</p>
+    </section>
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="container">
+        <h2 class="display-m" id="faq-title">Common questions</h2>
+        <dl class="faq__list">
+          ${b.faq.map(([q, a]) => `
+          <dt>${q}</dt>
+          <dd>${a}</dd>
+          `).join('')}
+        </dl>
+      </div>
+    </section>
+    <section class="cta" aria-labelledby="cta-title">
+      <div class="container">
+        <h2 class="display-m" id="cta-title">Ready to start?</h2>
+        <p class="cta__copy">Your first session is free and includes a body assessment. No pressure &mdash; just come see how it feels.</p>
+        <div class="cta__actions">
+          <a href="#enquiry" class="btn btn--teal" data-enquiry-open>Book free trial & assessment</a>
+          <a href="https://wa.me/${WA}" class="btn btn--outline" target="_blank" rel="noopener">WhatsApp ${WA_DISPLAY}</a>
         </div>
+        <p class="cta__disclaimer">We are trainers, not doctors. Our programmes are clinically informed and built around the guidance you bring from your doctor or physiotherapist. We do not diagnose or treat medical conditions.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section section--cream2">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-reveal>On the floor</p>
-          <h2 class="display-l section-head__title" data-reveal data-reveal-delay="1">What you can train <em class="serif-italic">at ${b.short}.</em></h2>
-        </div>
-        <p class="section-head__aside" data-reveal data-reveal-delay="2">Every programme below is included in a standard membership, unless marked as personal training. Ask the team what is running this week.</p>
-      </div>
-      <div class="programs">
-        ${b.programmes
-          .map(
-            (p, i) => `<article class="program program--wide program--photo" data-reveal data-reveal-delay="${i % 2}">
-          <div class="program__bg" style="background-image:url('${photo(b.img.work[i])}')" aria-hidden="true"></div>
-          <div class="program__body">
-            <div class="program__top">
-              <span class="program__no">0${i + 1}</span>
-              ${ico.check}
-            </div>
-            <h3 class="program__title">${p.title}</h3>
-            <p class="program__desc">${p.desc}</p>
-            <div class="program__tags">${p.tags.map((t) => `<span class="tag">${t}</span>`).join('')}</div>
-          </div>
-        </article>`
-          )
-          .join('\n        ')}
-      </div>
-    </div>
-  </section>
-
-  <section class="section gallery-section">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-reveal>Inside the branch</p>
-          <h2 class="display-l section-head__title" data-reveal data-reveal-delay="1">A look at the floor <em class="serif-italic">at ${b.short}.</em></h2>
-        </div>
-        <p class="section-head__aside" data-reveal data-reveal-delay="2">Real training, real women, real equipment. Come and see the floor for yourself on a free trial.</p>
-      </div>
-      <div class="gallery">
-        ${b.img.gallery
-          .map(
-            (g, i) => `<figure class="gallery__item gallery__item--${i + 1}" data-reveal data-reveal-delay="${i}">
-          <div class="gallery__img" style="background-image:url('${photo(g)}')" role="img" aria-label="Women training at Platinum ${b.short}"></div>
-          <figcaption><span class="micro">0${i + 1} · ${b.short}</span><span>${['The strength floor', 'Trained by women', 'A floor that is yours'][i]}</span></figcaption>
-        </figure>`
-          )
-          .join('\n        ')}
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--tight offer grain">
-    <div class="wrap offer__inner">
-      <div class="offer__num" data-reveal>3+1<small>Months</small></div>
-      <div data-reveal data-reveal-delay="1">
-        <h2 class="offer__title">Pay for three months. Train for four.</h2>
-        <p class="offer__note">The current offer for new members at ${b.short}, subject to seats available. Message the branch for the plan sheet and we will confirm your inclusions in writing.</p>
-      </div>
-      <a class="btn btn--light" href="${waUrl}" target="_blank" rel="noopener" data-reveal data-reveal-delay="2">Ask about 3+1 ${ico.arrow}</a>
-    </div>
-  </section>
-
-  <section class="section" id="visit">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-reveal>Getting here</p>
-          <h2 class="display-l section-head__title" data-reveal data-reveal-delay="1">Find the <em class="serif-italic">${b.short} branch.</em></h2>
-        </div>
-        <a class="link-arrow" href="${dirUrl}" target="_blank" rel="noopener" data-reveal data-reveal-delay="2">Open in Google Maps ${ico.ext}</a>
-      </div>
-
-      <div class="location">
-        <div class="location__map" data-reveal>
-          <iframe src="${mapSrc}" title="Map showing Platinum Fitness Club Women Exclusive ${b.short}" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
-        </div>
-        <div class="location__info" data-reveal data-reveal-delay="1">
-          <p class="micro">Address</p>
-          <p style="font-size:1.02rem;line-height:1.65;margin-top:8px">${b.address}</p>
-          <div class="landmarks">
-            <div class="landmark">${ico.pin}<span>${b.landmark}</span></div>
-            <div class="landmark">${ico.north}<span>${b.metro}</span></div>
-            <div class="landmark">${ico.phone}<span><a href="tel:${b.phoneRaw}" style="border-bottom:1px solid var(--line-strong)">${b.phoneDisplay}</a> · WhatsApp ${WA_DISPLAY}</span></div>
-          </div>
-
-          <table class="hours-table" style="margin-top:28px">
-            <caption class="micro" style="text-align:left;margin-bottom:6px">Opening hours</caption>
-            <tbody>
-              <tr><th scope="row">Monday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Tuesday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Wednesday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Thursday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Friday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Saturday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr class="is-closed"><th scope="row">Sunday</th><td>Closed</td></tr>
-            </tbody>
-          </table>
-
-          <div class="nearby">
-            <p class="micro">Women travel to ${b.short} from</p>
-            <div class="nearby__chips">
-              ${b.nearby.map((n) => `<span class="chip">${n}</span>`).join('\n              ')}
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--cream2">
-    <div class="wrap">
-      <div class="local-note">
-        <div class="local-note__copy" data-reveal>
-          <p class="eyebrow">Local to ${b.short}</p>
-          <h2 class="display-m" style="margin-top:16px">A women's gym that is actually near you.</h2>
-          <p style="margin-top:20px">${b.local[0]}</p>
-          <p>${b.local[1]}</p>
-        </div>
-        <div class="local-note__stat" data-reveal data-reveal-delay="1">
-          <div class="num">${b.members}</div>
-          <div class="lbl">Active members at ${b.short}</div>
-          <div class="hr"></div>
-          <p>Most live within a short drive of the branch. Walk in for a free trial and see the floor at the time you would actually train.</p>
-          <div class="nearby__chips" style="margin-top:18px">
-            ${b.nearby.slice(0, 6).map((n) => `<span class="chip">${n}</span>`).join('')}
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-reveal>Why women choose ${b.short}</p>
-          <h2 class="display-l section-head__title" data-reveal data-reveal-delay="1">Four reasons this floor <em class="serif-italic">works.</em></h2>
-        </div>
-        <p class="section-head__aside" data-reveal data-reveal-delay="2">The same standard at all three branches, with the character of the neighbourhood it sits in.</p>
-      </div>
-      <div class="clinical clinical--two">
-        ${b.reasons
-          .map(
-            (r, i) => `<article class="reason" data-reveal data-reveal-delay="${i % 2}">
-          <span class="reason__no">0${i + 1}</span>
-          <h3>${r[0]}</h3>
-          <p>${r[1]}</p>
-        </article>`
-          )
-          .join('\n        ')}
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--cream2">
-    <div class="wrap">
-      <div class="section-head">
-        <div>
-          <p class="eyebrow" data-reveal>Reviews</p>
-          <h2 class="display-l section-head__title" data-reveal data-reveal-delay="1">${b.rating} from ${b.reviews} <em class="serif-italic">Google reviews.</em></h2>
-        </div>
-        <a class="link-arrow" href="${gbpUrl}" target="_blank" rel="noopener" data-reveal data-reveal-delay="2">Read all reviews ${ico.ext}</a>
-      </div>
-
-      <div class="reviews">
-        ${b.quotes
-          .map(
-            (q, i) => `<article class="review" data-reveal data-reveal-delay="${i}">
-          <span class="review__stars" role="img" aria-label="${q.rating || 5} out of 5">${stars(q.rating || 5)}</span>
-          <blockquote class="review__quote">“${q.text}”</blockquote>
-          <div class="review__foot">
-            <div>
-              <div class="review__who">${q.who}</div>
-              <div class="review__where">${b.short} · Google</div>
-            </div>
-            <svg class="review__g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23 12.2c0-.8-.1-1.6-.2-2.3H12v4.4h6.2a5.4 5.4 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.5Z"/><path fill="#34A853" d="M12 23c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.6 13.7a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4l3.8-3Z"/><path fill="#EA4335" d="M12 4.6c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.3l3.8 3C6.5 6.6 9 4.6 12 4.6Z"/></svg>
-          </div>
-        </article>`
-          )
-          .join('\n        ')}
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap faq">
-      <div>
-        <p class="eyebrow" data-reveal>${b.short} questions</p>
-        <h2 class="display-l" style="margin-top:18px" data-reveal data-reveal-delay="1">Before you <em class="serif-italic">visit.</em></h2>
-        <p class="body-muted" style="margin-top:22px;max-width:32ch;font-size:.92rem" data-reveal data-reveal-delay="2">Call the branch and a real person will answer — Monday to Saturday, during opening hours.</p>
-        <a class="btn btn--ghost" style="margin-top:22px" href="tel:${b.phoneRaw}" data-reveal data-reveal-delay="3">Call ${b.phoneDisplay}</a>
-      </div>
-      <div class="faq__list" data-reveal data-reveal-delay="2">
-        ${b.faq
-          .map(
-            ([q, a]) => `<details>
-          <summary>${q} <span class="plus" aria-hidden="true"></span></summary>
-          <p>${a}</p>
-        </details>`
-          )
-          .join('\n        ')}
-      </div>
-    </div>
-  </section>
-
-  <section class="section section--tight cta-band grain">
-    <div class="cta-band__photo" style="background-image:url('${b.img.hero}')" aria-hidden="true"></div>
-    <div class="cta-band__arches" aria-hidden="true">
-      <svg width="100%" height="100%" viewBox="0 0 1400 500" preserveAspectRatio="xMidYMid slice" fill="none">
-        <g stroke="#FBF5F2" stroke-opacity=".5">
-          <path d="M1050 500V250a150 150 0 0 1 300 0v250"/>
-          <path d="M1110 500V252a90 90 0 0 1 180 0v248"/>
-          <path d="M1170 500V254a30 30 0 0 1 60 0v246"/>
-        </g>
-      </svg>
-    </div>
-    <div class="wrap cta-band__inner">
-      <div>
-        <p class="eyebrow" data-reveal style="color:#F6D3DC">${b.short} · first session free</p>
-        <h2 class="cta-band__title" data-reveal data-reveal-delay="1">Walk in once.<br>Decide after.</h2>
-        <div class="cta-band__actions" data-reveal data-reveal-delay="2">
-          <button class="btn btn--light js-enquire" type="button">Quick enquiry ${ico.arrow}</button>
-          <a class="btn btn--outline-light" href="${waUrl}" target="_blank" rel="noopener">WhatsApp us</a>
-        </div>
-      </div>
-      <div class="cta-band__aside" data-reveal data-reveal-delay="3">
-        <div class="cta-band__line">
-          ${ico.pin}
-          <div><strong>Address</strong><span>${b.addressShort}</span></div>
-        </div>
-        <div class="cta-band__line">
-          ${ico.clock}
-          <div><strong>Timings</strong><span>Monday – Saturday, ${fmt12(b.open)} – ${fmt12(b.close)}<br>Sunday closed</span></div>
-        </div>
-        <div class="cta-band__line">
-          ${ico.phone}
-          <div><strong>Branch line</strong><span><a href="tel:${b.phoneRaw}">${b.phoneDisplay}</a></span></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-</main>
-${footer(b)}
-${enquiryModal()}
-${openingScene()}
-<script src="assets/js/main.js" defer></script>
+    </section>
+  </main>
+  ${footer(b)}
+  ${enquiryModal()}
+  <script src="${baseHref}assets/js/main.js"></script>
 </body>
 </html>`;
-}
+};
 
+// ---------- write output ----------
 for (const b of branches) {
-  writeFileSync(`${b.slug}.html`, page(b), 'utf8');
-  console.log(`wrote ${b.slug}.html`);
+  writeFileSync(`./${b.slug}.html`, writePage(b));
 }
 
-/* ---------- sitemap ---------- */
-const today = new Date().toISOString().slice(0, 10);
+const pages = branches.map(b => ({
+  url: `${BASE}/${b.slug}.html`,
+  lastmod: new Date().toISOString().split('T')[0],
+  changefreq: 'weekly',
+  priority: b.slug === 'malakpet' ? '0.9' : '0.8'
+}));
+
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-${[
-  { loc: `${BASE}/`, priority: '1.0', freq: 'monthly', image: `${BASE}/assets/img/og.png`, imageTitle: 'Platinum Fitness Club Women Exclusive', imageCaption: 'Women-only gyms in Hyderabad' },
-  ...branches.map((b) => ({ loc: `${BASE}/${b.slug}.html`, priority: '0.9', freq: 'monthly', image: `${BASE}/${b.img.hero}`, imageTitle: `Women's gym in ${b.short}`, imageCaption: `Women training at the ${b.short} branch` }))
-]
-  .map(
-    (u) => `  <url>
-    <loc>${u.loc}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>${u.freq}</changefreq>
-    <priority>${u.priority}</priority>
-    <image:image>
-      <image:loc>${u.image}</image:loc>
-      <image:title>${u.imageTitle}</image:title>
-      <image:caption>${u.imageCaption}</image:caption>
-    </image:image>
-  </url>`
-  )
-  .join('\n')}
-</urlset>
-`;
-writeFileSync('sitemap.xml', sitemap, 'utf8');
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${pages.map(p => `  <url>
+    <loc>${p.url}</loc>
+    <lastmod>${p.lastmod}</lastmod>
+    <changefreq>${p.changefreq}</changefreq>
+    <priority>${p.priority}</priority>
+  </url>`).join('\n')}
+</urlset>`;
+
+writeFileSync('./sitemap.xml', sitemap);
 
 const robots = `User-agent: *
 Allow: /
 
-Sitemap: ${BASE}/sitemap.xml
-`;
-writeFileSync('robots.txt', robots, 'utf8');
+Sitemap: ${BASE}/sitemap.xml`;
 
-console.log('wrote sitemap.xml and robots.txt');
+writeFileSync('./robots.txt', robots);
+
+console.log(`Built ${branches.length} branch pages, sitemap.xml and robots.txt`);

@@ -75,6 +75,7 @@ figure,blockquote{margin:0}
 
 /* ---------- Layout ---------- */
 .wrap{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
 .section{padding-block:var(--section)}
 .section--tight{padding-block:clamp(48px,6vw,84px)}
 .section--dark{background:var(--ink);color:var(--cream)}
@@ -650,13 +651,26 @@ body.menu-open{overflow:hidden}
 .landmark{display:flex;gap:12px;font-size:.86rem;line-height:1.55;color:var(--muted)}
 .landmark svg{width:15px;height:15px;color:var(--teal);flex:none;margin-top:3px}
 
-/* Offer band */
-.offer{position:relative;background:var(--ink);color:var(--cream);overflow:hidden}
-.offer__inner{position:relative;z-index:2;display:grid;grid-template-columns:auto 1fr auto;gap:clamp(24px,4vw,56px);align-items:center}
-.offer__num{font-family:var(--font-display);font-size:clamp(3.4rem,8vw,6rem);line-height:.9;color:var(--gold-bright)}
-.offer__num small{display:block;font-family:var(--font-body);font-size:.58rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted-light);margin-top:14px}
-.offer__title{font-family:var(--font-display);font-size:clamp(1.4rem,2.4vw,2rem);line-height:1.2}
-.offer__note{font-size:.83rem;color:#C9BDCC;margin-top:10px;max-width:48ch}
+/* Offer band (Saidabad limited-seat offer + countdown) */
+.offer{position:relative;background:var(--ink);color:var(--cream);overflow:hidden;padding-block:clamp(56px,7vw,96px)}
+.offer .container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--gutter)}
+.offer__head{display:grid;gap:14px;justify-items:start;margin-bottom:clamp(28px,4vw,48px)}
+.offer__tag{display:inline-block;font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-bright);border:1px solid rgba(231,206,150,.45);padding:7px 12px}
+.offer__title{font-family:var(--font-display);font-size:clamp(1.6rem,3vw,2.4rem);line-height:1.12}
+.offer__timer{display:flex;flex-direction:column;gap:8px}
+.offer__timer-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.offer__timer-val{font-family:var(--font-display);font-size:clamp(1.9rem,3.4vw,2.9rem);line-height:1;color:var(--teal-bright);min-width:2.2em;text-align:center}
+.offer__timer-label{font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-light);margin-right:8px}
+.offer__reset{font-size:.72rem;letter-spacing:.08em;color:var(--muted-light);margin:0}
+.offer__plans{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,2vw,22px)}
+.offer__card{display:flex;flex-direction:column;gap:10px;background:rgba(251,245,242,.05);border:1px solid rgba(251,245,242,.16);padding:clamp(22px,3vw,32px)}
+.offer__card-head{display:flex;align-items:baseline;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.offer__card-name{font-family:var(--font-display);font-size:1.35rem;line-height:1.1}
+.offer__card-price{font-family:var(--font-display);font-size:clamp(1.6rem,2.4vw,2.1rem);line-height:1;color:var(--gold-bright)}
+.offer__card-total{font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-bright);margin:0}
+.offer__card-detail{font-size:.86rem;line-height:1.65;color:#C9BDCC;margin:0}
+.offer__btn{margin-top:auto;align-self:flex-start}
+@media (max-width:640px){.offer__plans{grid-template-columns:1fr}.offer__timer-row{gap:6px}}
 
 /* ---------- Footer ---------- */
 .footer{background:var(--ink);color:var(--cream);padding-top:clamp(56px,7vw,90px)}
