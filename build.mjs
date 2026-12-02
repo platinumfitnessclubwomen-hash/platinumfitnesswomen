@@ -446,7 +446,7 @@ const writePage = (b) => {
   <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="${baseHref}assets/css/styles.css">
+  <link rel="stylesheet" href="${baseHref}assets/css/style.css?v=3">
   <script type="application/ld+json">${JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'SportsActivityLocation',
