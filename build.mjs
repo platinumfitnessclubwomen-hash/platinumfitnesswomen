@@ -498,7 +498,7 @@ const writePage = (b) => {
     }
   }, null, 2)}</script>
 </head>
-<body>
+<body data-page="${b.slug}">
   ${openingScene()}
   ${header(b)}
   <main id="main">
@@ -647,7 +647,7 @@ ${offerHtml}
   </main>
   ${footer(b)}
   ${enquiryModal()}
-  <script src="${baseHref}assets/js/main.js"></script>
+  <script src="${baseHref}assets/js/main.js?v=2"></script>
 </body>
 </html>`;
 };
