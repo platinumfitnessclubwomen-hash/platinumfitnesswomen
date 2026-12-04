@@ -544,19 +544,15 @@ function page(b) {
                 {
                   '@type': 'Offer',
                   name: '6 months + 1 month free',
-                  description: 'Saidabad limited-seat offer: six months of membership plus one month free for Rs 10,000, subject to seats available.',
+                  description: 'Saidabad limited-seat offer: six months of membership plus one month free, subject to seats available.',
                   category: 'Membership',
-                  price: '10000',
-                  priceCurrency: 'INR',
                   availability: 'https://schema.org/LimitedAvailability'
                 },
                 {
                   '@type': 'Offer',
                   name: '3 months + 1 month free',
-                  description: 'Saidabad limited-seat offer: three months of membership plus one month free for Rs 7,500, subject to seats available.',
+                  description: 'Saidabad limited-seat offer: three months of membership plus one month free, subject to seats available.',
                   category: 'Membership',
-                  price: '7500',
-                  priceCurrency: 'INR',
                   availability: 'https://schema.org/LimitedAvailability'
                 }
               ]
