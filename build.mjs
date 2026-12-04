@@ -634,6 +634,16 @@ function page(b) {
 <script type="application/ld+json">
 ${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
 </script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-10953188977">
+</script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'AW-10953188977');
+</script>
 </head>
 <body data-page="${b.slug}">
 ${header(b)}
