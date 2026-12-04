@@ -643,6 +643,7 @@ ${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
   gtag('js', new Date());
 
   gtag('config', 'AW-10953188977');
+  gtag('config', 'G-CEM9ZXM52B');
 </script>
 </head>
 <body data-page="${b.slug}">
