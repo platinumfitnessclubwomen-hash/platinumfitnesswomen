@@ -123,7 +123,19 @@ const branches = [
       ['Is the training clinically informed?', 'Yes — PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ["Is there a women's gym near Malakpet metro station?", 'Yes. Our Malakpet branch is a minute from Malakpet metro, opposite Pillar 1456 in the Zudio building. It is the easiest of our three branches to reach by metro.'],
       ['Do you offer PCOS and thyroid programmes in Malakpet?', "Yes. Malakpet trainers run a high proportion of PCOS and thyroid programmes, built around your doctor's guidance with strength-first plans and sensible cardio."],
-      ['Can a complete beginner join the Malakpet branch?', 'Yes. Most members start with no gym experience. Your free trial includes a body assessment, and a female trainer stays with you on the floor while you learn the machines.']
+      ['Can a complete beginner join the Malakpet branch?', 'Yes. Most members start with no gym experience. Your free trial includes a body assessment, and a female trainer stays with you on the floor while you learn the machines.'],
+      ['I\'m coming back after a long break – will I fit in?', 'Yes. Most members who return after months or years away start at the same place. Your free trial includes a refresher session with a female trainer who will update you on the machines and adjust your programme to your current level. No judgment, just support.'],
+      ['My routine is fixed – can I still train here?', 'We work around your schedule. Early-morning (6–8 am) and evening (after 6 pm) slots are available. Members who have kept a Malakpet routine for years train here alongside newcomers – we all share the same floor.'],
+      ['I feel unsafe in unknown gyms – how is your branch at night?', 'The Malakpet floor is women-only at all times. Lighting is adequate, and the branch closes at 9:00 pm. Many members who felt anxious at mixed-gender gyms say the women-only floor makes the difference.'],
+      ['What if I don\'t know how to use the machines?', 'A female trainer stays with you on the floor during your free trial – she will show you exactly which machines to use, how to adjust them, and how many repetitions to start with. Most members start with no experience.'],
+      ['What if I have no gym experience?', 'Most members start with no experience. Your free trial includes a body assessment, and a female trainer stays with you while you learn the machines at your own pace.'],
+      ['I\'m nervous about my first visit – what should I expect?', 'You\'ll receive a warm welcome, a tour of the branch, and a complimentary body assessment with a female trainer who will guide you through the equipment. No judgment, just support.'],
+      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
+      ['What if I have PCOS or thyroid conditions?', 'Our trainers specialize in hormone-related conditions. Programs are built around your doctor\'s guidance with strength-first plans and sensible cardio. We work with, not instead of, your medical guidance.'],
+      ['Is the gym suitable for women in their 40s, 50s, or 60s?', 'Yes. Members range from their 20s to their 60s. Every programme is scaled to age, experience and medical history. Older members train with a trainer nearby on machines chosen for joints and balance.'],
+      ['Do you offer support for menopause symptoms?', 'Yes. We have hormone-friendly programmes focusing on bone health, joint comfort, and energy management. Many members find relief through our tailored strength and recovery routines.'],
+      ['What if I have diastasis recti (post‑partum)?', 'Our trainers are trained in post‑partum modifications. Please mention this during your trial so we can guide you to safe exercises.'],
+      ['What should I wear/bring to my first class?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   },
   {
@@ -195,7 +207,11 @@ const branches = [
       ['Is the training clinically informed?', 'Yes — PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ['Where can I do EMS training near Attapur?', 'EMS is available at our Attapur branch only. It is a 20-minute low-impact session, useful if you are short on time or need a gentler start. Malakpet and Saidabad do not offer EMS.'],
       ['Are there group classes at the Attapur branch?', 'Yes. Attapur has space for group classes including yoga, Zumba and aerobics. Check the weekly timetable with the branch when you book your trial.'],
-      ['Is Attapur convenient from Mehdipatnam and Tolichowki?', 'Yes. Members regularly travel from Mehdipatnam, Tolichowki, Rajendranagar and Langar Houz. The branch is opposite Pillar 151 on the first floor of Shree Bhagya Laxmi Plaza.']
+      ['Is Attapur convenient from Mehdipatnam and Tolichowki?', 'Yes. Members regularly travel from Mehdipatnam, Tolichowki, Rajendranagar and Langar Houz. The branch is opposite Pillar 151 on the first floor of Shree Bhagya Laxmi Plaza.'],
+      ['I\'m short on time – is EMS really effective?', 'Yes. Members short on time choose EMS at Attapur – it is 20 minutes of low-impact, full-body conditioning. It is useful if you have a busy job, travel between Mehdipatnam and Tolichowki, or want a gentle start without spending hours in the gym.'],
+      ['I worry I\'ll be the most unfit person there', 'Most members start with no experience. The 20-minute EMS session is designed for all fitness levels – the intensity is adjusted to you, and a female trainer supervises every session. You will not be judged, and you will not be the only beginner.'],
+      ['Can I do EMS if I have a thyroid condition or PCOS?', 'Yes. Many members with thyroid or PCOS do EMS at Attapur. It is low-impact and joint-friendly. Please mention your condition during the free trial so the trainer can adjust the settings for your comfort and safety.'],
+      ['What should I wear for EMS?', 'Wear comfortable, dry clothing (no metal zippers or thick seams near the electrode areas). The gym provides the EMS suit. Bring a water bottle and a light towel.']
     ]
   },
   {
@@ -268,7 +284,14 @@ const branches = [
       ['Is the training clinically informed?', 'Yes — PCOS, thyroid, post-partum, menopause and joint-friendly programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ['Is Saidabad a women-only gym?', 'Yes. The Saidabad floor is women-only, with female trainers and a private, comfortable setting above Ratnadeep Supermarket in Zahoor Bagh.'],
       ['What equipment is on the Saidabad floor?', 'You will find strength machines, free weights, cardio equipment and space for mobility and one-to-one mobility work. Personal training is available if you want a trainer beside you.'],
-      ['Is EMS training available at Saidabad?', 'No. EMS training is offered at our Attapur branch only. Saidabad is a gym-only floor focused on strength, cardio and personal training.']
+      ['Is EMS training available at Saidabad?', 'No. EMS training is offered at our Attapur branch only. Saidabad is a gym-only floor focused on strength, cardio and personal training.'],
+      ['I\'m nervous about my first visit – what should I expect?', 'You\'ll receive a warm welcome, a tour of the quiet floor, and a complimentary body assessment with a female trainer who will guide you through the equipment. No judgment, just support. The floor is quietest mid-morning and early afternoon.'],
+      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
+      ['What if I have PCOS or thyroid conditions?', 'Our trainers specialize in hormone-related conditions. Programs are built around your doctor\'s guidance with strength-first plans and sensible cardio. We work with, not instead of, your medical guidance.'],
+      ['Is the gym suitable for women in their 40s, 50s, or 60s?', 'Yes. Members range from their 20s to their 60s, and the branch is a particularly easy place for beginners. Every programme is scaled to age, experience and medical history. Older members train with a trainer nearby on machines chosen for joints and balance.'],
+      ['Do you offer support for menopause symptoms?', 'Yes. We have hormone-friendly programmes focusing on bone health, joint comfort, and energy management. Many members find relief through our tailored strength and recovery routines.'],
+      ['What if I have diastasis recti (post‑partum)?', 'Our trainers are trained in post‑partum modifications. Please mention this during your trial so we can guide you to safe exercises.'],
+      ['What should I wear/bring to my first class?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   }
 ];
