@@ -297,6 +297,40 @@
     if (e.key === 'Escape') { closeEnquiry(); closeLightbox(); }
   });
 
+  /* ---------- Google Ads conversion tracking ---------- */
+  // Create conversion actions in Google Ads > Tools & Settings > Conversions.
+  // Two actions to create:
+  //   1. "WhatsApp enquiry"  (click on any wa.me link)
+  //   2. "Free trial enquiry" (enquiry form submit)
+  // Paste each action's "send_to" value below — it looks like:
+  //   AW-10953188977/xxxxxxxxxx
+  const CONVERSION_SEND_TO = 'AW-10953188977/CONVERSION_LABEL'; // <-- replace with your real send_to
+
+  function trackConversion(action) {
+    if (!CONVERSION_SEND_TO || CONVERSION_SEND_TO.includes('CONVERSION_LABEL')) return;
+    if (typeof gtag !== 'function') return;
+    try {
+      gtag('event', 'conversion', {
+        send_to: CONVERSION_SEND_TO,
+        value: 1.0,
+        currency: 'INR'
+      });
+    } catch (err) { /* no-op */ }
+  }
+
+  // Track WhatsApp clicks site-wide via event delegation
+  document.addEventListener('click', function (e) {
+    var link = e.target.closest('a[href*="wa.me"]');
+    if (link) trackConversion('whatsapp');
+  });
+
+  // Track enquiry form submissions (already opens WhatsApp)
+  if (enquiryForm) {
+    enquiryForm.addEventListener('submit', function () {
+      trackConversion('enquiry');
+    });
+  }
+
   /* ---------- Opening scene ---------- */
   var opening = document.getElementById('opening');
   if (opening) {
