@@ -24,6 +24,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Platinum Fitness Club — Women Exclusive — Attapur">
 <meta property="og:locale" content="en_IN">
+<link rel="llms" href="https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/llms.txt">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Women's Gym in Attapur, Hyderabad | Platinum Fitness Club">
 <meta name="twitter:description" content="Women-only gym in Attapur, Hyderabad. 4.9 from 666 Google reviews, 500+ members. EMS, Pilates, clinical training, free trial.">
@@ -255,8 +256,15 @@
         },
         {
           "@type": "Offer",
+          "name": "1 + 1 months",
+          "description": "Attapur package: one month of membership plus one month free, subject to seats available.",
+          "category": "Membership",
+          "availability": "https://schema.org/LimitedAvailability"
+        },
+        {
+          "@type": "Offer",
           "name": "3 months + 1 month free",
-          "description": "Current offer for new members: pay for three months and train for four, subject to seats available.",
+          "description": "Current offer for new members at the Attapur branch: pay for three months and train for four, subject to seats available.",
           "category": "Membership",
           "availability": "https://schema.org/LimitedAvailability"
         }
@@ -267,6 +275,18 @@
       "parentOrganization": {
         "@id": "https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/#organization"
       }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/#organization",
+      "name": "Platinum Fitness Club — Women Exclusive",
+      "url": "https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/",
+      "image": "https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/assets/img/og.png",
+      "logo": "https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/assets/img/logo.svg",
+      "sameAs": [
+        "https://www.facebook.com/womenexclusiveofficial",
+        "https://www.instagram.com/platinumwomenfitness"
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -585,6 +605,11 @@
         <p class="lede" style="margin-top:22px">Attapur is our highest-rated branch — 4.9 from 666 reviews — on the first floor of Shree Bhagya Laxmi Plaza, opposite Pillar 151.</p>
         <p class="body-muted" style="font-size:.95rem">Attapur is the club at its most complete: a large strength floor, a cardio zone, space for group classes and recovery rooms for after. Members come from Mehdipatnam, Tolichowki and Rajendranagar, and the evening floor has the energy of a club that has been at it for years.</p>
         <p class="body-muted" style="font-size:.95rem">If you are coming from the Financial District side, this is the straightest drive of the three. Come in the morning for a quieter floor, or after work when the music is up and the classes are full.</p>
+        <p class="body-muted" style="font-size:.95rem">
+          Every Attapur trainer is a woman, certified in strength and conditioning, and trained to work
+          with women at every life stage — PCOS, thyroid, menopause, post-partum and joint-friendly programmes,
+          all built around the guidance you bring from your doctor or physiotherapist.
+        </p>
         <div class="amenities">
           <span class="amenity"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg>Female trainers</span>
           <span class="amenity"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m3 8.5 3 3 7-7"/></svg>Pilates studio</span>
@@ -696,14 +721,31 @@
     </div>
   </section>
 
-  <section class="section section--tight offer grain">
-    <div class="wrap offer__inner">
-      <div class="offer__num" data-reveal>3+1<small>Months</small></div>
-      <div data-reveal data-reveal-delay="1">
-        <h2 class="offer__title">Pay for three months. Train for four.</h2>
-        <p class="offer__note">The current offer for new members at Attapur, subject to seats available. Message the branch for the plan sheet and we will confirm your inclusions in writing.</p>
+  <section class="section section--tight offer grain" aria-labelledby="offer-title">
+    <div class="container">
+      <div class="offer__head">
+        <span class="offer__tag" data-reveal>Attapur &middot; limited seats</span>
+        <h2 class="offer__title" id="offer-title" data-reveal data-reveal-delay="1">One plan to <em class="serif-italic">start.</em></h2>
       </div>
-      <a class="btn btn--light" href="https://wa.me/919849340257?text=Hi%2C%20I'd%20like%20to%20book%20a%20free%20trial%20at%20the%20Attapur%20branch." target="_blank" rel="noopener" data-reveal data-reveal-delay="2">Ask about 3+1 <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+      <div class="offer__plans">
+        <article class="offer__card" data-reveal>
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">1 + 1 months</h3>
+          </div>
+          <p class="offer__card-total">2 months total</p>
+          <p class="offer__card-detail">One month of membership plus one month free at the Attapur floor — a gentle two-month start with trainer support and a plan built around your body assessment.</p>
+          <a class="btn btn--light offer__btn" href="https://wa.me/919849340257?text=Hi%2C%20I'd%20like%20to%20book%20a%20free%20trial%20at%20the%20Attapur%20branch." target="_blank" rel="noopener">Book 1 + 1 on WhatsApp <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        </article>
+        <article class="offer__card" data-reveal data-reveal-delay="1">
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">3 + 1 months</h3>
+          </div>
+          <p class="offer__card-total">4 months total</p>
+          <p class="offer__card-detail">Current offer for new members at the Attapur branch: pay for three months and train for four, subject to seats available.</p>
+          <a class="btn btn--light offer__btn" href="https://wa.me/919849340257?text=Hi%2C%20I'd%20like%20to%20book%20a%20free%20trial%20at%20the%20Attapur%20branch." target="_blank" rel="noopener">Book 3 + 1 on WhatsApp <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
+        </article>
+      </div>
+      <p class="offer__note">Subject to seats available. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
     </div>
   </section>
 

@@ -224,7 +224,7 @@ const branches = [
       work: ['w-weights', 'w-cardio', 'w-latpull', 'w-bike'],
       gallery: ['w-cardio', 'w-bike', 'w-incl']
     },
-    title: "Women's Gym in Saidabad, Hyderabad | Neo Platinum Fitness",
+    title: "Women's Gym in Saidabad, Hyderabad | Platinum Fitness Club",
     meta: 'Women-only gym in Saidabad, Hyderabad. 5.0 from 40 Google reviews, 500+ members. Gym-only floor, female trainers, free trial.',
     rating: '5.0',
     reviews: '40',
@@ -496,6 +496,8 @@ function page(b) {
   const gbpUrl = `https://www.google.com/maps/search/${encodeURIComponent('Platinum Fitness Club Women Exclusive ' + b.short + ' Hyderabad')}`;
   const waUrl = `https://wa.me/${b.wa}?text=${encodeURIComponent(`Hi, I'd like to book a free trial at the ${b.short} branch.`)}`;
 
+  const sameAs = [SOCIAL.facebook, SOCIAL.instagram, ...(b.slug === 'saidabad' ? [SOCIAL.instagramSaidabad] : [])];
+
   const schema = {
     '@context': 'https://schema.org',
     '@graph': [
@@ -579,7 +581,24 @@ function page(b) {
                   availability: 'https://schema.org/LimitedAvailability'
                 }
               ]
-            : [
+            : b.slug === 'attapur'
+              ? [
+                  {
+                    '@type': 'Offer',
+                    name: '1 + 1 months',
+                    description: 'Attapur package: one month of membership plus one month free, subject to seats available.',
+                    category: 'Membership',
+                    availability: 'https://schema.org/LimitedAvailability'
+                  },
+                  {
+                    '@type': 'Offer',
+                    name: '3 months + 1 month free',
+                    description: 'Current offer for new members at the Attapur branch: pay for three months and train for four, subject to seats available.',
+                    category: 'Membership',
+                    availability: 'https://schema.org/LimitedAvailability'
+                  }
+                ]
+              : [
                 {
                   '@type': 'Offer',
                   name: '3 months + 1 month free',
@@ -593,6 +612,15 @@ function page(b) {
         publicAccess: false,
         smokingAllowed: false,
         parentOrganization: { '@id': `${BASE}/#organization` }
+      },
+      {
+        '@type': 'Organization',
+        '@id': `${BASE}/#organization`,
+        name: 'Platinum Fitness Club — Women Exclusive',
+        url: `${BASE}/`,
+        image: `${BASE}/assets/img/og.png`,
+        logo: `${BASE}/assets/img/logo.svg`,
+        sameAs,
       },
       {
         '@type': 'BreadcrumbList',
@@ -639,6 +667,7 @@ function page(b) {
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="${BRAND} — ${b.short}">
 <meta property="og:locale" content="en_IN">
+<link rel="llms" href="${BASE}/llms.txt">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${b.title}">
 <meta name="twitter:description" content="${b.meta}">
@@ -776,6 +805,11 @@ ${header(b)}
         <p class="lede" style="margin-top:22px">${b.intro}</p>
         <p class="body-muted" style="font-size:.95rem">${b.story[0]}</p>
         <p class="body-muted" style="font-size:.95rem">${b.story[1]}</p>
+        <p class="body-muted" style="font-size:.95rem">
+          Every ${b.short} trainer is a woman, certified in strength and conditioning, and trained to work
+          with women at every life stage — PCOS, thyroid, menopause, post-partum and joint-friendly programmes,
+          all built around the guidance you bring from your doctor or physiotherapist.
+        </p>
         <div class="amenities">
           ${b.amenities.map((a) => `<span class="amenity">${ico.check}${a}</span>`).join('\n          ')}
         </div>
@@ -881,6 +915,34 @@ ${header(b)}
         </article>
       </div>
       <p class="offer__note">Seats are limited and confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
+    </div>
+  </section>`
+      : b.slug === 'attapur'
+        ? `<section class="section section--tight offer grain" aria-labelledby="offer-title">
+    <div class="container">
+      <div class="offer__head">
+        <span class="offer__tag" data-reveal>Attapur &middot; limited seats</span>
+        <h2 class="offer__title" id="offer-title" data-reveal data-reveal-delay="1">One plan to <em class="serif-italic">start.</em></h2>
+      </div>
+      <div class="offer__plans">
+        <article class="offer__card" data-reveal>
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">1 + 1 months</h3>
+          </div>
+          <p class="offer__card-total">2 months total</p>
+          <p class="offer__card-detail">One month of membership plus one month free at the Attapur floor — a gentle two-month start with trainer support and a plan built around your body assessment.</p>
+          <a class="btn btn--light offer__btn" href="${waUrl}" target="_blank" rel="noopener">Book 1 + 1 on WhatsApp ${ico.arrow}</a>
+        </article>
+        <article class="offer__card" data-reveal data-reveal-delay="1">
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">3 + 1 months</h3>
+          </div>
+          <p class="offer__card-total">4 months total</p>
+          <p class="offer__card-detail">Current offer for new members at the Attapur branch: pay for three months and train for four, subject to seats available.</p>
+          <a class="btn btn--light offer__btn" href="${waUrl}" target="_blank" rel="noopener">Book 3 + 1 on WhatsApp ${ico.arrow}</a>
+        </article>
+      </div>
+      <p class="offer__note">Subject to seats available. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
     </div>
   </section>`
       : `<section class="section section--tight offer grain">

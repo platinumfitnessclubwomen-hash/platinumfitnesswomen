@@ -3,9 +3,14 @@
 > Women-only fitness club in Hyderabad, India, with branches in Malakpet, Attapur and Saidabad. Female trainers and clinically informed fitness for women of every age. We are fitness trainers, not doctors.
 
 ## Branches
-- [Malakpet](malakpet.html) — 1st Floor, Zudio Building, opp. Metro Pillar 1456, Anand Nagar Colony, Malakpet, Hyderabad 500036. Phone +91 92810 22896. Google rating 4.7 from 307 reviews.
-- [Attapur](attapur.html) — Plot 396, 1st Floor, Shree Bhagya Laxmi Plaza, opp. Pillar 151, Attapur, Hyderabad 500048. Phone +91 98493 40257. Google rating 4.9 from 666 reviews. EMS training is available at Attapur only.
-- [Saidabad](saidabad.html) — Neo Platinum Fitness Club, 1st Floor, above Ratnadeep Supermarket, Zahoor Bagh, Shankeshwar Bazar, Saidabad, Hyderabad 500059. Phone +91 92810 22891. Google rating 5.0 from 40 reviews. Gym-only floor; no group classes are advertised.
+- [Malakpet](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/malakpet.html) — 1st Floor, Zudio Building, opp. Metro Pillar 1456, Anand Nagar Colony, Malakpet, Hyderabad 500036. Phone +91 92810 22896. Google rating 4.7 from 307 reviews.
+- [Attapur](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/attapur.html) — Plot 396, 1st Floor, Shree Bhagya Laxmi Plaza, opp. Pillar 151, Attapur, Hyderabad 500048. Phone +91 98493 40257. Google rating 4.9 from 666 reviews. EMS training is available at Attapur only.
+- [Saidabad](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/saidabad.html) — Neo Platinum Fitness Club, 1st Floor, above Ratnadeep Supermarket, Zahoor Bagh, Shankeshwar Bazar, Saidabad, Hyderabad 500059. Phone +91 92810 22891. Google rating 5.0 from 40 reviews. Gym-only floor; no group classes are advertised.
+
+## Branches (Hindi)
+- मलकपेट — पहले माले, ज़ुडियो बिल्डिंग, मेट्रो पिलर नंबर 1456 के सामने, आनंद नगर कॉलोनी, हैदराबाद 500036। फोन +91 92810 22896।
+- अत्तापुर — पहले माले, श्री भाग्य लक्ष्मी प्लाजा, पिलर नंबर 151 के सामने, अत्तापुर, हैदराबाद 500048। फोन +91 98493 40257।
+- सईदाबाद — पहले माले, रतनदीप सुपरमार्केट के ऊपर, ज़हूर बाग़, शंकरेश्वर बाज़ार, हैदराबाद 500059। फोन +91 92810 22891।
 
 ## Membership and trials
 - Free trial session with a body assessment, Monday to Saturday.
