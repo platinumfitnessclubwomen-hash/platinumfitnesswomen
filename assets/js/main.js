@@ -181,7 +181,7 @@
   updateProgress();
 
   /* ---------- Gallery: gentle scroll parallax + lightbox ---------- */
-  var galleryImgs = Array.prototype.slice.call(document.querySelectorAll('.gallery__img'));
+  var galleryImgs = Array.prototype.slice.call(document.querySelectorAll('.gallery__img,.story__photo,.studio__photo,.experience__photo'));
   if (galleryImgs.length && !reduceMotion) {
     var galleryRaf = null;
     var moveGallery = function () {
