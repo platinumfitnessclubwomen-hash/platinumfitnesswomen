@@ -36,6 +36,15 @@ const stars = (n = 5) =>
 
 const photo = (name) => `assets/img/src/${name}.jpg`;
 
+/* Intrinsic dimensions (post-compression) for CLS-safe lazy images */
+const IMG_DIMS = {
+  'w-bike': [1067, 1600], 'w-cardio': [1400, 933], 'w-class1': [1600, 1067], 'w-class2': [1600, 1067],
+  'w-group': [1600, 1067], 'w-incl': [1067, 1600], 'w-latpull': [1067, 1600], 'w-lift': [1067, 1600],
+  'w-pair': [1067, 1600], 'w-power': [1400, 788], 'w-senior1': [1200, 800], 'w-senior2': [1054, 1600],
+  'w-trainer': [1067, 1600], 'w-trainer2': [1400, 935], 'w-weights': [1067, 1600]
+};
+const dimsFor = (p) => IMG_DIMS[String(p).split('/').pop().replace(/\.jpg$/, '')] || [1600, 1067];
+
 const fmt12 = (t) => {
   const [h, m] = t.split(':').map(Number);
   const suffix = h >= 12 ? 'pm' : 'am';
@@ -837,7 +846,7 @@ ${header(b)}
         </div>
       </div>
       <div class="story__art" data-reveal data-reveal-delay="2">
-        <img class="story__photo" src="${b.img.story}" alt="Women training at the ${b.short} branch" loading="lazy" decoding="async">
+        <img class="story__photo" src="${b.img.story}" alt="Women training at the ${b.short} branch" width="${dimsFor(b.img.story)[0]}" height="${dimsFor(b.img.story)[1]}" loading="lazy" decoding="async">
         <div class="story__frame" aria-hidden="true"></div>
         <span class="story__monogram" aria-hidden="true">${b.initials}</span>
         <div class="story__caption">
@@ -891,7 +900,7 @@ ${header(b)}
         ${b.img.gallery
           .map(
             (g, i) => `<figure class="gallery__item gallery__item--${i + 1}" data-reveal data-reveal-delay="${i}">
-          <img class="gallery__img" src="${photo(g)}" alt="Women training at Platinum ${b.short}" loading="lazy" decoding="async">
+          <img class="gallery__img" src="${photo(g)}" alt="Women training at Platinum ${b.short}" width="${dimsFor(g)[0]}" height="${dimsFor(g)[1]}" loading="lazy" decoding="async">
           <figcaption><span class="micro">0${i + 1} · ${b.short}</span><span>${['The strength floor', 'Trained by women', 'A floor that is yours'][i]}</span></figcaption>
         </figure>`
           )
