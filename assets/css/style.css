@@ -958,6 +958,24 @@ body.overlay-open{overflow:hidden}
   .enquiry__panel,.enquiry__backdrop,.opening__side,.opening__rule,.opening.is-done{animation-duration:.01ms}
 }
 
+
+/* ---------- 3D depth & motion ---------- */
+html.js [data-reveal]{transform:perspective(950px) rotateX(12deg) translateY(34px)}
+html.js .reveal-3d-left[data-reveal]{transform:perspective(1000px) rotateY(-14deg) translateY(30px)}
+html.js .reveal-3d-right[data-reveal]{transform:perspective(1000px) rotateY(14deg) translateY(30px)}
+html.js [data-reveal].is-in{transform:none}
+[data-tilt]{position:relative;transform-style:preserve-3d;will-change:transform}
+html.js .tilt-active[data-tilt]{transition:transform .12s ease-out,background .5s var(--ease),border-color .5s var(--ease),box-shadow .5s var(--ease)}
+[data-tilt]::after{content:"";position:absolute;inset:0;z-index:4;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(560px circle at var(--mx,50%) var(--my,50%),rgba(255,255,255,.16),transparent 45%)}
+@media (hover:hover){[data-tilt]:hover::after{opacity:1}}
+.glow-cursor{position:fixed;left:0;top:0;width:420px;height:420px;border-radius:50%;pointer-events:none;z-index:3;background:radial-gradient(circle,rgba(79,185,166,.13),transparent 62%);mix-blend-mode:screen}
+.to-top{position:fixed;right:20px;bottom:24px;z-index:95;width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--ink);color:var(--teal-bright);border:1px solid rgba(251,245,242,.25);box-shadow:0 16px 40px -12px rgba(22,15,26,.55);opacity:0;pointer-events:none;transform:translateY(14px) rotateX(25deg);transition:opacity .4s var(--ease),transform .4s var(--ease)}
+.to-top.is-visible{opacity:1;pointer-events:auto;transform:none}
+.to-top:hover{background:var(--teal)}
+.to-top svg{width:20px;height:20px}
+@media (max-width:980px){.to-top{bottom:88px}}
+@media (prefers-reduced-motion:reduce){.glow-cursor{display:none}[data-tilt]::after{display:none}html.js .reveal-3d-left[data-reveal],html.js .reveal-3d-right[data-reveal]{transform:none}}
+
 /* ---------- Responsive ---------- */
 @media (max-width:1240px){
   .header__cta .btn{display:none}

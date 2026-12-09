@@ -311,6 +311,71 @@
      and paste its real send_to label here before re-enabling. The placeholder stub was
      removed 2026-12-09 (Claude SEO audit) — it never fired. */
 
+  /* ---------- 3D tilt cards + cursor glow (desktop fine-pointer only) ---------- */
+  var finePointer = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (finePointer && !reduceMotion) {
+    document.querySelectorAll('[data-tilt]').forEach(function (el) {
+      var max = parseFloat(el.getAttribute('data-tilt')) || 6;
+      el.addEventListener('mousemove', function (e) {
+        var r = el.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        var px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
+        el.classList.add('tilt-active');
+        el.style.setProperty('--mx', (px * 100) + '%');
+        el.style.setProperty('--my', (py * 100) + '%');
+        el.style.transform = 'perspective(900px) rotateX(' + ((0.5 - py) * max).toFixed(2) + 'deg) rotateY(' + ((px - 0.5) * max).toFixed(2) + 'deg) translateY(-4px)';
+      });
+      el.addEventListener('mouseleave', function () { el.classList.remove('tilt-active'); el.style.transform = ''; });
+    });
+    var glow = document.createElement('div');
+    glow.className = 'glow-cursor';
+    glow.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(glow);
+    var gx = window.innerWidth / 2, gy = window.innerHeight / 2, gtx = gx, gty = gy;
+    document.addEventListener('mousemove', function (e) { gtx = e.clientX; gty = e.clientY; });
+    (function glowLoop() {
+      gx += (gtx - gx) * 0.12; gy += (gty - gy) * 0.12;
+      glow.style.transform = 'translate(' + (gx - 210) + 'px,' + (gy - 210) + 'px)';
+      window.requestAnimationFrame(glowLoop);
+    })();
+  }
+
+  /* ---------- Animated counters ---------- */
+  var counters = document.querySelectorAll('[data-count]');
+  if (counters.length) {
+    var runCounter = function (el) {
+      var target = parseFloat(el.getAttribute('data-count'));
+      var dec = parseInt(el.getAttribute('data-decimals') || '0', 10);
+      var suf = el.getAttribute('data-suffix') || '';
+      var fmt = function (v) { return v.toLocaleString('en-IN', { minimumFractionDigits: dec, maximumFractionDigits: dec }) + suf; };
+      if (reduceMotion || !('IntersectionObserver' in window)) { el.textContent = fmt(target); return; }
+      var start = null;
+      var step = function (ts) {
+        if (!start) start = ts;
+        var p = Math.min(1, (ts - start) / 1200);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = fmt(target * eased);
+        if (p < 1) window.requestAnimationFrame(step); else el.textContent = fmt(target);
+      };
+      window.requestAnimationFrame(step);
+    };
+    if ('IntersectionObserver' in window) {
+      var cio = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) { runCounter(en.target); cio.unobserve(en.target); } });
+      }, { threshold: 0.4 });
+      counters.forEach(function (el) { cio.observe(el); });
+    } else { counters.forEach(runCounter); }
+  }
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.querySelector('.to-top');
+  if (toTop) {
+    var toggleTop = function () { toTop.classList.toggle('is-visible', window.scrollY > 700); };
+    window.addEventListener('scroll', toggleTop, { passive: true });
+    toggleTop();
+    toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' }); });
+  }
+
   /* ---------- Opening scene ---------- */
   var opening = document.getElementById('opening');
   if (opening) {

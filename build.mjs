@@ -710,7 +710,7 @@ function page(b) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=4">
+<link rel="stylesheet" href="assets/css/style.css?v=5">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 ${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
@@ -770,7 +770,7 @@ ${header(b)}
           </div>
         </div>
 
-        <aside class="branch-panel" data-reveal data-reveal-delay="2" aria-label="Branch details">
+        <aside class="branch-panel reveal-3d-right" data-reveal data-reveal-delay="2" aria-label="Branch details">
           <div class="branch-panel__brand">
             <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive — ${b.short}" width="180" height="46">
             <span class="micro">${b.short} branch</span>
@@ -845,7 +845,7 @@ ${header(b)}
           ${b.amenities.map((a) => `<span class="amenity">${ico.check}${a}</span>`).join('\n          ')}
         </div>
       </div>
-      <div class="story__art" data-reveal data-reveal-delay="2">
+      <div class="story__art reveal-3d-left" data-reveal data-reveal-delay="2">
         <img class="story__photo" src="${b.img.story}" alt="Women training at the ${b.short} branch" width="${dimsFor(b.img.story)[0]}" height="${dimsFor(b.img.story)[1]}" loading="lazy" decoding="async">
         <div class="story__frame" aria-hidden="true"></div>
         <span class="story__monogram" aria-hidden="true">${b.initials}</span>
@@ -869,7 +869,7 @@ ${header(b)}
       <div class="programs">
         ${b.programmes
           .map(
-            (p, i) => `<article class="program program--wide program--photo" data-reveal data-reveal-delay="${i % 2}">
+            (p, i) => `<article class="program program--wide program--photo" data-tilt="6" data-reveal data-reveal-delay="${i % 2}">
           <div class="program__bg" style="background-image:url('${photo(b.img.work[i])}')" aria-hidden="true"></div>
           <div class="program__body">
             <div class="program__top">
@@ -899,7 +899,7 @@ ${header(b)}
       <div class="gallery">
         ${b.img.gallery
           .map(
-            (g, i) => `<figure class="gallery__item gallery__item--${i + 1}" data-reveal data-reveal-delay="${i}">
+            (g, i) => `<figure class="gallery__item gallery__item--${i + 1}" data-tilt="3" data-reveal data-reveal-delay="${i}">
           <img class="gallery__img" src="${photo(g)}" alt="Women training at Platinum ${b.short}" width="${dimsFor(g)[0]}" height="${dimsFor(g)[1]}" loading="lazy" decoding="async">
           <figcaption><span class="micro">0${i + 1} · ${b.short}</span><span>${['The strength floor', 'Trained by women', 'A floor that is yours'][i]}</span></figcaption>
         </figure>`
@@ -918,7 +918,7 @@ ${header(b)}
         <h2 class="offer__title" id="offer-title" data-reveal data-reveal-delay="1">Two ways to <em class="serif-italic">start.</em></h2>
       </div>
       <div class="offer__plans">
-        <article class="offer__card" data-reveal>
+        <article class="offer__card" data-tilt="5" data-reveal>
           <div class="offer__card-head">
             <h3 class="offer__card-name">6 + 1 months</h3>
           </div>
@@ -926,7 +926,7 @@ ${header(b)}
           <p class="offer__card-detail">Six months of membership plus one month free at the Saidabad floor. Trainer-led strength, cardio and mobility, with a plan built around your body assessment.</p>
           <a class="btn btn--light offer__btn" href="${waUrl}" target="_blank" rel="noopener">Book 6 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
-        <article class="offer__card" data-reveal data-reveal-delay="1">
+        <article class="offer__card" data-tilt="5" data-reveal data-reveal-delay="1">
           <div class="offer__card-head">
             <h3 class="offer__card-name">3 + 1 months</h3>
           </div>
@@ -946,7 +946,7 @@ ${header(b)}
         <h2 class="offer__title" id="offer-title" data-reveal data-reveal-delay="1">Two ways to <em class="serif-italic">start in Attapur.</em></h2>
       </div>
       <div class="offer__plans">
-        <article class="offer__card" data-reveal>
+        <article class="offer__card" data-tilt="5" data-reveal>
           <div class="offer__card-head">
             <h3 class="offer__card-name">1 + 1 months</h3>
           </div>
@@ -954,7 +954,7 @@ ${header(b)}
           <p class="offer__card-detail">One month of membership plus one month free at the Attapur floor — a gentle two-month start with trainer support and a plan built around your body assessment.</p>
           <a class="btn btn--light offer__btn" href="${waUrl}" target="_blank" rel="noopener">Book 1 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
-        <article class="offer__card" data-reveal data-reveal-delay="1">
+        <article class="offer__card" data-tilt="5" data-reveal data-reveal-delay="1">
           <div class="offer__card-head">
             <h3 class="offer__card-name">3 + 1 months</h3>
           </div>
@@ -1034,7 +1034,7 @@ ${header(b)}
           <p style="margin-top:20px">${b.local[0]}</p>
           <p>${b.local[1]}</p>
         </div>
-        <div class="local-note__stat" data-reveal data-reveal-delay="1">
+        <div class="local-note__stat reveal-3d-right" data-reveal data-reveal-delay="1">
           <div class="num">${b.members}</div>
           <div class="lbl">Active members at ${b.short}</div>
           <div class="hr"></div>
@@ -1083,7 +1083,7 @@ ${header(b)}
       <div class="reviews">
         ${b.quotes
           .map(
-            (q, i) => `<article class="review" data-reveal data-reveal-delay="${i}">
+            (q, i) => `<article class="review" data-tilt="4" data-reveal data-reveal-delay="${i}">
           <span class="review__stars" role="img" aria-label="${q.rating || 5} out of 5">${stars(q.rating || 5)}</span>
           <blockquote class="review__quote">“${q.text}”</blockquote>
           <div class="review__foot">
@@ -1160,9 +1160,10 @@ ${header(b)}
 
 </main>
 ${footer(b)}
+<button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg></button>
 ${enquiryModal(b.slug)}
 ${openingScene()}
-<script src="assets/js/main.js?v=3" defer></script>
+<script src="assets/js/main.js?v=4" defer></script>
 </body>
 </html>`;
 }
