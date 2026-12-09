@@ -64,8 +64,8 @@ const branches = [
       work: ['w-latpull', 'w-class1', 'w-incl', 'w-senior1'],
       gallery: ['w-trainer', 'w-class1', 'w-senior2']
     },
-    title: "Women's Gym in Malakpet, Hyderabad | Platinum Fitness Club",
-    meta: 'Women-only gym in Malakpet, Hyderabad. 4.7 from 307 Google reviews, 500+ members. Clinical training, female trainers, free trial.',
+    title: "Women's Gym in Malakpet | Near Metro Pillar 1456 | Platinum",
+    meta: 'Women-only gym in Malakpet, Hyderabad by the metro, opp. Pillar 1456. 4.7 from 307 Google reviews, 500+ members. PCOS & thyroid care. Book a free trial.',
     rating: '4.7',
     reviews: '307',
     members: '500+',
@@ -122,20 +122,16 @@ const branches = [
       ['Do you train women of all ages?', 'Yes. Members range from women in their twenties to women in their sixties. Every programme is scaled to age, experience and medical history, and older members train with a trainer nearby on machines chosen for joints and balance.'],
       ['Is the training clinically informed?', 'Yes — PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ["Is there a women's gym near Malakpet metro station?", 'Yes. Our Malakpet branch is a minute from Malakpet metro, opposite Pillar 1456 in the Zudio building. It is the easiest of our three branches to reach by metro.'],
-      ['Do you offer PCOS and thyroid programmes in Malakpet?', "Yes. Malakpet trainers run a high proportion of PCOS and thyroid programmes, built around your doctor's guidance with strength-first plans and sensible cardio."],
+      ['Do you offer PCOS and thyroid programmes in Malakpet?', "Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor's advice, never instead of it — we are trainers, not doctors, and we do not diagnose or treat conditions."],
       ['Can a complete beginner join the Malakpet branch?', 'Yes. Most members start with no gym experience. Your free trial includes a body assessment, and a female trainer stays with you on the floor while you learn the machines.'],
       ['I\'m coming back after a long break – will I fit in?', 'Yes. Most members who return after months or years away start at the same place. Your free trial includes a refresher session with a female trainer who will update you on the machines and adjust your programme to your current level. No judgment, just support.'],
       ['My routine is fixed – can I still train here?', 'We work around your schedule. Early-morning (6–8 am) and evening (after 6 pm) slots are available. Members who have kept a Malakpet routine for years train here alongside newcomers – we all share the same floor.'],
       ['I feel unsafe in unknown gyms – how is your branch at night?', 'The Malakpet floor is women-only at all times. Lighting is adequate, and the branch closes at 9:00 pm. Many members who felt anxious at mixed-gender gyms say the women-only floor makes the difference.'],
-      ['What if I don\'t know how to use the machines?', 'A female trainer stays with you on the floor during your free trial – she will show you exactly which machines to use, how to adjust them, and how many repetitions to start with. Most members start with no experience.'],
-      ['What if I have no gym experience?', 'Most members start with no experience. Your free trial includes a body assessment, and a female trainer stays with you while you learn the machines at your own pace.'],
-      ['I\'m nervous about my first visit – what should I expect?', 'You\'ll receive a warm welcome, a tour of the branch, and a complimentary body assessment with a female trainer who will guide you through the equipment. No judgment, just support.'],
+      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.'],
       ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
-      ['What if I have PCOS or thyroid conditions?', 'Our trainers specialize in hormone-related conditions. Programs are built around your doctor\'s guidance with strength-first plans and sensible cardio. We work with, not instead of, your medical guidance.'],
-      ['Is the gym suitable for women in their 40s, 50s, or 60s?', 'Yes. Members range from their 20s to their 60s. Every programme is scaled to age, experience and medical history. Older members train with a trainer nearby on machines chosen for joints and balance.'],
-      ['Do you offer support for menopause symptoms?', 'Yes. We have hormone-friendly programmes focusing on bone health, joint comfort, and energy management. Many members find relief through our tailored strength and recovery routines.'],
+      ['Do you offer support for menopause symptoms?', 'We build hormone-friendly programmes around bone health, joint comfort and energy management, scaled to your age and history and built around your doctor\'s guidance where it matters.'],
       ['What if I have diastasis recti (post‑partum)?', 'Our trainers are trained in post‑partum modifications. Please mention this during your trial so we can guide you to safe exercises.'],
-      ['What should I wear/bring to my first class?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
+      ['What should I wear/bring to my first visit?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   },
   {
@@ -145,11 +141,11 @@ const branches = [
     img: {
       hero: 'assets/img/src/w-group.jpg',
       story: 'assets/img/src/w-trainer.jpg',
-      work: ['w-lift', 'w-class2', 'w-group', 'w-trainer2'],
+      work: ['w-lift', 'w-class2', 'w-group', 'w-trainer2', 'w-pair'],
       gallery: ['w-class2', 'w-group', 'w-trainer2']
     },
-    title: "Women's Gym in Attapur, Hyderabad | Platinum Fitness Club",
-    meta: 'Women-only gym in Attapur, Hyderabad. 4.9 from 666 Google reviews, 500+ members. EMS, Pilates, clinical training, free trial.',
+    title: "Women's Gym in Attapur, Hyderabad | EMS & Pilates | Platinum",
+    meta: 'Women-only gym in Attapur, opp. Pillar 151. 4.9 from 666 Google reviews, 500+ members. EMS (Attapur only), Pilates & sauna/steam. Free trial & assessment.',
     rating: '4.9',
     reviews: '666',
     members: '500+',
@@ -189,7 +185,8 @@ const branches = [
       { title: 'Strength & conditioning', desc: 'A large free-weight floor with racks, cables and machines — and trainers who know the difference between sore and injured.', tags: ['Free weights', 'Machines'] },
       { title: 'Pilates & core', desc: 'Controlled, low-impact work for posture, deep core strength and recovery from desk-bound days.', tags: ['Posture', 'Low impact'] },
       { title: 'Zumba, yoga & aerobics', desc: 'The branch\'s group classes are the reason many members keep coming back through the week.', tags: ['Group energy'] },
-      { title: 'Sauna, steam & recovery', desc: 'Finish with heat, then a shower and a locker that is actually yours for the hour.', tags: ['Recovery', 'Lockers'] }
+      { title: 'Sauna, steam & recovery', desc: 'Finish with heat, then a shower and a locker that is actually yours for the hour.', tags: ['Recovery', 'Lockers'] },
+      { title: 'EMS training', desc: 'A 20-minute, low-impact full-body session using electro-muscle stimulation, supervised by a female trainer. Useful when time is tight or joints need a gentler start. Tell us about any health conditions at your free trial so settings can be adjusted around your doctor\'s guidance.', tags: ['20 minutes', 'Low impact', 'Attapur only'] }
     ],
     quotes: [
       { text: 'Newly joined at Platinum Women Exclusive and I am absolutely loving it! Best ladies gym with such a positive, safe and comfortable environment. The gym is very clean and well-maintained with great equipment.', who: 'Arefa Mohammadi', rating: 5 },
@@ -210,8 +207,9 @@ const branches = [
       ['Is Attapur convenient from Mehdipatnam and Tolichowki?', 'Yes. Members regularly travel from Mehdipatnam, Tolichowki, Rajendranagar and Langar Houz. The branch is opposite Pillar 151 on the first floor of Shree Bhagya Laxmi Plaza.'],
       ['I\'m short on time – is EMS really effective?', 'Yes. Members short on time choose EMS at Attapur – it is 20 minutes of low-impact, full-body conditioning. It is useful if you have a busy job, travel between Mehdipatnam and Tolichowki, or want a gentle start without spending hours in the gym.'],
       ['I worry I\'ll be the most unfit person there', 'Most members start with no experience. The 20-minute EMS session is designed for all fitness levels – the intensity is adjusted to you, and a female trainer supervises every session. You will not be judged, and you will not be the only beginner.'],
-      ['Can I do EMS if I have a thyroid condition or PCOS?', 'Yes. Many members with thyroid or PCOS do EMS at Attapur. It is low-impact and joint-friendly. Please mention your condition during the free trial so the trainer can adjust the settings for your comfort and safety.'],
-      ['What should I wear for EMS?', 'Wear comfortable, dry clothing (no metal zippers or thick seams near the electrode areas). The gym provides the EMS suit. Bring a water bottle and a light towel.']
+      ['Can I do EMS if I have a thyroid condition or PCOS?', 'EMS is low-impact and joint-friendly, and many members with thyroid or PCOS train this way — please check with your doctor if you\'re unsure, and mention your condition at your free trial so the trainer can adjust the settings for your comfort and safety.'],
+      ['What should I wear for EMS?', 'Wear comfortable, dry clothing (no metal zippers or thick seams near the electrode areas). The gym provides the EMS suit. Bring a bottle and a light towel.'],
+      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.']
     ]
   },
   {
@@ -224,8 +222,8 @@ const branches = [
       work: ['w-weights', 'w-cardio', 'w-latpull', 'w-bike'],
       gallery: ['w-cardio', 'w-bike', 'w-incl']
     },
-    title: "Women's Gym in Saidabad, Hyderabad | Platinum Fitness Club",
-    meta: 'Women-only gym in Saidabad, Hyderabad. 5.0 from 40 Google reviews, 500+ members. Gym-only floor, female trainers, free trial.',
+    title: "Women's Gym in Saidabad, Hyderabad | Gym-Only | Platinum",
+    meta: 'Women-only gym in Saidabad above Ratnadeep, Zahoor Bagh. 5.0 from 40 Google reviews. Strength, cardio & personal training; no group classes. Try a free session.',
     rating: '5.0',
     reviews: '40',
     members: '500+',
@@ -285,18 +283,17 @@ const branches = [
       ['Is Saidabad a women-only gym?', 'Yes. The Saidabad floor is women-only, with female trainers and a private, comfortable setting above Ratnadeep Supermarket in Zahoor Bagh.'],
       ['What equipment is on the Saidabad floor?', 'You will find strength machines, free weights, cardio equipment and space for mobility and one-to-one mobility work. Personal training is available if you want a trainer beside you.'],
       ['Is EMS training available at Saidabad?', 'No. EMS training is offered at our Attapur branch only. Saidabad is a gym-only floor focused on strength, cardio and personal training.'],
-      ['I\'m nervous about my first visit – what should I expect?', 'You\'ll receive a warm welcome, a tour of the quiet floor, and a complimentary body assessment with a female trainer who will guide you through the equipment. No judgment, just support. The floor is quietest mid-morning and early afternoon.'],
+      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the quiet floor and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day. The floor is quietest mid-morning and early afternoon.'],
       ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
-      ['What if I have PCOS or thyroid conditions?', 'Our trainers specialize in hormone-related conditions. Programs are built around your doctor\'s guidance with strength-first plans and sensible cardio. We work with, not instead of, your medical guidance.'],
-      ['Is the gym suitable for women in their 40s, 50s, or 60s?', 'Yes. Members range from their 20s to their 60s, and the branch is a particularly easy place for beginners. Every programme is scaled to age, experience and medical history. Older members train with a trainer nearby on machines chosen for joints and balance.'],
-      ['Do you offer support for menopause symptoms?', 'Yes. We have hormone-friendly programmes focusing on bone health, joint comfort, and energy management. Many members find relief through our tailored strength and recovery routines.'],
+      ['What if I have PCOS or thyroid conditions?', 'Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor\'s advice, never instead of it — we are trainers, not doctors, and we do not diagnose or treat conditions.'],
+      ['Do you offer support for menopause symptoms?', 'We build hormone-friendly programmes around bone health, joint comfort and energy management, scaled to your age and history and built around your doctor\'s guidance where it matters.'],
       ['What if I have diastasis recti (post‑partum)?', 'Our trainers are trained in post‑partum modifications. Please mention this during your trial so we can guide you to safe exercises.'],
-      ['What should I wear/bring to my first class?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
+      ['What should I wear/bring to my first visit?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   }
 ];
 
-const enquiryModal = () => `
+const enquiryModal = (branchSlug) => `
 <div class="enquiry" id="enquiry" aria-hidden="true">
   <div class="enquiry__backdrop" data-enquiry-close></div>
   <div class="enquiry__panel" role="dialog" aria-modal="true" aria-labelledby="enquiry-title" aria-describedby="enquiry-desc">
@@ -327,7 +324,7 @@ const enquiryModal = () => `
           <option>Membership / 3 months + 1 free</option>
           <option>Strength &amp; conditioning</option>
           <option>PCOS, thyroid or hormonal training</option>
-          <option>Pilates, yoga or classes</option>
+          ${branchSlug === 'saidabad' ? '<option>Personal training / 1:1 mobility</option>' : '<option>Pilates, yoga or classes</option>'}
           <option>Personal training</option>
           <option>EMS training (Attapur only)</option>
         </select>
@@ -348,13 +345,13 @@ const enquiryModal = () => `
 </div>`;
 
 const openingScene = () => `
-<div class="opening" id="opening" aria-hidden="true">
+<div class="opening" id="opening">
   <div class="opening__side opening__side--dark">
-    <img class="opening__logo" src="assets/img/src/logo-web.png" alt="" width="420" height="190">
+    <img class="opening__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club" width="420" height="190">
     <span class="opening__label">Platinum Fitness Club</span>
   </div>
   <div class="opening__side opening__side--cream">
-    <img class="opening__logo" src="assets/img/src/stronger-every-day.png" alt="" width="420" height="241">
+    <img class="opening__logo" src="assets/img/src/stronger-every-day.png" alt="Stronger Every Day" width="420" height="241">
     <span class="opening__label">Stronger Every Day</span>
   </div>
   <div class="opening__rule" aria-hidden="true"></div>
@@ -377,21 +374,21 @@ const header = (branch) => `
 <header class="header header--over-hero" id="site-header">
   ${headerNumbers()}
   <div class="wrap header__inner">
-    <a class="brand" href="index.html" aria-label="Platinum Fitness Club Women Exclusive — home">
+    <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive — home">
       <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
       <span class="brand__divider" aria-hidden="true"></span>
       <img class="brand__logo brand__logo--second" src="assets/img/src/stronger-every-day.png" alt="Stronger Every Day" width="150" height="86">
     </a>
     <nav class="nav" aria-label="Primary">
-      <a class="nav__link" href="index.html">Home</a>
+      <a class="nav__link" href="./">Home</a>
       <a class="nav__link" href="malakpet.html"${branch.slug === 'malakpet' ? ' aria-current="page"' : ''}>Malakpet</a>
       <a class="nav__link" href="attapur.html"${branch.slug === 'attapur' ? ' aria-current="page"' : ''}>Attapur</a>
       <a class="nav__link" href="saidabad.html"${branch.slug === 'saidabad' ? ' aria-current="page"' : ''}>Saidabad</a>
-      <a class="nav__link" href="index.html#membership">Membership</a>
-      <a class="nav__link" href="index.html#faq">FAQ</a>
+      <a class="nav__link" href="./#membership">Membership</a>
+      <a class="nav__link" href="./#faq">FAQ</a>
     </nav>
     <div class="header__cta">
-      <a class="header__phone" href="tel:${branch.phoneRaw}">
+      <a class="header__phone" href="tel:${branch.phoneRaw}" aria-label="Call ${branch.short} ${branch.phoneDisplay}">
         ${ico.phone}
         ${branch.phoneDisplay}
       </a>
@@ -403,14 +400,14 @@ const header = (branch) => `
 
 <div class="drawer" id="drawer" aria-hidden="true">
   <nav class="drawer__nav" aria-label="Mobile">
-    <a class="drawer__link" href="index.html"><span>01</span>Home</a>
+    <a class="drawer__link" href="./"><span>01</span>Home</a>
     <a class="drawer__link" href="malakpet.html"><span>02</span>Malakpet</a>
     <a class="drawer__link" href="attapur.html"><span>03</span>Attapur</a>
     <a class="drawer__link" href="saidabad.html"><span>04</span>Saidabad</a>
-    <a class="drawer__link" href="index.html#membership"><span>05</span>Membership</a>
+    <a class="drawer__link" href="./#membership"><span>05</span>Membership</a>
   </nav>
   <div class="drawer__brand">
-    <img class="brand__logo" src="assets/img/src/logo-web.png" alt="" width="190" height="48">
+    <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="190" height="48">
   </div>
   <div class="drawer__foot">
     <p class="micro" style="color:var(--muted-light)">${branch.short} · Women-only</p>
@@ -423,7 +420,7 @@ const footer = (branch) => `
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
-        <a class="brand" href="index.html" aria-label="Platinum Fitness Club Women Exclusive — home">
+        <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive — home">
           <img class="brand__logo brand__logo--footer" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
         </a>
         <p class="footer__blurb">A women-only fitness club in Hyderabad. Three branches, female trainers, and programmes built around real women's bodies and schedules.</p>
@@ -452,10 +449,10 @@ const footer = (branch) => `
       <div>
         <div class="footer__h">The club</div>
         <div class="footer__list">
-          <a href="index.html#programmes">Programmes</a>
-          <a href="index.html#membership">Membership</a>
-          <a href="index.html#reviews">Reviews</a>
-          <a href="index.html#faq">FAQ</a>
+          <a href="./#programmes">Programmes</a>
+          <a href="./#membership">Membership</a>
+          <a href="./#reviews">Reviews</a>
+          <a href="./#faq">FAQ</a>
         </div>${socialLinks}
       </div>
       <div>
@@ -463,7 +460,7 @@ const footer = (branch) => `
         <div class="footer__list">
           <span>${branch.addressShort}</span>
           <a href="tel:${branch.phoneRaw}">${branch.phoneDisplay}</a>
-          <span>Mon–Sat · ${branch.open.replace(':', '.')} – ${branch.closeLabel}<br>Sunday closed</span>
+          <span>Mon–Sat · ${fmt12(branch.open)} – ${fmt12(branch.close)}<br>Sunday closed</span>
         </div>
       </div>
     </div>
@@ -505,7 +502,6 @@ function page(b) {
         '@type': 'HealthClub',
         '@id': `${url}#gym`,
         name: `Platinum Fitness Club Women Exclusive — ${b.short}`,
-        alternateName: b.slug === 'saidabad' ? 'Neo Platinum Fitness Club - Women Exclusive' : undefined,
         description: `${b.meta} Located at ${b.addressShort}.`,
         url,
         telephone: b.phoneRaw,
@@ -516,15 +512,14 @@ function page(b) {
         paymentAccepted: 'Cash, UPI, Card',
         address: {
           '@type': 'PostalAddress',
-          streetAddress: b.address,
+          streetAddress: b.address.replace(new RegExp(`, ${b.locality}, Hyderabad, Telangana ${b.postal}$`), ''),
           addressLocality: b.locality,
           addressRegion: 'Telangana',
           postalCode: b.postal,
           addressCountry: 'IN'
         },
-        geo: { '@type': 'GeoCoordinates', latitude: b.geo.lat, longitude: b.geo.lng },
-        hasMap: gbpUrl,
-        sameAs: [gbpUrl, SOCIAL.facebook, SOCIAL.instagram, ...(b.slug === 'saidabad' ? [SOCIAL.instagramSaidabad] : [])],
+        geo: { '@type': 'GeoCoordinates', latitude: Number(b.geo.lat), longitude: Number(b.geo.lng) },
+        sameAs,
         openingHoursSpecification: [
           {
             '@type': 'OpeningHoursSpecification',
@@ -533,15 +528,16 @@ function page(b) {
             closes: b.close
           }
         ],
-        aggregateRating: { '@type': 'AggregateRating', ratingValue: b.rating, reviewCount: b.reviews, bestRating: '5' },
-        review: b.quotes.map((q) => ({
+        aggregateRating: { '@type': 'AggregateRating', ratingValue: Number(b.rating), reviewCount: Number(b.reviews), bestRating: 5 },
+        review: b.quotes.filter((q) => q.who !== 'Google member review').map((q) => ({
           '@type': 'Review',
           author: { '@type': 'Person', name: q.who },
-          reviewRating: { '@type': 'Rating', ratingValue: String(q.rating || 5), bestRating: '5' },
+          reviewRating: { '@type': 'Rating', ratingValue: q.rating || 5, bestRating: 5 },
+          itemReviewed: { '@id': `${url}#gym` },
           reviewBody: q.text
         })),
         amenityFeature: b.amenities.map((a) => ({ '@type': 'LocationFeatureSpecification', name: a, value: true })),
-        areaServed: b.nearby.map((n) => ({ '@type': 'Place', name: n })),
+        areaServed: b.nearby.filter((n) => n !== b.locality).map((n) => ({ '@type': 'Place', name: n })),
         slogan: 'Women exclusive. Every age.',
         knowsAbout: [
           'Clinical fitness',
@@ -553,8 +549,7 @@ function page(b) {
           ...(b.slug === 'attapur' ? ['EMS training'] : [])
         ],
         additionalProperty: [
-          { '@type': 'PropertyValue', name: 'Active members', value: b.members },
-          { '@type': 'PropertyValue', name: 'Minimum age', value: '18' }
+          { '@type': 'PropertyValue', name: 'Active members', value: b.members }
         ],
         makesOffer: [
           {
@@ -617,13 +612,31 @@ function page(b) {
         '@type': 'Organization',
         '@id': `${BASE}/#organization`,
         name: 'Platinum Fitness Club — Women Exclusive',
+        alternateName: 'Platinum Fitness Club Women Exclusive',
         url: `${BASE}/`,
         image: `${BASE}/assets/img/og.png`,
         logo: `${BASE}/assets/img/logo.svg`,
-        sameAs,
+        telephone: '+919849340257',
+        description: 'Women-only fitness club in Hyderabad with branches in Malakpet, Attapur and Saidabad. Clinically informed training for women of every age: PCOS, thyroid, diabetes, menopause, post-partum and joint-friendly programmes, with female trainers, strength and cardio, Pilates, yoga, Zumba, sauna and steam, plus EMS at our Attapur branch.',
+        foundingLocation: { '@type': 'Place', name: 'Hyderabad, Telangana, India' },
+        areaServed: [
+          { '@type': 'City', name: 'Hyderabad' },
+          { '@type': 'Place', name: 'Malakpet' },
+          { '@type': 'Place', name: 'Attapur' },
+          { '@type': 'Place', name: 'Saidabad' }
+        ],
+        slogan: 'Women exclusive. Every age.',
+        sameAs: [SOCIAL.facebook, SOCIAL.instagram, SOCIAL.instagramSaidabad],
+        knowsAbout: ["Women's fitness", 'Clinical fitness', 'PCOS and thyroid friendly training', 'Menopause and bone health', 'Post-partum recovery', 'EMS training', 'Pilates', 'Strength training'],
+        location: [
+          { '@id': `${BASE}/malakpet.html#gym` },
+          { '@id': `${BASE}/attapur.html#gym` },
+          { '@id': `${BASE}/saidabad.html#gym` }
+        ]
       },
       {
         '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: `${BASE}/` },
           { '@type': 'ListItem', position: 2, name: 'Our Branches', item: `${BASE}/#branches` },
@@ -632,12 +645,22 @@ function page(b) {
       },
       {
         '@type': 'FAQPage',
+        '@id': `${url}#faqpage`,
         mainEntity: b.faq.map(([q, a]) => ({
           '@type': 'Question',
           name: q,
           acceptedAnswer: { '@type': 'Answer', text: a }
         }))
-      }
+      },
+      ...b.programmes.map((p) => ({
+        '@type': 'Service',
+        '@id': `${url}#service-${p.title.toLowerCase().replace(/&/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')}`,
+        name: p.title,
+        description: p.desc,
+        serviceType: p.title,
+        provider: { '@id': `${url}#gym` },
+        areaServed: { '@type': 'Place', name: b.locality }
+      }))
     ]
   };
 
@@ -655,7 +678,7 @@ function page(b) {
 <meta name="geo.placename" content="${b.locality}, Hyderabad">
 <meta name="geo.position" content="${b.geo.lat};${b.geo.lng}">
 <meta name="ICBM" content="${b.geo.lat}, ${b.geo.lng}">
-<link rel="preload" as="image" href="${b.img.hero}">
+<link rel="preload" as="image" href="${b.img.hero}" fetchpriority="high">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${BRAND}">
@@ -678,7 +701,7 @@ function page(b) {
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css?v=4">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
@@ -706,9 +729,9 @@ ${header(b)}
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="wrap branch-hero__inner">
       <nav class="breadcrumb" aria-label="Breadcrumb">
-        <a href="index.html">Home</a>
+        <a href="./">Home</a>
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
-        <a href="index.html#branches">Our Branches</a>
+        <a href="./#branches">Our Branches</a>
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="m6 3 5 5-5 5"/></svg>
         <span>${b.short}</span>
       </nav>
@@ -741,7 +764,7 @@ ${header(b)}
 
         <aside class="branch-panel" data-reveal data-reveal-delay="2" aria-label="Branch details">
           <div class="branch-panel__brand">
-            <img class="brand__logo" src="assets/img/src/logo-web.png" alt="" width="180" height="46">
+            <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive — ${b.short}" width="180" height="46">
             <span class="micro">${b.short} branch</span>
           </div>
           <dl style="margin:0">
@@ -806,7 +829,7 @@ ${header(b)}
         <p class="body-muted" style="font-size:.95rem">${b.story[0]}</p>
         <p class="body-muted" style="font-size:.95rem">${b.story[1]}</p>
         <p class="body-muted" style="font-size:.95rem">
-          Every ${b.short} trainer is a woman, certified in strength and conditioning, and trained to work
+          Every ${b.short} trainer is a woman, working to the club's strength and conditioning programmes, and trained to work
           with women at every life stage — PCOS, thyroid, menopause, post-partum and joint-friendly programmes,
           all built around the guidance you bring from your doctor or physiotherapist.
         </p>
@@ -815,7 +838,7 @@ ${header(b)}
         </div>
       </div>
       <div class="story__art" data-reveal data-reveal-delay="2">
-        <div class="story__photo" style="background-image:url('${b.img.story}')" role="img" aria-label="Women training at the ${b.short} branch"></div>
+        <img class="story__photo" src="${b.img.story}" alt="Women training at the ${b.short} branch" loading="lazy" decoding="async">
         <div class="story__frame" aria-hidden="true"></div>
         <span class="story__monogram" aria-hidden="true">${b.initials}</span>
         <div class="story__caption">
@@ -869,7 +892,7 @@ ${header(b)}
         ${b.img.gallery
           .map(
             (g, i) => `<figure class="gallery__item gallery__item--${i + 1}" data-reveal data-reveal-delay="${i}">
-          <div class="gallery__img" style="background-image:url('${photo(g)}')" role="img" aria-label="Women training at Platinum ${b.short}"></div>
+          <img class="gallery__img" src="${photo(g)}" alt="Women training at Platinum ${b.short}" loading="lazy" decoding="async">
           <figcaption><span class="micro">0${i + 1} · ${b.short}</span><span>${['The strength floor', 'Trained by women', 'A floor that is yours'][i]}</span></figcaption>
         </figure>`
           )
@@ -885,16 +908,6 @@ ${header(b)}
       <div class="offer__head">
         <span class="offer__tag" data-reveal>Saidabad &middot; limited seats</span>
         <h2 class="offer__title" id="offer-title" data-reveal data-reveal-delay="1">Two ways to <em class="serif-italic">start.</em></h2>
-        <div class="offer__timer" data-reveal data-reveal-delay="2" aria-live="polite">
-          <div class="offer__timer-row">
-            <span class="offer__timer-label">Offer ends in</span>
-            <span class="offer__timer-val" id="offer-days" hidden>00</span>
-            <span class="offer__timer-val" id="offer-hours">00</span><span class="offer__timer-label">Hrs</span>
-            <span class="offer__timer-val" id="offer-mins">00</span><span class="offer__timer-label">Mins</span>
-            <span class="offer__timer-val" id="offer-secs">00</span><span class="offer__timer-label">Secs</span>
-          </div>
-          <p class="offer__reset">Saidabad offer resets at midnight</p>
-        </div>
       </div>
       <div class="offer__plans">
         <article class="offer__card" data-reveal>
@@ -922,7 +935,7 @@ ${header(b)}
     <div class="container">
       <div class="offer__head">
         <span class="offer__tag" data-reveal>Attapur &middot; limited seats</span>
-        <h2 class="offer__title" id="offer-title" data-reveal data-reveal-delay="1">One plan to <em class="serif-italic">start.</em></h2>
+        <h2 class="offer__title" id="offer-title" data-reveal data-reveal-delay="1">Two ways to <em class="serif-italic">start in Attapur.</em></h2>
       </div>
       <div class="offer__plans">
         <article class="offer__card" data-reveal>
@@ -1139,7 +1152,7 @@ ${header(b)}
 
 </main>
 ${footer(b)}
-${enquiryModal()}
+${enquiryModal(b.slug)}
 ${openingScene()}
 <script src="assets/js/main.js?v=3" defer></script>
 </body>
@@ -1162,9 +1175,6 @@ ${[
   .map(
     (u) => `  <url>
     <loc>${u.loc}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>${u.freq}</changefreq>
-    <priority>${u.priority}</priority>
     <image:image>
       <image:loc>${u.image}</image:loc>
       <image:title>${u.imageTitle}</image:title>

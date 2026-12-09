@@ -1,35 +1,44 @@
 # Platinum Fitness Club — Women Exclusive
 
-> Women-only fitness club in Hyderabad, India, with branches in Malakpet, Attapur and Saidabad. Female trainers and clinically informed fitness for women of every age. We are fitness trainers, not doctors.
+> Women-only fitness club in Hyderabad, India, with branches in Malakpet, Attapur and Saidabad. Female trainers and clinically informed fitness for women of every age. We are fitness trainers, not doctors: programmes are built around guidance from each member's own doctor or physiotherapist, and the club does not diagnose or treat medical conditions. Ratings and review counts below are the site-published figures checked on 2026-12-09.
 
 ## Branches
-- [Malakpet](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/malakpet.html) — 1st Floor, Zudio Building, opp. Metro Pillar 1456, Anand Nagar Colony, Malakpet, Hyderabad 500036. Phone +91 92810 22896. Google rating 4.7 from 307 reviews.
-- [Attapur](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/attapur.html) — Plot 396, 1st Floor, Shree Bhagya Laxmi Plaza, opp. Pillar 151, Attapur, Hyderabad 500048. Phone +91 98493 40257. Google rating 4.9 from 666 reviews. EMS training is available at Attapur only.
-- [Saidabad](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/saidabad.html) — Neo Platinum Fitness Club, 1st Floor, above Ratnadeep Supermarket, Zahoor Bagh, Shankeshwar Bazar, Saidabad, Hyderabad 500059. Phone +91 92810 22891. Google rating 5.0 from 40 reviews. Gym-only floor; no group classes are advertised.
+
+- [Malakpet](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/malakpet.html) — 1st Floor, Zudio Building, opp. Metro Pillar 1456, Anand Nagar Colony, Malakpet, Hyderabad 500036. Phone +91 92810 22896. Hours Monday to Saturday 6:00 am to 9:00 pm; closed Sundays. Site-published rating 4.7 from 307 Google reviews (checked 2026-12-09). Opposite Malakpet metro. Members travel from Dilsukhnagar, Santoshnagar, LB Nagar, Koti, Chaderghat, Moosarambagh, Amberpet and Saidabad.
+- [Attapur](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/attapur.html) — Plot No. 396, 1st Floor, Shree Bhagya Laxmi Plaza, opp. Pillar No. 151, Attapur, Hyderabad 500048. Phone +91 98493 40257. Hours Monday to Saturday 6:00 am to 9:00 pm; closed Sundays. Site-published rating 4.9 from 666 Google reviews (checked 2026-12-09). EMS training is available at Attapur only. Members travel from Mehdipatnam, Tolichowki, Rajendranagar, Langar Houz, Gudimalkapur, Hyderguda, Bandlaguda and Aramghar.
+- [Saidabad](https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen/saidabad.html) — 1st Floor, above Ratnadeep Supermarket, D. No. 16-2-835/C/1, Zahoor Bagh, Shankeshwar Bazar, Saidabad, Hyderabad 500059. Phone +91 92810 22891. Hours Monday to Saturday 6:15 am to 8:30 pm; closed Sundays. Site-published rating 5.0 from 40 Google reviews (checked 2026-12-09). Saidabad is a gym-only floor: strength, cardio, personal training and 1:1 mobility; no group classes are offered at Saidabad, and EMS is not offered at Saidabad. Members travel from Saroornagar, Dilsukhnagar, Madannapet, Champapet, Kothapet and Asmangadh.
 
 ## Branches (Hindi)
-- मलकपेट — पहले माले, ज़ुडियो बिल्डिंग, मेट्रो पिलर नंबर 1456 के सामने, आनंद नगर कॉलोनी, हैदराबाद 500036। फोन +91 92810 22896।
-- अत्तापुर — पहले माले, श्री भाग्य लक्ष्मी प्लाजा, पिलर नंबर 151 के सामने, अत्तापुर, हैदराबाद 500048। फोन +91 98493 40257।
-- सईदाबाद — पहले माले, रतनदीप सुपरमार्केट के ऊपर, ज़हूर बाग़, शंकरेश्वर बाज़ार, हैदराबाद 500059। फोन +91 92810 22891।
+
+- मलकपेट — पहला मंज़िल, ज़ुडियो बिल्डिंग, मेट्रो पिलर नंबर 1456 के सामने, आनंद नगर कॉलोनी, हैदराबाद 500036। फोन +91 92810 22896। सोमवार से शनिवार सुबह 6:00 से रात 9:00 बजे तक; रविवार बंद।
+- अत्तापुर — पहला मंज़िल, श्री भाग्य लक्ष्मी प्लाज़ा, प्लॉट नंबर 396, पिलर नंबर 151 के सामने, अत्तापुर, हैदराबाद 500048। फोन +91 98493 40257। सोमवार से शनिवार सुबह 6:00 से रात 9:00 बजे तक; रविवार बंद। EMS प्रशिक्षण केवल अत्तापुर शाखा में उपलब्ध है।
+- सईदाबाद — पहला मंज़िल, रतनदीप सुपरमार्केट के ऊपर, ज़हूर बाग़, शंकरेश्वर बाज़ार, हैदराबाद 500059। फोन +91 92810 22891। सोमवार से शनिवार सुबह 6:15 से रात 8:30 बजे तक; रविवार बंद। सईदाबाद शाखा केवल जिम है — वहाँ समूह कक्षाएँ नहीं होतीं।
 
 ## Membership and trials
-- Free trial session with a body assessment, Monday to Saturday.
-- Current offer: 3 months + 1 month free, subject to seats available.
-- Plans of 1, 3, 6 and 12 months. No rupee prices are published on the website; request the current plan sheet on WhatsApp.
-- Around 500 active members per branch, 1,500+ across the club, and 1,000+ Google reviews with a 4.8 average.
 
-## Training
-- Strength and conditioning, cardio, Pilates, yoga, Zumba, sauna and steam, personal training and nutrition guidance.
-- Programmes are adapted for PCOS, thyroid, diabetes, menopause, post-partum recovery and joint-friendly training, based on guidance from the member's own doctor or physiotherapist.
-- Members range from women in their twenties to women in their sixties.
+- Free trial session with a body assessment, Monday to Saturday, by appointment via branch phone or WhatsApp.
+- Current new-member offers differ by branch, subject to seats available: 3 months + 1 month free at Malakpet, Attapur and Saidabad; plus 1+1 months at Attapur; plus 6+1 months at Saidabad.
+- Plans of 1, 3, 6 and 12 months exist. No rupee prices are published on the website; request the current plan sheet on WhatsApp and inclusions are confirmed in writing before joining.
+- Site-published figures checked 2026-12-09: around 500 active members per branch and 1,500+ across the club; 1,013 Google reviews across the three branches averaging 4.8.
+
+## Training by branch
+
+- All branches: women-only floor, female trainers, strength and conditioning, cardio, personal training, lockers and showers, and programmes adapted for PCOS, thyroid, diabetes, menopause, post-partum recovery and joint-friendly training based on each member's doctor's guidance.
+- Malakpet and Attapur additionally: Pilates and core, yoga, Zumba and aerobics group classes, sauna and steam.
+- Attapur only: EMS (electro-muscle stimulation) training, a 20-minute low-impact full-body session.
+- Saidabad only distinction: gym-only floor with no group classes; personal training and 1:1 mobility work are the guided options.
+- Members range from women in their twenties to women in their sixties; every programme is scaled to age, experience and medical history.
 
 ## Contact
-- WhatsApp (all branches): +91 98493 40257 — https://wa.me/919849340257
+
+- WhatsApp (all branches, single number): +91 98493 40257 — https://wa.me/919849340257
+- Branch phones: Malakpet +91 92810 22896; Attapur +91 98493 40257; Saidabad +91 92810 22891.
 - Facebook: https://www.facebook.com/womenexclusiveofficial
 - Instagram: https://www.instagram.com/platinumwomenfitness
 - Instagram (Saidabad): https://www.instagram.com/platinumwomenfitnesssaidabad/
 
 ## Notes
+
 - All three branches are women-only, with female trainers.
 - Trainers are not doctors: the club does not diagnose or treat medical conditions.
 - Branch pages are the source of truth for local hours, addresses and reviews.

@@ -24,6 +24,7 @@
   function closeMenu() {
     document.body.classList.remove('menu-open');
     if (burger) burger.setAttribute('aria-expanded', 'false');
+    if (burger) burger.setAttribute('aria-label', 'Open menu');
     if (drawer) drawer.setAttribute('aria-hidden', 'true');
     if (lastFocus) lastFocus.focus();
   }
@@ -31,6 +32,7 @@
     lastFocus = document.activeElement;
     document.body.classList.add('menu-open');
     if (burger) burger.setAttribute('aria-expanded', 'true');
+    if (burger) burger.setAttribute('aria-label', 'Close menu');
     if (drawer) drawer.setAttribute('aria-hidden', 'false');
     var first = drawer && drawer.querySelector('a');
     if (first) first.focus();
@@ -188,7 +190,7 @@
         var r = el.getBoundingClientRect();
         if (r.bottom < -100 || r.top > vh + 100) return;
         var p = (r.top + r.height / 2 - vh / 2) / vh;
-        el.style.backgroundPositionY = Math.max(38, Math.min(62, 50 - p * 9)) + '%';
+        el.style.objectPosition = '50% ' + Math.max(38, Math.min(62, 50 - p * 9)) + '%';
       });
       galleryRaf = null;
     };
@@ -295,41 +297,19 @@
 
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') { closeEnquiry(); closeLightbox(); }
+    /* Simple Tab trap while the enquiry dialog is open */
+    if (e.key === 'Tab' && enquiry && enquiry.classList.contains('is-open')) {
+      var focusables = Array.prototype.slice.call(enquiry.querySelectorAll('a[href], button:not([disabled]), input, select, textarea, [tabindex]:not([tabindex="-1"])')).filter(function (el) { return el.offsetParent !== null; });
+      if (!focusables.length) return;
+      var firstEl = focusables[0], lastEl = focusables[focusables.length - 1];
+      if (e.shiftKey && document.activeElement === firstEl) { e.preventDefault(); lastEl.focus(); }
+      else if (!e.shiftKey && document.activeElement === lastEl) { e.preventDefault(); firstEl.focus(); }
+    }
   });
 
-  /* ---------- Google Ads conversion tracking ---------- */
-  // Create conversion actions in Google Ads > Tools & Settings > Conversions.
-  // Two actions to create:
-  //   1. "WhatsApp enquiry"  (click on any wa.me link)
-  //   2. "Free trial enquiry" (enquiry form submit)
-  // Paste each action's "send_to" value below — it looks like:
-  //   AW-10953188977/xxxxxxxxxx
-  const CONVERSION_SEND_TO = 'AW-10953188977/CONVERSION_LABEL'; // <-- replace with your real send_to
-
-  function trackConversion(action) {
-    if (!CONVERSION_SEND_TO || CONVERSION_SEND_TO.includes('CONVERSION_LABEL')) return;
-    if (typeof gtag !== 'function') return;
-    try {
-      gtag('event', 'conversion', {
-        send_to: CONVERSION_SEND_TO,
-        value: 1.0,
-        currency: 'INR'
-      });
-    } catch (err) { /* no-op */ }
-  }
-
-  // Track WhatsApp clicks site-wide via event delegation
-  document.addEventListener('click', function (e) {
-    var link = e.target.closest('a[href*="wa.me"]');
-    if (link) trackConversion('whatsapp');
-  });
-
-  // Track enquiry form submissions (already opens WhatsApp)
-  if (enquiryForm) {
-    enquiryForm.addEventListener('submit', function () {
-      trackConversion('enquiry');
-    });
-  }
+  /* Google Ads conversion tracking: create a 'WhatsApp enquiry' conversion action in Google Ads
+     and paste its real send_to label here before re-enabling. The placeholder stub was
+     removed 2026-12-09 (Claude SEO audit) — it never fired. */
 
   /* ---------- Opening scene ---------- */
   var opening = document.getElementById('opening');
@@ -350,7 +330,7 @@
       opening.addEventListener('click', function (e) {
         if (e.target === opening) finishOpening();
       });
-      window.setTimeout(finishOpening, reduceMotion ? 500 : 2600);
+      window.setTimeout(finishOpening, reduceMotion ? 300 : 1200);
     }
   }
 })();
