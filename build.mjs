@@ -710,7 +710,7 @@ function page(b) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=7">
+<link rel="stylesheet" href="assets/css/style.css?v=8">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 ${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
@@ -732,9 +732,10 @@ ${header(b)}
 
 <main id="main">
 
-  <section class="branch-hero grain">
+  <section class="branch-hero grain" data-word="${b.short}">
     <div class="branch-hero__photo" style="background-image:url('${b.img.hero}')" aria-hidden="true"></div>
     <div class="hero__glow" aria-hidden="true"></div>
+    <div class="spin-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">Women Only · Hyderabad · Stronger Every Day · </textPath></text><circle cx="60" cy="60" r="5" fill="#B76E79"/></svg></div>
     <div class="wrap branch-hero__inner">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="./">Home</a>
