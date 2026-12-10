@@ -1,4 +1,4 @@
-/* ==========================================================================
+﻿/* ==========================================================================
    Build the three branch pages + sitemap + robots.
    Run:  node build.mjs
    Edit the `branches` object to update copy, phone numbers, hours or offers.
@@ -6,7 +6,7 @@
 import { writeFileSync } from 'node:fs';
 
 const BASE = 'https://platinumfitnessclubwomenexclusive.com';
-const BRAND = 'Platinum Fitness Club — Women Exclusive';
+const BRAND = 'Platinum Fitness Club â€” Women Exclusive';
 const WA = '919849340257';
 const WA_DISPLAY = '98493 40257';
 
@@ -26,7 +26,7 @@ const socialLinks = `
         <div class="footer__list">
           <a href="${SOCIAL.facebook}" target="_blank" rel="noopener">Facebook</a>
           <a href="${SOCIAL.instagram}" target="_blank" rel="noopener">Instagram</a>
-          <a href="${SOCIAL.instagramSaidabad}" target="_blank" rel="noopener">Instagram — Saidabad</a>
+          <a href="${SOCIAL.instagramSaidabad}" target="_blank" rel="noopener">Instagram â€” Saidabad</a>
         </div>`;
 
 const stars = (n = 5) =>
@@ -91,23 +91,23 @@ const branches = [
     postal: '500036',
     geo: { lat: '17.37263', lng: '78.50519' },
     plus: '9GF4+33',
-    landmark: 'Opposite Metro Pillar No. 1456, in the Zudio building — first floor, look for the Platinum board.',
+    landmark: 'Opposite Metro Pillar No. 1456, in the Zudio building â€” first floor, look for the Platinum board.',
     metro: 'Malakpet metro station is a short walk away.',
     nearby: ['Dilsukhnagar', 'Santoshnagar', 'LB Nagar', 'Koti', 'Chaderghat', 'Moosarambagh', 'Amberpet', 'Saidabad'],
-    intro: 'Our Malakpet branch sits on the first floor of the Zudio building, a minute from Malakpet metro. It is the busiest of the three — and the one most members simply walk to.',
+    intro: 'Our Malakpet branch sits on the first floor of the Zudio building, a minute from Malakpet metro. It is the busiest of the three â€” and the one most members simply walk to.',
     story: [
       'The Malakpet branch is the club\'s city-side home: a full floor of strength and cardio equipment, a dedicated space for group classes, and separate changing rooms with lockers and showers. Being a minute from Malakpet metro makes it the easiest branch to reach before work or after a late shift.',
       'Trainers here run a high proportion of PCOS and thyroid programmes, and the early-morning crowd is a fixture. If you have been meaning to start but keep putting it off until "next month", this is the branch to walk into on a Monday.'
     ],
     amenities: ['Female trainers', 'Pilates & yoga', 'Zumba & aerobics', 'Cardio zone', 'Sauna & steam', 'Lockers & showers', 'PCOS & thyroid care'],
     reasons: [
-      ['A minute from the metro', 'Opposite Metro Pillar 1456, on the first floor of the Zudio building — easy before work, after college, or on the way home.'],
+      ['A minute from the metro', 'Opposite Metro Pillar 1456, on the first floor of the Zudio building â€” easy before work, after college, or on the way home.'],
       ['Clinically informed, at every age', 'PCOS, thyroid, diabetes and joint-friendly programmes, scaled from first-timers in their twenties to women in their sixties.'],
       ['Women on the floor, always', 'Female trainers, a women-only floor, and 500+ members who mostly live within a few kilometres of the branch.'],
       ['The busiest branch, for a reason', '4.7 from 307 reviews, and one of the highest volumes of PCOS and thyroid programmes in the club.']
     ],
     local: [
-      'If you are looking for a women\'s gym near Malakpet, Dilsukhnagar or LB Nagar, the branch is a short drive from all three. We are opposite Metro Pillar 1456 — the same building as Zudio — so the commute is one stop on the metro, or a straight run down the main road from Koti and Chaderghat.',
+      'If you are looking for a women\'s gym near Malakpet, Dilsukhnagar or LB Nagar, the branch is a short drive from all three. We are opposite Metro Pillar 1456 â€” the same building as Zudio â€” so the commute is one stop on the metro, or a straight run down the main road from Koti and Chaderghat.',
       'Members also travel from Santoshnagar, Moosarambagh, Amberpet and Saidabad. If you are coming by metro, get off at Malakpet and walk; if you are driving, call ahead and the team will point you to the entrance and the lift.'
     ],
     programmes: [
@@ -117,28 +117,28 @@ const branches = [
       { title: 'Cardio & group classes', desc: 'Treadmills, cross trainers and cycles, plus yoga, Zumba and aerobics through the week.', tags: ['Heart health', 'Group energy'] }
     ],
     quotes: [
-      { text: 'The equipment is clean and well-maintained, the staff is incredibly friendly and helpful … the atmosphere is motivating without being intimidating. I highly recommend it.', who: 'Hoor Banu', rating: 5 },
+      { text: 'The equipment is clean and well-maintained, the staff is incredibly friendly and helpful â€¦ the atmosphere is motivating without being intimidating. I highly recommend it.', who: 'Hoor Banu', rating: 5 },
       { text: 'The environment is safe, clean, and truly motivating for women of all fitness levels. A special shoutout to Trainer Raziya, who is understanding, approachable, and truly one of the best trainers.', who: 'Sudeeksha Thota', rating: 5 },
       { text: 'Hygienic, professional trainers, very comfortable environment to workout.', who: 'Google member review', rating: 5 },
       { text: 'Excellent gym ambience and peaceful place to do your workouts.', who: 'Google member review', rating: 5 }
     ],
     faq: [
       ['What are the Malakpet branch timings?', 'Monday to Saturday, 6:00 am to 9:00 pm. The branch is closed on Sundays.'],
-      ['Is there a free trial?', 'Yes — a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
+      ['Is there a free trial?', 'Yes â€” a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
       ['How do I reach the branch?', 'We are on the first floor of the Zudio building, opposite Metro Pillar No. 1456 in Anand Nagar Colony. Malakpet metro station is a short walk away.'],
       ['Do you have women trainers?', 'Yes. Our floor trainers are women, and they lead the strength, PCOS and thyroid programmes.'],
       ['Which areas do you serve?', 'Members travel to us from Malakpet, Dilsukhnagar, Santoshnagar, LB Nagar, Koti, Chaderghat, Moosarambagh, Amberpet and Saidabad.'],
       ['Do you train women of all ages?', 'Yes. Members range from women in their twenties to women in their sixties. Every programme is scaled to age, experience and medical history, and older members train with a trainer nearby on machines chosen for joints and balance.'],
-      ['Is the training clinically informed?', 'Yes — PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
+      ['Is the training clinically informed?', 'Yes â€” PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ["Is there a women's gym near Malakpet metro station?", 'Yes. Our Malakpet branch is a minute from Malakpet metro, opposite Pillar 1456 in the Zudio building. It is the easiest of our three branches to reach by metro.'],
-      ['Do you offer PCOS and thyroid programmes in Malakpet?', "Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor's advice, never instead of it — we are trainers, not doctors, and we do not diagnose or treat conditions."],
-      ['I\'m coming back after a long break – will I fit in?', 'Yes. Most members who return after months or years away start at the same place. Your free trial includes a refresher session with a female trainer who will update you on the machines and adjust your programme to your current level. No judgment, just support.'],
-      ['My routine is fixed – can I still train here?', 'We work around your schedule. Early-morning (6–8 am) and evening (after 6 pm) slots are available. Members who have kept a Malakpet routine for years train here alongside newcomers – we all share the same floor.'],
-      ['I feel unsafe in unknown gyms – how is your branch at night?', 'The Malakpet floor is women-only at all times. Lighting is adequate, and the branch closes at 9:00 pm. Many members who felt anxious at mixed-gender gyms say the women-only floor makes the difference.'],
-      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.'],
-      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
+      ['Do you offer PCOS and thyroid programmes in Malakpet?', "Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor's advice, never instead of it â€” we are trainers, not doctors, and we do not diagnose or treat conditions."],
+      ['I\'m coming back after a long break â€“ will I fit in?', 'Yes. Most members who return after months or years away start at the same place. Your free trial includes a refresher session with a female trainer who will update you on the machines and adjust your programme to your current level. No judgment, just support.'],
+      ['My routine is fixed â€“ can I still train here?', 'We work around your schedule. Early-morning (6â€“8 am) and evening (after 6 pm) slots are available. Members who have kept a Malakpet routine for years train here alongside newcomers â€“ we all share the same floor.'],
+      ['I feel unsafe in unknown gyms â€“ how is your branch at night?', 'The Malakpet floor is women-only at all times. Lighting is adequate, and the branch closes at 9:00 pm. Many members who felt anxious at mixed-gender gyms say the women-only floor makes the difference.'],
+      ['I\'m new to exercise â€” what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace â€” nobody is watching, and nobody judges a first day.'],
+      ['I\'m recovering from injury â€“ can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
       ['Do you offer support for menopause symptoms?', 'We build hormone-friendly programmes around bone health, joint comfort and energy management, scaled to your age and history and built around your doctor\'s guidance where it matters.'],
-      ['What if I have diastasis recti (post‑partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial so we can guide you to safe exercises.'],
+      ['What if I have diastasis recti (postâ€‘partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial so we can guide you to safe exercises.'],
       ['What should I wear/bring to my first visit?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   },
@@ -170,17 +170,17 @@ const branches = [
     postal: '500048',
     geo: { lat: '17.36145', lng: '78.42820' },
     plus: '9C6H+H7',
-    landmark: 'Opposite Pillar No. 151, first floor of Shree Bhagya Laxmi Plaza — above the shops, look for the Platinum board.',
+    landmark: 'Opposite Pillar No. 151, first floor of Shree Bhagya Laxmi Plaza â€” above the shops, look for the Platinum board.',
     metro: 'A short auto ride from Mehdipatnam and Tolichowki.',
     nearby: ['Mehdipatnam', 'Tolichowki', 'Rajendranagar', 'Langar Houz', 'Gudimalkapur', 'Hyderguda', 'Bandlaguda', 'Aramghar'],
-    intro: 'Attapur is our highest-rated branch — 4.9 from 666 reviews — on the first floor of Shree Bhagya Laxmi Plaza, opposite Pillar 151.',
+    intro: 'Attapur is our highest-rated branch â€” 4.9 from 666 reviews â€” on the first floor of Shree Bhagya Laxmi Plaza, opposite Pillar 151.',
     story: [
       'Attapur is the club at its most complete: a large strength floor, a cardio zone, space for group classes and recovery rooms for after. Members come from Mehdipatnam, Tolichowki and Rajendranagar, and the evening floor has the energy of a club that has been at it for years.',
       'If you are coming from the Financial District side, this is the straightest drive of the three. Come in the morning for a quieter floor, or after work when the music is up and the classes are full.'
     ],
     amenities: ['Female trainers', 'Pilates studio', 'EMS training', 'Sauna & steam', 'Group classes', 'Cardio zone', 'Lockers & showers', 'Nutrition guidance'],
     reasons: [
-      ['The club\'s most complete floor', 'Strength, cardio, group-class space and recovery rooms on one floor — the branch most members picture when they think of Platinum.'],
+      ['The club\'s most complete floor', 'Strength, cardio, group-class space and recovery rooms on one floor â€” the branch most members picture when they think of Platinum.'],
       ['4.9 from 666 reviews', 'Our highest-rated branch, and the one with the longest waiting list for evening classes.'],
       ['Clinically informed, at every age', 'PCOS, thyroid, diabetes, menopause and joint-friendly programmes, with trainers who scale load to age and history.'],
       ['A physiotherapy clinic in the same building', 'Attapur shares its address with a physiotherapy clinic, which makes it the easiest branch for members managing an injury alongside training.']
@@ -190,7 +190,7 @@ const branches = [
       'If you are searching for a women\'s gym near Attapur, call before you come and we will tell you exactly where to turn off the main road, where to park, and which lift takes you to the first floor.'
     ],
     programmes: [
-      { title: 'Strength & conditioning', desc: 'A large free-weight floor with racks, cables and machines — and trainers who know the difference between sore and injured.', tags: ['Free weights', 'Machines'] },
+      { title: 'Strength & conditioning', desc: 'A large free-weight floor with racks, cables and machines â€” and trainers who know the difference between sore and injured.', tags: ['Free weights', 'Machines'] },
       { title: 'Pilates & core', desc: 'Controlled, low-impact work for posture, deep core strength and recovery from desk-bound days.', tags: ['Posture', 'Low impact'] },
       { title: 'Zumba, yoga & aerobics', desc: 'The branch\'s group classes are the reason many members keep coming back through the week.', tags: ['Group energy'] },
       { title: 'Sauna, steam & recovery', desc: 'Finish with heat, then a shower and a locker that is actually yours for the hour.', tags: ['Recovery', 'Lockers'] },
@@ -198,26 +198,26 @@ const branches = [
     ],
     quotes: [
       { text: 'Newly joined at Platinum Women Exclusive and I am absolutely loving it! Best ladies gym with such a positive, safe and comfortable environment. The gym is very clean and well-maintained with great equipment.', who: 'Arefa Mohammadi', rating: 5 },
-      { text: 'I had a really good experience at Platinum Gym! Raziya Parveen Ma’am is an amazing personal trainer — very supportive, motivating, patient, and dedicated.', who: 'Sumaiya Firdous', rating: 5 },
+      { text: 'I had a really good experience at Platinum Gym! Raziya Parveen Maâ€™am is an amazing personal trainer â€” very supportive, motivating, patient, and dedicated.', who: 'Sumaiya Firdous', rating: 5 },
       { text: 'I am 62 years old, and I joined this gym one month ago. I really like the environment here. It is comfortable, positive, and welcoming. As a senior, I feel comfortable and confident working out here.', who: 'Shahnaz Parveen', rating: 5 },
       { text: 'The best thing about this place is its ambience and the facilities they provide.', who: 'Google member review', rating: 5 }
     ],
     faq: [
       ['What are the Attapur branch timings?', 'Monday to Saturday, 6:00 am to 9:00 pm. The branch is closed on Sundays.'],
-      ['Is there a free trial?', 'Yes — a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
+      ['Is there a free trial?', 'Yes â€” a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
       ['How do I reach the branch?', 'We are on the first floor of Shree Bhagya Laxmi Plaza, opposite Pillar No. 151 in Attapur. Look for the Platinum board above the shops.'],
       ['Do you have Pilates and sauna?', 'Yes. Pilates and core work are part of the class schedule, and sauna and steam are available as recovery facilities. Confirm current class timings with the branch.'],
       ['Which areas do you serve?', 'Members travel to us from Attapur, Mehdipatnam, Tolichowki, Rajendranagar, Langar Houz, Gudimalkapur, Hyderguda and Bandlaguda.'],
-      ['Do you train women of all ages?', 'Yes. Members range from women in their twenties to women in their sixties. Programming is scaled to age, experience and medical history — older members train with a trainer nearby, on machines chosen for joints and balance.'],
-      ['Is the training clinically informed?', 'Yes — PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
+      ['Do you train women of all ages?', 'Yes. Members range from women in their twenties to women in their sixties. Programming is scaled to age, experience and medical history â€” older members train with a trainer nearby, on machines chosen for joints and balance.'],
+      ['Is the training clinically informed?', 'Yes â€” PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ['Where can I do EMS training near Attapur?', 'EMS is available at our Attapur branch only. It is a 20-minute low-impact session, useful if you are short on time or need a gentler start. Malakpet and Saidabad do not offer EMS.'],
       ['Are there group classes at the Attapur branch?', 'Yes. Attapur has space for group classes including yoga, Zumba and aerobics. Check the weekly timetable with the branch when you book your trial.'],
       ['Is Attapur convenient from Mehdipatnam and Tolichowki?', 'Yes. Members regularly travel from Mehdipatnam, Tolichowki, Rajendranagar and Langar Houz. The branch is opposite Pillar 151 on the first floor of Shree Bhagya Laxmi Plaza.'],
-      ['I\'m short on time – is EMS really effective?', 'Yes. Members short on time choose EMS at Attapur – it is 20 minutes of low-impact, full-body conditioning. It is useful if you have a busy job, travel between Mehdipatnam and Tolichowki, or want a gentle start without spending hours in the gym.'],
-      ['I worry I\'ll be the most unfit person there', 'Most members start with no experience. The 20-minute EMS session is designed for all fitness levels – the intensity is adjusted to you, and a female trainer supervises every session. You will not be judged, and you will not be the only beginner.'],
-      ['Can I do EMS if I have a thyroid condition or PCOS?', 'EMS is low-impact and joint-friendly, and many members with thyroid or PCOS train this way — please check with your doctor if you\'re unsure, and mention your condition at your free trial so the trainer can adjust the settings for your comfort and safety.'],
+      ['I\'m short on time â€“ is EMS really effective?', 'Yes. Members short on time choose EMS at Attapur â€“ it is 20 minutes of low-impact, full-body conditioning. It is useful if you have a busy job, travel between Mehdipatnam and Tolichowki, or want a gentle start without spending hours in the gym.'],
+      ['I worry I\'ll be the most unfit person there', 'Most members start with no experience. The 20-minute EMS session is designed for all fitness levels â€“ the intensity is adjusted to you, and a female trainer supervises every session. You will not be judged, and you will not be the only beginner.'],
+      ['Can I do EMS if I have a thyroid condition or PCOS?', 'EMS is low-impact and joint-friendly, and many members with thyroid or PCOS train this way â€” please check with your doctor if you\'re unsure, and mention your condition at your free trial so the trainer can adjust the settings for your comfort and safety.'],
       ['What should I wear for EMS?', 'Wear comfortable, dry clothing (no metal zippers or thick seams near the electrode areas). The gym provides the EMS suit. Bring a bottle and a light towel.'],
-      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.']
+      ['I\'m new to exercise â€” what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace â€” nobody is watching, and nobody judges a first day.']
     ]
   },
   {
@@ -248,54 +248,54 @@ const branches = [
     postal: '500059',
     geo: { lat: '17.35850', lng: '78.51900' },
     plus: '9G59+CJ',
-    landmark: 'Above Ratnadeep Supermarket on the first floor, at Zahoor Bagh — the entrance is from the Shankeshwar Bazar side.',
+    landmark: 'Above Ratnadeep Supermarket on the first floor, at Zahoor Bagh â€” the entrance is from the Shankeshwar Bazar side.',
     metro: 'A short ride from Dilsukhnagar and Malakpet.',
     nearby: ['Saidabad', 'Saroornagar', 'Dilsukhnagar', 'Madannapet', 'Champapet', 'Kothapet', 'Malakpet', 'Asmangadh'],
-    intro: 'Our newest branch, above Ratnadeep Supermarket in Saidabad — 5.0 from 40 reviews, with new equipment and a calmer floor. Saidabad is a gym-only floor: no group classes, just equipment, space and trainers.',
+    intro: 'Our newest branch, above Ratnadeep Supermarket in Saidabad â€” 5.0 from 40 reviews, with new equipment and a calmer floor. Saidabad is a gym-only floor: no group classes, just equipment, space and trainers.',
     story: [
-      'Saidabad opened most recently, which means the equipment is new, the floor is quiet, and the trainers have time for women who are just starting. It is smaller and calmer than Attapur — many members describe it as the easiest place to begin.',
-      'Being above Ratnadeep means errands and a workout fit into one trip. Come in the morning for a nearly empty floor, or in the early evening for a one-to-one session. There are no group classes on this floor — the equipment is yours when you need it.'
+      'Saidabad opened most recently, which means the equipment is new, the floor is quiet, and the trainers have time for women who are just starting. It is smaller and calmer than Attapur â€” many members describe it as the easiest place to begin.',
+      'Being above Ratnadeep means errands and a workout fit into one trip. Come in the morning for a nearly empty floor, or in the early evening for a one-to-one session. There are no group classes on this floor â€” the equipment is yours when you need it.'
     ],
     amenities: ['Female trainers', 'New equipment', 'Strength & cardio', 'Personal training', '1:1 mobility work', 'Lockers & showers', 'PCOS & thyroid care'],
     reasons: [
-      ['New equipment, quieter floor', 'Our newest branch means newer machines, a calmer floor and more of a trainer\'s time — particularly in the morning.'],
+      ['New equipment, quieter floor', 'Our newest branch means newer machines, a calmer floor and more of a trainer\'s time â€” particularly in the morning.'],
       ['The easiest place to begin', 'Many members start here. Personal training is available for the first few weeks if you would like someone beside you.'],
       ['Clinically informed, at every age', 'PCOS, thyroid, post-partum and joint-friendly programmes, scaled for women from their twenties to their sixties.'],
-      ['Above Ratnadeep', 'Errands and a workout in one trip — the branch is on the first floor, with the entrance from the Shankeshwar Bazar side.']
+      ['Above Ratnadeep', 'Errands and a workout in one trip â€” the branch is on the first floor, with the entrance from the Shankeshwar Bazar side.']
     ],
     local: [
       'For women in Saidabad, Saroornagar and Champapet, this is the closest Platinum branch. We are above Ratnadeep Supermarket at Zahoor Bagh, Shankeshwar Bazar, with members travelling in from Madannapet, Kothapet, Dilsukhnagar and Malakpet.',
-      'If you are looking for a women\'s gym near Saidabad, call the branch and we will walk you through the entrance, the lift and the timings — the floor is quietest mid-morning and early afternoon.'
+      'If you are looking for a women\'s gym near Saidabad, call the branch and we will walk you through the entrance, the lift and the timings â€” the floor is quietest mid-morning and early afternoon.'
     ],
     programmes: [
-      { title: 'Personal training', desc: 'One-to-one coaching for your first three months — the fastest way to learn the machines and build a habit.', tags: ['1:1', 'Beginners'] },
+      { title: 'Personal training', desc: 'One-to-one coaching for your first three months â€” the fastest way to learn the machines and build a habit.', tags: ['1:1', 'Beginners'] },
       { title: 'Strength for beginners', desc: 'A gentle, progressive introduction to weights, with a trainer beside you for the first sessions.', tags: ['Beginners', 'Form coaching'] },
       { title: 'Mobility & stretching', desc: 'One-to-one mobility and stretching work for posture, joints and the kind of calm a busy week takes away.', tags: ['1:1', 'Mobility'] },
       { title: 'Cardio & conditioning', desc: 'Treadmills, cross trainers and cycles for heart health and stamina, with a trainer on hand to set the pace.', tags: ['Cardio', 'All ages'] }
     ],
     quotes: [
       { text: 'Excellent gym with top-notch equipment and very flexible timings! The machines are all well-maintained and modern, perfect for both beginners and pros. Trainers are supportive and the atmosphere is very motivating.', who: 'Hena marryam', rating: 5 },
-      { text: 'Feeling so delighted and healthy after joining here — from equipment to ambience everything is modern, the trainers and staff are also so knowledgeable and approachable. I definitely recommend to everyone.', who: 'porika shilpa', rating: 5 },
-      { text: 'Really enjoying my experience here so far! The gym has a very comfortable and welcoming atmosphere with a clean, spacious and well-maintained environment. Even though I travel around 20 minutes to get here, I genuinely feel it’s worth the journey.', who: 'Hari Priya', rating: 5 },
+      { text: 'Feeling so delighted and healthy after joining here â€” from equipment to ambience everything is modern, the trainers and staff are also so knowledgeable and approachable. I definitely recommend to everyone.', who: 'porika shilpa', rating: 5 },
+      { text: 'Really enjoying my experience here so far! The gym has a very comfortable and welcoming atmosphere with a clean, spacious and well-maintained environment. Even though I travel around 20 minutes to get here, I genuinely feel itâ€™s worth the journey.', who: 'Hari Priya', rating: 5 },
       { text: 'A newly opened place with a very positive and comfortable atmosphere.', who: 'Google member review', rating: 5 }
     ],
     faq: [
       ['What are the Saidabad branch timings?', 'Monday to Saturday, 6:15 am to 8:30 pm. The branch is closed on Sundays.'],
-      ['Is there a free trial?', 'Yes — a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
+      ['Is there a free trial?', 'Yes â€” a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
       ['How do I reach the branch?', 'We are on the first floor above Ratnadeep Supermarket at Zahoor Bagh, Shankeshwar Bazar, Saidabad. The entrance is from the Shankeshwar Bazar side.'],
       ['Is this a good branch for beginners?', 'Yes. Saidabad is our newest and calmest floor, and personal training is available if you would like a trainer beside you for the first few weeks.'],
       ['Do you run group classes at Saidabad?', 'No. Saidabad is a gym-only branch with no group classes on the floor. What you get is a quiet, well-equipped gym with female trainers, strength and cardio machines, personal training and one-to-one mobility work. If you want yoga, Pilates, Zumba or aerobics classes, our Malakpet and Attapur branches run those through the week.'],
       ['Which areas do you serve?', 'Members travel to us from Saidabad, Saroornagar, Dilsukhnagar, Madannapet, Champapet, Kothapet, Malakpet and Asmangadh.'],
       ['Do you train women of all ages?', 'Yes. Members range from women in their twenties to women in their sixties, and the branch is a particularly easy place for beginners. Every programme is scaled to age, experience and medical history.'],
-      ['Is the training clinically informed?', 'Yes — PCOS, thyroid, post-partum, menopause and joint-friendly programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
+      ['Is the training clinically informed?', 'Yes â€” PCOS, thyroid, post-partum, menopause and joint-friendly programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ['Is Saidabad a women-only gym?', 'Yes. The Saidabad floor is women-only, with female trainers and a private, comfortable setting above Ratnadeep Supermarket in Zahoor Bagh.'],
       ['What equipment is on the Saidabad floor?', 'You will find strength machines, free weights, cardio equipment and space for mobility and one-to-one mobility work. Personal training is available if you want a trainer beside you.'],
       ['Is EMS training available at Saidabad?', 'No. EMS training is offered at our Attapur branch only. Saidabad is a gym-only floor focused on strength, cardio and personal training.'],
-      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the quiet floor and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day. The floor is quietest mid-morning and early afternoon.'],
-      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
-      ['What if I have PCOS or thyroid conditions?', 'Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor\'s advice, never instead of it — we are trainers, not doctors, and we do not diagnose or treat conditions.'],
+      ['I\'m new to exercise â€” what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the quiet floor and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace â€” nobody is watching, and nobody judges a first day. The floor is quietest mid-morning and early afternoon.'],
+      ['I\'m recovering from injury â€“ can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
+      ['What if I have PCOS or thyroid conditions?', 'Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor\'s advice, never instead of it â€” we are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ['Do you offer support for menopause symptoms?', 'We build hormone-friendly programmes around bone health, joint comfort and energy management, scaled to your age and history and built around your doctor\'s guidance where it matters.'],
-      ['What if I have diastasis recti (post‑partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial so we can guide you to safe exercises.'],
+      ['What if I have diastasis recti (postâ€‘partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial so we can guide you to safe exercises.'],
       ['What should I wear/bring to my first visit?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   }
@@ -308,9 +308,9 @@ const enquiryModal = (branchSlug) => `
     <button class="enquiry__close" type="button" data-enquiry-close aria-label="Close enquiry form">&times;</button>
     <div class="enquiry__head">
       <img class="enquiry__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="180" height="46">
-      <p class="eyebrow">Women-only · Hyderabad</p>
+      <p class="eyebrow">Women-only Â· Hyderabad</p>
       <h2 class="display-m" id="enquiry-title">We're here to help</h2>
-      <p id="enquiry-desc">Tell us what you need. Answers open in WhatsApp ${WA_DISPLAY} — we'll reply within hours.</p>
+      <p id="enquiry-desc">Tell us what you need. Answers open in WhatsApp ${WA_DISPLAY} â€” we'll reply within hours.</p>
     </div>
     <form class="enquiry__form" id="enquiry-form">
       <label>
@@ -320,9 +320,9 @@ const enquiryModal = (branchSlug) => `
       <label>
         <span>Branch</span>
         <select name="branch" required>
-          <option value="malakpet">Malakpet — opposite Metro Pillar 1456, Zudio building</option>
-          <option value="attapur">Attapur — first floor Shree Bhagya Laxmi Plaza, opposite Pillar 151</option>
-          <option value="saidabad">Saidabad — first floor above Ratnadeep Supermarket, Zahoor Bagh</option>
+          <option value="malakpet">Malakpet â€” opposite Metro Pillar 1456, Zudio building</option>
+          <option value="attapur">Attapur â€” first floor Shree Bhagya Laxmi Plaza, opposite Pillar 151</option>
+          <option value="saidabad">Saidabad â€” first floor above Ratnadeep Supermarket, Zahoor Bagh</option>
         </select>
       </label>
       <label>
@@ -339,14 +339,14 @@ const enquiryModal = (branchSlug) => `
       </label>
       <label>
         <span>Anything else?</span>
-        <textarea name="message" rows="3" placeholder="Your goals, age group, any injuries or health considerations…"></textarea>
+        <textarea name="message" rows="3" placeholder="Your goals, age group, any injuries or health considerationsâ€¦"></textarea>
       </label>
       <div class="enquiry__cta">
         <button class="btn btn--teal" type="submit">
           Continue to WhatsApp
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
         </button>
-        <a class="enquiry__fallback" href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp · ${WA_DISPLAY} ↗</a>
+        <a class="enquiry__fallback" href="https://wa.me/${WA}" target="_blank" rel="noopener">WhatsApp Â· ${WA_DISPLAY} â†—</a>
       </div>
     </form>
   </div>
@@ -382,7 +382,7 @@ const header = (branch) => `
 <header class="header header--over-hero" id="site-header">
   ${headerNumbers()}
   <div class="wrap header__inner">
-    <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive — home">
+    <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive â€” home">
       <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
       <span class="brand__divider" aria-hidden="true"></span>
       <img class="brand__logo brand__logo--second" src="assets/img/src/stronger-every-day.png" alt="Stronger Every Day" width="150" height="86">
@@ -418,7 +418,7 @@ const header = (branch) => `
     <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="190" height="48">
   </div>
   <div class="drawer__foot">
-    <p class="micro" style="color:var(--muted-light)">${branch.short} · Women-only</p>
+    <p class="micro" style="color:var(--muted-light)">${branch.short} Â· Women-only</p>
     <a class="drawer__phone" href="tel:${branch.phoneRaw}">${branch.phoneDisplay}</a>
   </div>
 </div>`;
@@ -428,7 +428,7 @@ const footer = (branch) => `
   <div class="wrap">
     <div class="footer__grid">
       <div class="footer__brand">
-        <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive — home">
+        <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive â€” home">
           <img class="brand__logo brand__logo--footer" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
         </a>
         <p class="footer__blurb">A women-only fitness club in Hyderabad. Three branches, female trainers, and programmes built around real women's bodies and schedules.</p>
@@ -468,13 +468,13 @@ const footer = (branch) => `
         <div class="footer__list">
           <span>${branch.addressShort}</span>
           <a href="tel:${branch.phoneRaw}">${branch.phoneDisplay}</a>
-          <span>Mon–Sat · ${fmt12(branch.open)} – ${fmt12(branch.close)}<br>Sunday closed</span>
+          <span>Monâ€“Sat Â· ${fmt12(branch.open)} â€“ ${fmt12(branch.close)}<br>Sunday closed</span>
         </div>
       </div>
     </div>
     <div class="footer__bottom">
-      <span>© <span data-year>2026</span> Platinum Fitness Club — Women Exclusive. All rights reserved.</span>
-      <span>Malakpet · Attapur · Saidabad, Hyderabad</span>
+      <span>Â© <span data-year>2026</span> Platinum Fitness Club â€” Women Exclusive. All rights reserved.</span>
+      <span>Malakpet Â· Attapur Â· Saidabad, Hyderabad</span>
     </div>
   </div>
 </footer>
@@ -509,13 +509,13 @@ function page(b) {
       {
         '@type': 'HealthClub',
         '@id': `${url}#gym`,
-        name: `Platinum Fitness Club Women Exclusive — ${b.short}`,
+        name: `Platinum Fitness Club Women Exclusive â€” ${b.short}`,
         description: `${b.meta} Located at ${b.addressShort}.`,
         url,
         telephone: b.phoneRaw,
         image: `${BASE}/assets/img/og.png`,
         logo: `${BASE}/assets/img/logo.svg`,
-        priceRange: '₹₹',
+        priceRange: 'â‚¹â‚¹',
         currenciesAccepted: 'INR',
         paymentAccepted: 'Cash, UPI, Card',
         address: {
@@ -619,7 +619,7 @@ function page(b) {
       {
         '@type': 'Organization',
         '@id': `${BASE}/#organization`,
-        name: 'Platinum Fitness Club — Women Exclusive',
+        name: 'Platinum Fitness Club â€” Women Exclusive',
         alternateName: 'Platinum Fitness Club Women Exclusive',
         url: `${BASE}/`,
         image: `${BASE}/assets/img/og.png`,
@@ -696,21 +696,21 @@ function page(b) {
 <meta property="og:image" content="${BASE}/assets/img/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="${BRAND} — ${b.short}">
+<meta property="og:image:alt" content="${BRAND} â€” ${b.short}">
 <meta property="og:locale" content="en_IN">
 <link rel="llms" href="${BASE}/llms.txt">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${b.title}">
 <meta name="twitter:description" content="${b.meta}">
 <meta name="twitter:image" content="${BASE}/assets/img/og.png">
-<meta name="twitter:image:alt" content="${BRAND} — ${b.short}">
+<meta name="twitter:image:alt" content="${BRAND} â€” ${b.short}">
 
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=8">
+<link rel="stylesheet" href="assets/css/style.css?v=9">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 ${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
@@ -735,7 +735,7 @@ ${header(b)}
   <section class="branch-hero grain" data-word="${b.short}">
     <div class="branch-hero__photo" style="background-image:url('${b.img.hero}')" aria-hidden="true"></div>
     <div class="hero__glow" aria-hidden="true"></div>
-    <div class="spin-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">Women Only · Hyderabad · Stronger Every Day · </textPath></text><circle cx="60" cy="60" r="5" fill="#B76E79"/></svg></div>
+    <div class="spin-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">Women Only Â· Hyderabad Â· Stronger Every Day Â· </textPath></text><circle cx="60" cy="60" r="5" fill="#B76E79"/></svg></div>
     <div class="wrap branch-hero__inner">
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="./">Home</a>
@@ -747,17 +747,17 @@ ${header(b)}
 
       <div class="branch-hero__grid">
         <div>
-          <p class="eyebrow" data-reveal>Women-exclusive branch · ${b.locality}</p>
+          <p class="eyebrow" data-reveal>Women-exclusive branch Â· ${b.locality}</p>
           <h1 class="branch-hero__title" data-reveal data-reveal-delay="1">
             ${b.short}
-            <span>Platinum Fitness Club · Women Exclusive</span>
+            <span>Platinum Fitness Club Â· Women Exclusive</span>
           </h1>
           <div class="branch-hero__badges" data-reveal data-reveal-delay="2">
             <span class="pill">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7 .9-5.2 4.9 1.4 7L12 18l-6.2 3.4 1.4-7L2 9.5l7-.9Z"/></svg>
-              ${b.rating} · ${b.reviews} Google reviews
+              ${b.rating} Â· ${b.reviews} Google reviews
             </span>
-            <span class="pill pill--live" data-hours data-open="${b.open}" data-close="${b.close}">Open · closes ${b.closeLabel}</span>
+            <span class="pill pill--live" data-hours data-open="${b.open}" data-close="${b.close}">Open Â· closes ${b.closeLabel}</span>
             <span class="pill">Free trial &amp; body assessment</span>
             <span class="pill">${b.members} active members</span>
           </div>
@@ -773,21 +773,21 @@ ${header(b)}
 
         <aside class="branch-panel reveal-3d-right" data-reveal data-reveal-delay="2" aria-label="Branch details">
           <div class="branch-panel__brand">
-            <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive — ${b.short}" width="180" height="46">
+            <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive â€” ${b.short}" width="180" height="46">
             <span class="micro">${b.short} branch</span>
           </div>
           <dl style="margin:0">
             <div class="branch-panel__row">
               <dt>Rating</dt>
-              <dd>${b.rating} / 5 · ${b.reviews} reviews</dd>
+              <dd>${b.rating} / 5 Â· ${b.reviews} reviews</dd>
             </div>
             <div class="branch-panel__row">
               <dt>Members</dt>
               <dd>${b.members} active</dd>
             </div>
             <div class="branch-panel__row">
-              <dt>Mon – Sat</dt>
-              <dd>${fmt12(b.open)} – ${fmt12(b.close)}</dd>
+              <dt>Mon â€“ Sat</dt>
+              <dd>${fmt12(b.open)} â€“ ${fmt12(b.close)}</dd>
             </div>
             <div class="branch-panel__row">
               <dt>Sunday</dt>
@@ -812,11 +812,11 @@ ${header(b)}
     <div class="wrap facts__grid">
       <div class="fact">
         ${ico.clock}
-        <div><div class="fact__k">Timings</div><div class="fact__v">Mon – Sat<small>${fmt12(b.open)} – ${fmt12(b.close)} · Sunday closed</small></div></div>
+        <div><div class="fact__k">Timings</div><div class="fact__v">Mon â€“ Sat<small>${fmt12(b.open)} â€“ ${fmt12(b.close)} Â· Sunday closed</small></div></div>
       </div>
       <div class="fact">
         ${ico.phone}
-        <div><div class="fact__k">Direct line</div><div class="fact__v"><a href="tel:${b.phoneRaw}">${b.phoneDisplay}</a><small>Call · WhatsApp ${WA_DISPLAY}</small></div></div>
+        <div><div class="fact__k">Direct line</div><div class="fact__v"><a href="tel:${b.phoneRaw}">${b.phoneDisplay}</a><small>Call Â· WhatsApp ${WA_DISPLAY}</small></div></div>
       </div>
       <div class="fact">
         ${ico.check}
@@ -824,7 +824,7 @@ ${header(b)}
       </div>
       <div class="fact">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="6" cy="5.2" r="2.2"/><path d="M2 13v-1.4a4 4 0 0 1 8 0V13M11 4.2a2 2 0 0 1 0 4M12 13v-1.4a4 4 0 0 0-1.4-3"/></svg>
-        <div><div class="fact__k">Members</div><div class="fact__v">${b.members} active<small>All ages · women-only floor</small></div></div>
+        <div><div class="fact__k">Members</div><div class="fact__v">${b.members} active<small>All ages Â· women-only floor</small></div></div>
       </div>
     </div>
   </section>
@@ -839,7 +839,7 @@ ${header(b)}
         <p class="body-muted" style="font-size:.95rem">${b.story[1]}</p>
         <p class="body-muted" style="font-size:.95rem">
           Every ${b.short} trainer is a woman, working to the club's strength and conditioning programmes, and trained to work
-          with women at every life stage — PCOS, thyroid, menopause, post-partum and joint-friendly programmes,
+          with women at every life stage â€” PCOS, thyroid, menopause, post-partum and joint-friendly programmes,
           all built around the guidance you bring from your doctor or physiotherapist.
         </p>
         <div class="amenities">
@@ -902,7 +902,7 @@ ${header(b)}
           .map(
             (g, i) => `<figure class="gallery__item gallery__item--${i + 1}" data-tilt="3" data-reveal data-reveal-delay="${i}">
           <img class="gallery__img" src="${photo(g)}" alt="Women training at Platinum ${b.short}" width="${dimsFor(g)[0]}" height="${dimsFor(g)[1]}" loading="lazy" decoding="async">
-          <figcaption><span class="micro">0${i + 1} · ${b.short}</span><span>${['The strength floor', 'Trained by women', 'A floor that is yours'][i]}</span></figcaption>
+          <figcaption><span class="micro">0${i + 1} Â· ${b.short}</span><span>${['The strength floor', 'Trained by women', 'A floor that is yours'][i]}</span></figcaption>
         </figure>`
           )
           .join('\n        ')}
@@ -952,7 +952,7 @@ ${header(b)}
             <h3 class="offer__card-name">1 + 1 months</h3>
           </div>
           <p class="offer__card-total">2 months total</p>
-          <p class="offer__card-detail">One month of membership plus one month free at the Attapur floor — a gentle two-month start with trainer support and a plan built around your body assessment.</p>
+          <p class="offer__card-detail">One month of membership plus one month free at the Attapur floor â€” a gentle two-month start with trainer support and a plan built around your body assessment.</p>
           <a class="btn btn--light offer__btn" href="${waUrl}" target="_blank" rel="noopener">Book 1 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
         <article class="offer__card" data-tilt="5" data-reveal data-reveal-delay="1">
@@ -999,18 +999,18 @@ ${header(b)}
           <div class="landmarks">
             <div class="landmark">${ico.pin}<span>${b.landmark}</span></div>
             <div class="landmark">${ico.north}<span>${b.metro}</span></div>
-            <div class="landmark">${ico.phone}<span><a href="tel:${b.phoneRaw}" style="border-bottom:1px solid var(--line-strong)">${b.phoneDisplay}</a> · WhatsApp ${WA_DISPLAY}</span></div>
+            <div class="landmark">${ico.phone}<span><a href="tel:${b.phoneRaw}" style="border-bottom:1px solid var(--line-strong)">${b.phoneDisplay}</a> Â· WhatsApp ${WA_DISPLAY}</span></div>
           </div>
 
           <table class="hours-table" style="margin-top:28px">
             <caption class="micro" style="text-align:left;margin-bottom:6px">Opening hours</caption>
             <tbody>
-              <tr><th scope="row">Monday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Tuesday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Wednesday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Thursday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Friday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
-              <tr><th scope="row">Saturday</th><td>${fmt12(b.open)} – ${fmt12(b.close)}</td></tr>
+              <tr><th scope="row">Monday</th><td>${fmt12(b.open)} â€“ ${fmt12(b.close)}</td></tr>
+              <tr><th scope="row">Tuesday</th><td>${fmt12(b.open)} â€“ ${fmt12(b.close)}</td></tr>
+              <tr><th scope="row">Wednesday</th><td>${fmt12(b.open)} â€“ ${fmt12(b.close)}</td></tr>
+              <tr><th scope="row">Thursday</th><td>${fmt12(b.open)} â€“ ${fmt12(b.close)}</td></tr>
+              <tr><th scope="row">Friday</th><td>${fmt12(b.open)} â€“ ${fmt12(b.close)}</td></tr>
+              <tr><th scope="row">Saturday</th><td>${fmt12(b.open)} â€“ ${fmt12(b.close)}</td></tr>
               <tr class="is-closed"><th scope="row">Sunday</th><td>Closed</td></tr>
             </tbody>
           </table>
@@ -1086,11 +1086,11 @@ ${header(b)}
           .map(
             (q, i) => `<article class="review" data-tilt="4" data-reveal data-reveal-delay="${i}">
           <span class="review__stars" role="img" aria-label="${q.rating || 5} out of 5">${stars(q.rating || 5)}</span>
-          <blockquote class="review__quote">“${q.text}”</blockquote>
+          <blockquote class="review__quote">â€œ${q.text}â€</blockquote>
           <div class="review__foot">
             <div>
               <div class="review__who">${q.who}</div>
-              <div class="review__where">${b.short} · Google</div>
+              <div class="review__where">${b.short} Â· Google</div>
             </div>
             <svg class="review__g" viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M23 12.2c0-.8-.1-1.6-.2-2.3H12v4.4h6.2a5.4 5.4 0 0 1-2.3 3.5v2.9h3.7c2.2-2 3.4-5 3.4-8.5Z"/><path fill="#34A853" d="M12 23c3.1 0 5.7-1 7.6-2.8l-3.7-2.9c-1 .7-2.3 1.1-3.9 1.1-3 0-5.5-2-6.4-4.7H1.8v3A11.5 11.5 0 0 0 12 23Z"/><path fill="#FBBC05" d="M5.6 13.7a6.9 6.9 0 0 1 0-4.4v-3H1.8a11.5 11.5 0 0 0 0 10.4l3.8-3Z"/><path fill="#EA4335" d="M12 4.6c1.7 0 3.2.6 4.4 1.7l3.3-3.3A11.5 11.5 0 0 0 1.8 6.3l3.8 3C6.5 6.6 9 4.6 12 4.6Z"/></svg>
           </div>
@@ -1106,7 +1106,7 @@ ${header(b)}
       <div>
         <p class="eyebrow" data-reveal>${b.short} questions</p>
         <h2 class="display-l" style="margin-top:18px" data-reveal data-reveal-delay="1">Before you <em class="serif-italic">visit.</em></h2>
-        <p class="body-muted" style="margin-top:22px;max-width:32ch;font-size:.92rem" data-reveal data-reveal-delay="2">Call the branch and a real person will answer — Monday to Saturday, during opening hours.</p>
+        <p class="body-muted" style="margin-top:22px;max-width:32ch;font-size:.92rem" data-reveal data-reveal-delay="2">Call the branch and a real person will answer â€” Monday to Saturday, during opening hours.</p>
         <a class="btn btn--ghost" style="margin-top:22px" href="tel:${b.phoneRaw}" data-reveal data-reveal-delay="3">Call ${b.phoneDisplay}</a>
       </div>
       <div class="faq__list" data-reveal data-reveal-delay="2">
@@ -1135,7 +1135,7 @@ ${header(b)}
     </div>
     <div class="wrap cta-band__inner">
       <div>
-        <p class="eyebrow" data-reveal style="color:#F6D3DC">${b.short} · first session free</p>
+        <p class="eyebrow" data-reveal style="color:#F6D3DC">${b.short} Â· first session free</p>
         <h2 class="cta-band__title" data-reveal data-reveal-delay="1">Walk in once.<br>Decide after.</h2>
         <div class="cta-band__actions" data-reveal data-reveal-delay="2">
           <button class="btn btn--light js-enquire" type="button">Quick enquiry ${ico.arrow}</button>
@@ -1149,7 +1149,7 @@ ${header(b)}
         </div>
         <div class="cta-band__line">
           ${ico.clock}
-          <div><strong>Timings</strong><span>Monday – Saturday, ${fmt12(b.open)} – ${fmt12(b.close)}<br>Sunday closed</span></div>
+          <div><strong>Timings</strong><span>Monday â€“ Saturday, ${fmt12(b.open)} â€“ ${fmt12(b.close)}<br>Sunday closed</span></div>
         </div>
         <div class="cta-band__line">
           ${ico.phone}

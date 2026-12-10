@@ -978,6 +978,7 @@ html.js .tilt-active[data-tilt]{transition:transform .12s ease-out,background .5
 
 
 /* ---------- Creative style system ---------- */
+html{overflow-x:hidden}
 .btn:active{transform:translateY(3px);box-shadow:0 2px 0 rgba(22,15,26,.18)}
 .program,.studio,.plan,.review,.offer__card{border-radius:24px}
 .studio{overflow:hidden}
