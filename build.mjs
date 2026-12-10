@@ -5,7 +5,7 @@
    ========================================================================== */
 import { writeFileSync } from 'node:fs';
 
-const BASE = 'https://platinumfitnessclubwomen-hash.github.io/platinumfitnesswomen';
+const BASE = 'https://platinumfitnessclubwomenexclusive.com';
 const BRAND = 'Platinum Fitness Club — Women Exclusive';
 const WA = '919849340257';
 const WA_DISPLAY = '98493 40257';
