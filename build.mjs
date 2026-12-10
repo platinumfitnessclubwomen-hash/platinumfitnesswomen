@@ -74,7 +74,7 @@ const branches = [
       gallery: ['w-trainer', 'w-class1', 'w-senior2']
     },
     title: "Women's Gym in Malakpet | Near Metro Pillar 1456 | Platinum",
-    meta: 'Women-only gym in Malakpet, Hyderabad by the metro, opp. Pillar 1456. 4.7 from 321 Google reviews, 500+ members. PCOS & thyroid care. Book a free trial.',
+    meta: 'Women-only gym in Malakpet, Hyderabad by the metro, opp. Pillar 1456. 4.7 from 321 Google reviews, 500+ members. PCOS & thyroid programmes. Book a free trial.',
     rating: '4.7',
     reviews: '321',
     members: '500+',
@@ -99,7 +99,7 @@ const branches = [
       'The Malakpet branch is the club\'s city-side home: a full floor of strength and cardio equipment, a dedicated space for group classes, and separate changing rooms with lockers and showers. Being a minute from Malakpet metro makes it the easiest branch to reach before work or after a late shift.',
       'Trainers here run a high proportion of PCOS and thyroid programmes, and the early-morning crowd is a fixture. If you have been meaning to start but keep putting it off until "next month", this is the branch to walk into on a Monday.'
     ],
-    amenities: ['Female trainers', 'Pilates & yoga', 'Zumba & aerobics', 'Cardio zone', 'Sauna & steam', 'Lockers & showers', 'PCOS & thyroid care'],
+    amenities: ['Female trainers', 'Pilates & yoga', 'Zumba & aerobics', 'Cardio zone', 'Sauna & steam', 'Lockers & showers', 'PCOS & thyroid programmes'],
     reasons: [
       ['A minute from the metro', 'Opposite Metro Pillar 1456, on the first floor of the Zudio building — easy before work, after college, or on the way home.'],
       ['Clinically informed, at every age', 'PCOS, thyroid, diabetes and joint-friendly programmes, scaled from first-timers in their twenties to women in their sixties.'],
@@ -257,7 +257,7 @@ const branches = [
       'Saidabad opened most recently, which means the equipment is new, the floor is quiet, and the trainers have time for women who are just starting. It is smaller and calmer than Attapur — many members describe it as the easiest place to begin.',
       'Being above Ratnadeep means errands and a workout fit into one trip. Come in the morning for a nearly empty floor, or in the early evening for a one-to-one session. There are no group classes on this floor — the equipment is yours when you need it.'
     ],
-    amenities: ['Female trainers', 'New equipment', 'Strength & cardio', 'Personal training', '1:1 mobility work', 'Lockers & showers', 'PCOS & thyroid care'],
+    amenities: ['Female trainers', 'New equipment', 'Strength & cardio', 'Personal training', '1:1 mobility work', 'Lockers & showers', 'PCOS & thyroid programmes'],
     reasons: [
       ['New equipment, quieter floor', 'Our newest branch means newer machines, a calmer floor and more of a trainer\'s time — particularly in the morning.'],
       ['The easiest place to begin', 'Many members start here. Personal training is available for the first few weeks if you would like someone beside you.'],
@@ -311,7 +311,7 @@ const enquiryModal = (branchSlug) => `
       <img class="enquiry__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="180" height="46">
       <p class="eyebrow">Women-only · Hyderabad</p>
       <h2 class="display-m" id="enquiry-title">We're here to help</h2>
-      <p id="enquiry-desc">Tell us what you need. Answers open in WhatsApp ${WA_DISPLAY} — we'll reply within hours.</p>
+      <p id="enquiry-desc">Tell us what you need. Your answers open in WhatsApp to 98493 40257, ready to send.</p>
     </div>
     <form class="enquiry__form" id="enquiry-form">
       <label>
@@ -321,21 +321,21 @@ const enquiryModal = (branchSlug) => `
       <label>
         <span>Branch</span>
         <select name="branch" required>
-          <option value="malakpet">Malakpet — opposite Metro Pillar 1456, Zudio building</option>
-          <option value="attapur">Attapur — first floor Shree Bhagya Laxmi Plaza, opposite Pillar 151</option>
-          <option value="saidabad">Saidabad — first floor above Ratnadeep Supermarket, Zahoor Bagh</option>
+          <option value="malakpet"${branchSlug === 'malakpet' ? ' selected' : ''}>Malakpet — opposite Metro Pillar 1456, Zudio building</option>
+          <option value="attapur"${branchSlug === 'attapur' ? ' selected' : ''}>Attapur — first floor Shree Bhagya Laxmi Plaza, opposite Pillar 151</option>
+          <option value="saidabad"${branchSlug === 'saidabad' ? ' selected' : ''}>Saidabad — first floor above Ratnadeep Supermarket, Zahoor Bagh</option>
         </select>
       </label>
       <label>
         <span>I'm interested in</span>
         <select name="interest">
           <option>Free trial &amp; body assessment</option>
-          <option>Membership / 3 months + 1 free</option>
+          ${branchSlug === 'attapur' ? '<option>1+1 months offer</option><option>3+1 months offer</option>' : branchSlug === 'saidabad' ? '<option>6+1 months offer</option><option>3+1 months offer</option>' : '<option>Membership / 3 months + 1 free</option>'}
           <option>Strength &amp; conditioning</option>
           <option>PCOS, thyroid or hormonal training</option>
           ${branchSlug === 'saidabad' ? '<option>Personal training / 1:1 mobility</option>' : '<option>Pilates, yoga or classes</option>'}
-          <option>Personal training</option>
-          <option>EMS training (Attapur only)</option>
+          ${branchSlug === 'saidabad' ? '' : '<option>Personal training</option>'}
+          ${branchSlug === 'saidabad' ? '' : '<option>EMS training (Attapur only)</option>'}
         </select>
       </label>
       <label>
@@ -500,7 +500,7 @@ function page(b) {
   const mapSrc = `https://maps.google.com/maps?q=${b.geo.lat},${b.geo.lng}&z=17&hl=en&output=embed`;
   const dirUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(b.address)}`;
   const gbpUrl = `https://www.google.com/maps/search/${encodeURIComponent('Platinum Fitness Club Women Exclusive ' + b.short + ' Hyderabad')}`;
-  const waUrl = `https://wa.me/${b.wa}?text=${encodeURIComponent(`Hi, I'd like to book a free trial at the ${b.short} branch.`)}`;
+  const waUrl = `https://wa.me/${b.wa}?text=${encodeURIComponent(b.slug === 'attapur' ? "Hi, I saw the Attapur 1+1 Months offer. I'd like a free trial — please share plan inclusions and trial slots." : b.slug === 'saidabad' ? "Hi, I saw the Saidabad 6+1 Months offer. I'd like a free trial at Saidabad — please share plan inclusions and trial slots." : `Hi, I'd like to book a free trial at the ${b.short} branch.`)}`;
 
   const sameAs = [SOCIAL.facebook, SOCIAL.instagram, ...(b.slug === 'saidabad' ? [SOCIAL.instagramSaidabad] : [])];
 
@@ -517,7 +517,6 @@ function page(b) {
         telephone: b.phoneRaw,
         image: `${BASE}/assets/img/og.png`,
         logo: `${BASE}/assets/img/logo.svg`,
-        priceRange: '₹₹',
         currenciesAccepted: 'INR',
         paymentAccepted: 'Cash, UPI, Card',
         address: {
@@ -744,31 +743,34 @@ ${header(b)}
 
       <div class="branch-hero__grid">
         <div>
-          <p class="eyebrow" data-reveal>Women-exclusive branch · ${b.locality}</p>
-          <h1 class="branch-hero__title" data-reveal data-reveal-delay="1">
+          <p class="eyebrow">Women-exclusive branch · ${b.locality}</p>
+          <h1 class="branch-hero__title">
             ${b.short}
             <span>Platinum Fitness Club · Women Exclusive</span>
           </h1>
-          <div class="branch-hero__badges" data-reveal data-reveal-delay="2">
+          <div class="branch-hero__badges">
             <span class="pill">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 2 3 6.6 7 .9-5.2 4.9 1.4 7L12 18l-6.2 3.4 1.4-7L2 9.5l7-.9Z"/></svg>
               ${b.rating} · ${b.reviews} Google reviews
             </span>
             <span class="pill pill--live" data-hours data-open="${b.open}" data-close="${b.close}">Open · closes ${b.closeLabel}</span>
             <span class="pill">Free trial &amp; body assessment</span>
+            ${b.slug === 'attapur' ? '<span class="pill">Limited offer: 1+1 months — 2 months total</span>' : b.slug === 'saidabad' ? '<span class="pill">Limited offer: 6+1 months — 7 months total</span>' : ''}
             <span class="pill">${b.members} active members</span>
           </div>
-          <p class="branch-hero__addr" data-reveal data-reveal-delay="2">${b.addressShort}</p>
-          <div class="branch-hero__actions" data-reveal data-reveal-delay="3">
-            <a class="btn btn--teal" href="${waUrl}" target="_blank" rel="noopener">
-              Book a free trial
+          <p class="branch-hero__addr">${b.addressShort}</p>
+          ${b.slug === 'saidabad' ? '<p class="branch-hero__addr" style="margin-top:6px;font-size:.85rem;opacity:.85">Gym-only floor — no group classes, no EMS at Saidabad (EMS is at Attapur).</p>' : ''}
+          <div class="branch-hero__actions">
+            <a class="btn btn--teal" href="tel:${b.phoneRaw}">Call ${b.short} branch · ${b.phoneDisplay}</a>
+            <a class="btn btn--outline-light" href="${waUrl}" target="_blank" rel="noopener">
+              WhatsApp — book my free trial
               ${ico.arrow}
             </a>
-            <a class="btn btn--outline-light" href="${dirUrl}" target="_blank" rel="noopener">Get directions</a>
           </div>
+          <p style="margin-top:10px;font-size:.85rem;opacity:.85">Free trial includes a tour and body assessment with a female trainer, Mon–Sat. We confirm your plan and inclusions in writing before you pay.</p>
         </div>
 
-        <aside class="branch-panel reveal-3d-right" data-reveal data-reveal-delay="2" aria-label="Branch details">
+        <aside class="branch-panel reveal-3d-right" aria-label="Branch details">
           <div class="branch-panel__brand">
             <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive — ${b.short}" width="180" height="46">
             <span class="micro">${b.short} branch</span>
