@@ -267,6 +267,19 @@
       openEnquiry();
     });
   });
+
+  /* Lead click tracking -> GTM dataLayer (tel + WhatsApp taps, all branches) */
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href*="wa.me"]');
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({
+      event: href.indexOf('tel:') === 0 ? 'tel_click' : 'whatsapp_click',
+      link_url: href,
+      page_branch: (document.body.getAttribute('data-page') || 'home').toLowerCase()
+    });
+  });
   if (enquiry) {
     enquiry.querySelectorAll('[data-enquiry-close]').forEach(function (el) {
       el.addEventListener('click', closeEnquiry);
@@ -290,6 +303,8 @@
       var url = 'https://wa.me/919849340257?text=' + encodeURIComponent(text);
       var fallback = document.getElementById('enquiry-fallback');
       if (fallback) fallback.href = url;
+      window.dataLayer = window.dataLayer || [];
+      window.dataLayer.push({ event: 'enquiry_submit', branch: branch, interest: interest, page_branch: (document.body.getAttribute('data-page') || 'home').toLowerCase() });
       window.open(url, '_blank', 'noopener');
       closeEnquiry();
     });
