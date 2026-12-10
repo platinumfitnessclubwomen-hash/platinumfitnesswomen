@@ -74,9 +74,9 @@ const branches = [
       gallery: ['w-trainer', 'w-class1', 'w-senior2']
     },
     title: "Women's Gym in Malakpet | Near Metro Pillar 1456 | Platinum",
-    meta: 'Women-only gym in Malakpet, Hyderabad by the metro, opp. Pillar 1456. 4.7 from 307 Google reviews, 500+ members. PCOS & thyroid care. Book a free trial.',
+    meta: 'Women-only gym in Malakpet, Hyderabad by the metro, opp. Pillar 1456. 4.7 from 321 Google reviews, 500+ members. PCOS & thyroid care. Book a free trial.',
     rating: '4.7',
-    reviews: '307',
+    reviews: '321',
     members: '500+',
     phoneDisplay: '092810 22896',
     phoneRaw: '+919281022896',
@@ -104,7 +104,7 @@ const branches = [
       ['A minute from the metro', 'Opposite Metro Pillar 1456, on the first floor of the Zudio building — easy before work, after college, or on the way home.'],
       ['Clinically informed, at every age', 'PCOS, thyroid, diabetes and joint-friendly programmes, scaled from first-timers in their twenties to women in their sixties.'],
       ['Women on the floor, always', 'Female trainers, a women-only floor, and 500+ members who mostly live within a few kilometres of the branch.'],
-      ['The busiest branch, for a reason', '4.7 from 307 reviews, and one of the highest volumes of PCOS and thyroid programmes in the club.']
+      ['The busiest branch, for a reason', '4.7 from 321 reviews, and one of the highest volumes of PCOS and thyroid programmes in the club.']
     ],
     local: [
       'If you are looking for a women\'s gym near Malakpet, Dilsukhnagar or LB Nagar, the branch is a short drive from all three. We are opposite Metro Pillar 1456 — the same building as Zudio — so the commute is one stop on the metro, or a straight run down the main road from Koti and Chaderghat.',
@@ -124,6 +124,7 @@ const branches = [
     ],
     faq: [
       ['What are the Malakpet branch timings?', 'Monday to Saturday, 6:00 am to 9:00 pm. The branch is closed on Sundays.'],
+      ['Is EMS training available at Malakpet?', 'No. EMS (electro-muscle stimulation) training — a 20-minute, low-impact full-body session — is available at our Attapur branch only. Malakpet members train on the strength and cardio floor and in Pilates, yoga, Zumba and aerobics classes, with sauna and steam for recovery. If you want EMS, book your free trial at Attapur on WhatsApp 98493 40257.'],
       ['Is there a free trial?', 'Yes — a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
       ['How do I reach the branch?', 'We are on the first floor of the Zudio building, opposite Metro Pillar No. 1456 in Anand Nagar Colony. Malakpet metro station is a short walk away.'],
       ['Do you have women trainers?', 'Yes. Our floor trainers are women, and they lead the strength, PCOS and thyroid programmes.'],
@@ -153,9 +154,9 @@ const branches = [
       gallery: ['w-class2', 'w-group', 'w-trainer2']
     },
     title: "Women's Gym in Attapur, Hyderabad | EMS & Pilates | Platinum",
-    meta: 'Women-only gym in Attapur, opp. Pillar 151. 4.9 from 666 Google reviews, 500+ members. EMS (Attapur only), Pilates & sauna/steam. Free trial & assessment.',
+    meta: 'Women-only gym in Attapur, opp. Pillar 151. 4.9 from 682 Google reviews, 500+ members. EMS (Attapur only), Pilates & sauna/steam. Free trial & assessment.',
     rating: '4.9',
-    reviews: '666',
+    reviews: '682',
     members: '500+',
     phoneDisplay: '098493 40257',
     phoneRaw: '+919849340257',
@@ -173,7 +174,7 @@ const branches = [
     landmark: 'Opposite Pillar No. 151, first floor of Shree Bhagya Laxmi Plaza — above the shops, look for the Platinum board.',
     metro: 'A short auto ride from Mehdipatnam and Tolichowki.',
     nearby: ['Mehdipatnam', 'Tolichowki', 'Rajendranagar', 'Langar Houz', 'Gudimalkapur', 'Hyderguda', 'Bandlaguda', 'Aramghar'],
-    intro: 'Attapur is our highest-rated branch — 4.9 from 666 reviews — on the first floor of Shree Bhagya Laxmi Plaza, opposite Pillar 151.',
+    intro: 'Attapur is our highest-rated branch — 4.9 from 682 reviews — on the first floor of Shree Bhagya Laxmi Plaza, opposite Pillar 151.',
     story: [
       'Attapur is the club at its most complete: a large strength floor, a cardio zone, space for group classes and recovery rooms for after. Members come from Mehdipatnam, Tolichowki and Rajendranagar, and the evening floor has the energy of a club that has been at it for years.',
       'If you are coming from the Financial District side, this is the straightest drive of the three. Come in the morning for a quieter floor, or after work when the music is up and the classes are full.'
@@ -181,7 +182,7 @@ const branches = [
     amenities: ['Female trainers', 'Pilates studio', 'EMS training', 'Sauna & steam', 'Group classes', 'Cardio zone', 'Lockers & showers', 'Nutrition guidance'],
     reasons: [
       ['The club\'s most complete floor', 'Strength, cardio, group-class space and recovery rooms on one floor — the branch most members picture when they think of Platinum.'],
-      ['4.9 from 666 reviews', 'Our highest-rated branch, and the one with the longest waiting list for evening classes.'],
+      ['4.9 from 682 reviews', 'Our highest-rated branch, and the one with the longest waiting list for evening classes.'],
       ['Clinically informed, at every age', 'PCOS, thyroid, diabetes, menopause and joint-friendly programmes, with trainers who scale load to age and history.'],
       ['A physiotherapy clinic in the same building', 'Attapur shares its address with a physiotherapy clinic, which makes it the easiest branch for members managing an injury alongside training.']
     ],
@@ -231,9 +232,9 @@ const branches = [
       gallery: ['w-cardio', 'w-bike', 'w-incl']
     },
     title: "Women's Gym in Saidabad, Hyderabad | Gym-Only | Platinum",
-    meta: 'Women-only gym in Saidabad above Ratnadeep, Zahoor Bagh. 5.0 from 40 Google reviews. Strength, cardio & personal training; no group classes. Try a free session.',
-    rating: '5.0',
-    reviews: '40',
+    meta: 'Women-only gym in Saidabad above Ratnadeep, Zahoor Bagh. 4.9 from 54 Google reviews. Strength, cardio & personal training; no group classes. Try a free session.',
+    rating: '4.9',
+    reviews: '54',
     members: '500+',
     phoneDisplay: '092810 22891',
     phoneRaw: '+919281022891',
@@ -251,7 +252,7 @@ const branches = [
     landmark: 'Above Ratnadeep Supermarket on the first floor, at Zahoor Bagh — the entrance is from the Shankeshwar Bazar side.',
     metro: 'A short ride from Dilsukhnagar and Malakpet.',
     nearby: ['Saidabad', 'Saroornagar', 'Dilsukhnagar', 'Madannapet', 'Champapet', 'Kothapet', 'Malakpet', 'Asmangadh'],
-    intro: 'Our newest branch, above Ratnadeep Supermarket in Saidabad — 5.0 from 40 reviews, with new equipment and a calmer floor. Saidabad is a gym-only floor: no group classes, just equipment, space and trainers.',
+    intro: 'Our newest branch, above Ratnadeep Supermarket in Saidabad — 4.9 from 54 reviews, with new equipment and a calmer floor. Saidabad is a gym-only floor: no group classes, just equipment, space and trainers.',
     story: [
       'Saidabad opened most recently, which means the equipment is new, the floor is quiet, and the trainers have time for women who are just starting. It is smaller and calmer than Attapur — many members describe it as the easiest place to begin.',
       'Being above Ratnadeep means errands and a workout fit into one trip. Come in the morning for a nearly empty floor, or in the early evening for a one-to-one session. There are no group classes on this floor — the equipment is yours when you need it.'
@@ -366,21 +367,21 @@ const openingScene = () => `
   <button class="opening__skip" type="button">Skip intro</button>
 </div>`;
 
-const headerNumbers = () => `
+const headerNumbers = (branchShort) => `
 <div class="header__numbers">
   <div class="wrap header__numbers-inner">
     <span class="header__numbers-label">Call us</span>
     <a href="tel:+919281022896"><span>Malakpet</span>092810 22896</a>
     <a href="tel:+919849340257"><span>Attapur</span>098493 40257</a>
     <a href="tel:+919281022891"><span>Saidabad</span>092810 22891</a>
-    <a href="https://wa.me/${WA}" target="_blank" rel="noopener"><span>WhatsApp</span>98493 40257</a>
+    <a href="https://wa.me/${WA}?text=Hi%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20at%20the%20${branchShort}%20branch." target="_blank" rel="noopener"><span>WhatsApp</span>98493 40257</a>
   </div>
 </div>`;
 
 const header = (branch) => `
 <a class="skip" href="#main">Skip to content</a>
 <header class="header header--over-hero" id="site-header">
-  ${headerNumbers()}
+  ${headerNumbers(branch.short)}
   <div class="wrap header__inner">
     <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive — home">
       <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
@@ -510,6 +511,7 @@ function page(b) {
         '@type': 'HealthClub',
         '@id': `${url}#gym`,
         name: `Platinum Fitness Club Women Exclusive — ${b.short}`,
+        ...(b.slug === 'saidabad' ? { alternateName: 'Neo Platinum Fitness Club - Women Exclusive' } : {}),
         description: `${b.meta} Located at ${b.addressShort}.`,
         url,
         telephone: b.phoneRaw,
@@ -1193,6 +1195,21 @@ ${[
 writeFileSync('sitemap.xml', sitemap, 'utf8');
 
 const robots = `User-agent: *
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
 Allow: /
 
 Sitemap: ${BASE}/sitemap.xml
