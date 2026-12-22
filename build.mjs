@@ -74,7 +74,7 @@ const branches = [
       gallery: ['w-trainer', 'w-class1', 'w-senior2']
     },
     title: "Women's Gym in Malakpet | Near Metro Pillar 1456 | Platinum",
-    meta: 'Women-only gym in Malakpet, Hyderabad by the metro, opp. Pillar 1456. 4.7 from 321 Google reviews, 500+ members. PCOS & thyroid programmes. Book a free trial.',
+    meta: 'Women-only gym in Malakpet, Hyderabad by the metro, opp. Pillar 1456. 4.7 from 321 Google reviews, 500+ members. PCOS & thyroid programmes. Book your ₹500 trial.',
     rating: '4.7',
     reviews: '321',
     members: '500+',
@@ -124,8 +124,8 @@ const branches = [
     ],
     faq: [
       ['What are the Malakpet branch timings?', 'Monday to Saturday, 6:00 am to 9:00 pm. The branch is closed on Sundays.'],
-      ['Is EMS training available at Malakpet?', 'No. EMS (electro-muscle stimulation) training — a 20-minute, low-impact full-body session — is available at our Attapur branch only. Malakpet members train on the strength and cardio floor and in Pilates, yoga, Zumba and aerobics classes, with sauna and steam for recovery. If you want EMS, book your free trial at Attapur on WhatsApp 98493 40257.'],
-      ['Is there a free trial?', 'Yes — a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
+      ['Is EMS training available at Malakpet?', 'No. EMS (electro-muscle stimulation) training — a 20-minute, low-impact full-body session — is available at our Attapur branch only. Malakpet members train on the strength and cardio floor and in Pilates, yoga, Zumba and aerobics classes, with sauna and steam for recovery. If you want EMS, book your ₹500 trial session at Attapur on WhatsApp 98493 40257.'],
+      ['Is there a trial session, and what does it cost?', 'Yes — a trial session with a body assessment is ₹500, and that ₹500 is adjusted towards your membership package when you join. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
       ['How do I reach the branch?', 'We are on the first floor of the Zudio building, opposite Metro Pillar No. 1456 in Anand Nagar Colony. Malakpet metro station is a short walk away.'],
       ['Do you have women trainers?', 'Yes. Our floor trainers are women, and they lead the strength, PCOS and thyroid programmes.'],
       ['Which areas do you serve?', 'Members travel to us from Malakpet, Dilsukhnagar, Santoshnagar, LB Nagar, Koti, Chaderghat, Moosarambagh, Amberpet and Saidabad.'],
@@ -133,13 +133,13 @@ const branches = [
       ['Is the training clinically informed?', 'Yes — PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ["Is there a women's gym near Malakpet metro station?", 'Yes. Our Malakpet branch is a minute from Malakpet metro, opposite Pillar 1456 in the Zudio building. It is the easiest of our three branches to reach by metro.'],
       ['Do you offer PCOS and thyroid programmes in Malakpet?', "Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor's advice, never instead of it — we are trainers, not doctors, and we do not diagnose or treat conditions."],
-      ['I\'m coming back after a long break – will I fit in?', 'Yes. Most members who return after months or years away start at the same place. Your free trial includes a refresher session with a female trainer who will update you on the machines and adjust your programme to your current level. No judgment, just support.'],
+      ['I\'m coming back after a long break – will I fit in?', 'Yes. Most members who return after months or years away start at the same place. Your ₹500 trial session includes a refresher session with a female trainer who will update you on the machines and adjust your programme to your current level. No judgment, just support.'],
       ['My routine is fixed – can I still train here?', 'We work around your schedule. Early-morning (6–8 am) and evening (after 6 pm) slots are available. Members who have kept a Malakpet routine for years train here alongside newcomers – we all share the same floor.'],
       ['I feel unsafe in unknown gyms – how is your branch at night?', 'The Malakpet floor is women-only at all times. Lighting is adequate, and the branch closes at 9:00 pm. Many members who felt anxious at mixed-gender gyms say the women-only floor makes the difference.'],
-      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.'],
-      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
+      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your ₹500 trial session includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.'],
+      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial session.'],
       ['Do you offer support for menopause symptoms?', 'We build hormone-friendly programmes around bone health, joint comfort and energy management, scaled to your age and history and built around your doctor\'s guidance where it matters.'],
-      ['What if I have diastasis recti (post‑partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial so we can guide you to safe exercises.'],
+      ['What if I have diastasis recti (post‑partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial session so we can guide you to safe exercises.'],
       ['What should I wear/bring to my first visit?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   },
@@ -154,7 +154,7 @@ const branches = [
       gallery: ['w-class2', 'w-group', 'w-trainer2']
     },
     title: "Women's Gym in Attapur, Hyderabad | EMS & Pilates | Platinum",
-    meta: 'Women-only gym in Attapur, opp. Pillar 151. 4.9 from 682 Google reviews, 500+ members. EMS (Attapur only), Pilates & sauna/steam. Free trial & assessment.',
+    meta: 'Women-only gym in Attapur, opp. Pillar 151. 4.9 from 682 Google reviews, 500+ members. EMS (Attapur only), Pilates & sauna/steam. ₹500 trial session & body assessment.',
     rating: '4.9',
     reviews: '682',
     members: '500+',
@@ -195,7 +195,7 @@ const branches = [
       { title: 'Pilates & core', desc: 'Controlled, low-impact work for posture, deep core strength and recovery from desk-bound days.', tags: ['Posture', 'Low impact'] },
       { title: 'Zumba, yoga & aerobics', desc: 'The branch\'s group classes are the reason many members keep coming back through the week.', tags: ['Group energy'] },
       { title: 'Sauna, steam & recovery', desc: 'Finish with heat, then a shower and a locker that is actually yours for the hour.', tags: ['Recovery', 'Lockers'] },
-      { title: 'EMS training', desc: 'A 20-minute, low-impact full-body session using electro-muscle stimulation, supervised by a female trainer. Useful when time is tight or joints need a gentler start. Tell us about any health conditions at your free trial so settings can be adjusted around your doctor\'s guidance.', tags: ['20 minutes', 'Low impact', 'Attapur only'] }
+      { title: 'EMS training', desc: 'A 20-minute, low-impact full-body session using electro-muscle stimulation, supervised by a female trainer. Useful when time is tight or joints need a gentler start. Tell us about any health conditions at your ₹500 trial session so settings can be adjusted around your doctor\'s guidance.', tags: ['20 minutes', 'Low impact', 'Attapur only'] }
     ],
     quotes: [
       { text: 'Newly joined at Platinum Women Exclusive and I am absolutely loving it! Best ladies gym with such a positive, safe and comfortable environment. The gym is very clean and well-maintained with great equipment.', who: 'Arefa Mohammadi', rating: 5 },
@@ -205,20 +205,20 @@ const branches = [
     ],
     faq: [
       ['What are the Attapur branch timings?', 'Monday to Saturday, 6:00 am to 9:00 pm. The branch is closed on Sundays.'],
-      ['Is there a free trial?', 'Yes — a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
+      ['Is there a trial session, and what does it cost?', 'Yes — a trial session with a body assessment is ₹500, and that ₹500 is adjusted towards your membership package when you join. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
       ['How do I reach the branch?', 'We are on the first floor of Shree Bhagya Laxmi Plaza, opposite Pillar No. 151 in Attapur. Look for the Platinum board above the shops.'],
       ['Do you have Pilates and sauna?', 'Yes. Pilates and core work are part of the class schedule, and sauna and steam are available as recovery facilities. Confirm current class timings with the branch.'],
       ['Which areas do you serve?', 'Members travel to us from Attapur, Mehdipatnam, Tolichowki, Rajendranagar, Langar Houz, Gudimalkapur, Hyderguda and Bandlaguda.'],
       ['Do you train women of all ages?', 'Yes. Members range from women in their twenties to women in their sixties. Programming is scaled to age, experience and medical history — older members train with a trainer nearby, on machines chosen for joints and balance.'],
       ['Is the training clinically informed?', 'Yes — PCOS, thyroid, diabetes, hypertension, menopause, bone health and post-partum programmes are built around the guidance you bring from your doctor or physiotherapist. We are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ['Where can I do EMS training near Attapur?', 'EMS is available at our Attapur branch only. It is a 20-minute low-impact session, useful if you are short on time or need a gentler start. Malakpet and Saidabad do not offer EMS.'],
-      ['Are there group classes at the Attapur branch?', 'Yes. Attapur has space for group classes including yoga, Zumba and aerobics. Check the weekly timetable with the branch when you book your trial.'],
+      ['Are there group classes at the Attapur branch?', 'Yes. Attapur has space for group classes including yoga, Zumba and aerobics. Check the weekly timetable with the branch when you book your trial session.'],
       ['Is Attapur convenient from Mehdipatnam and Tolichowki?', 'Yes. Members regularly travel from Mehdipatnam, Tolichowki, Rajendranagar and Langar Houz. The branch is opposite Pillar 151 on the first floor of Shree Bhagya Laxmi Plaza.'],
       ['I\'m short on time – is EMS really effective?', 'Yes. Members short on time choose EMS at Attapur – it is 20 minutes of low-impact, full-body conditioning. It is useful if you have a busy job, travel between Mehdipatnam and Tolichowki, or want a gentle start without spending hours in the gym.'],
       ['I worry I\'ll be the most unfit person there', 'Most members start with no experience. The 20-minute EMS session is designed for all fitness levels – the intensity is adjusted to you, and a female trainer supervises every session. You will not be judged, and you will not be the only beginner.'],
-      ['Can I do EMS if I have a thyroid condition or PCOS?', 'EMS is low-impact and joint-friendly, and many members with thyroid or PCOS train this way — please check with your doctor if you\'re unsure, and mention your condition at your free trial so the trainer can adjust the settings for your comfort and safety.'],
+      ['Can I do EMS if I have a thyroid condition or PCOS?', 'EMS is low-impact and joint-friendly, and many members with thyroid or PCOS train this way — please check with your doctor if you\'re unsure, and mention your condition at your ₹500 trial session so the trainer can adjust the settings for your comfort and safety.'],
       ['What should I wear for EMS?', 'Wear comfortable, dry clothing (no metal zippers or thick seams near the electrode areas). The gym provides the EMS suit. Bring a bottle and a light towel.'],
-      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.']
+      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your ₹500 trial session includes a tour of the branch and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day.']
     ]
   },
   {
@@ -282,7 +282,7 @@ const branches = [
     ],
     faq: [
       ['What are the Saidabad branch timings?', 'Monday to Saturday, 6:15 am to 8:30 pm. The branch is closed on Sundays.'],
-      ['Is there a free trial?', 'Yes — a free trial session with a body assessment. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
+      ['Is there a trial session, and what does it cost?', 'Yes — a trial session with a body assessment is ₹500, and that ₹500 is adjusted towards your membership package when you join. Call the branch or WhatsApp 98493 40257 to book a slot, Monday to Saturday.'],
       ['How do I reach the branch?', 'We are on the first floor above Ratnadeep Supermarket at Zahoor Bagh, Shankeshwar Bazar, Saidabad. The entrance is from the Shankeshwar Bazar side.'],
       ['Is this a good branch for beginners?', 'Yes. Saidabad is our newest and calmest floor, and personal training is available if you would like a trainer beside you for the first few weeks.'],
       ['Do you run group classes at Saidabad?', 'No. Saidabad is a gym-only branch with no group classes on the floor. What you get is a quiet, well-equipped gym with female trainers, strength and cardio machines, personal training and one-to-one mobility work. If you want yoga, Pilates, Zumba or aerobics classes, our Malakpet and Attapur branches run those through the week.'],
@@ -292,11 +292,11 @@ const branches = [
       ['Is Saidabad a women-only gym?', 'Yes. The Saidabad floor is women-only, with female trainers and a private, comfortable setting above Ratnadeep Supermarket in Zahoor Bagh.'],
       ['What equipment is on the Saidabad floor?', 'You will find strength machines, free weights, cardio equipment and space for mobility and one-to-one mobility work. Personal training is available if you want a trainer beside you.'],
       ['Is EMS training available at Saidabad?', 'No. EMS training is offered at our Attapur branch only. Saidabad is a gym-only floor focused on strength, cardio and personal training.'],
-      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your free trial includes a tour of the quiet floor and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day. The floor is quietest mid-morning and early afternoon.'],
-      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial.'],
+      ['I\'m new to exercise — what happens on my first visit?', 'Most members start with no gym experience. Your ₹500 trial session includes a tour of the quiet floor and a body assessment with a female trainer, who will show you the machines, how to adjust them, and where to start. You\'ll train at your own pace — nobody is watching, and nobody judges a first day. The floor is quietest mid-morning and early afternoon.'],
+      ['I\'m recovering from injury – can I still join?', 'Yes. Many members join after injury or pregnancy. Please consult your doctor, and our trainers can modify exercises for your specific condition. Mention any concerns during your trial session.'],
       ['What if I have PCOS or thyroid conditions?', 'Our trainers build strength-first plans around PCOS and thyroid conditions, following the guidance you bring from your doctor. We focus on sensible cardio and sustainable habits rather than crash dieting. We work alongside your doctor\'s advice, never instead of it — we are trainers, not doctors, and we do not diagnose or treat conditions.'],
       ['Do you offer support for menopause symptoms?', 'We build hormone-friendly programmes around bone health, joint comfort and energy management, scaled to your age and history and built around your doctor\'s guidance where it matters.'],
-      ['What if I have diastasis recti (post‑partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial so we can guide you to safe exercises.'],
+      ['What if I have diastasis recti (post‑partum)?', 'Our trainers can adapt exercises for post-partum recovery within your doctor\'s guidance. Please mention this during your trial session so we can guide you to safe exercises.'],
       ['What should I wear/bring to my first visit?', 'Wear comfortable, breathable clothing and bring a water bottle. The gym provides all equipment. A positive attitude is the only requirement!']
     ]
   }
@@ -329,7 +329,7 @@ const enquiryModal = (branchSlug) => `
       <label>
         <span>I'm interested in</span>
         <select name="interest">
-          <option>Free trial &amp; body assessment</option>
+          <option>₹500 trial session &amp; body assessment</option>
           ${branchSlug === 'attapur' ? '<option>1+1 months offer</option><option>3+1 months offer</option>' : branchSlug === 'saidabad' ? '<option>6+1 months offer</option><option>3+1 months offer</option>' : '<option>Membership / 3 months + 1 free</option>'}
           <option>Strength &amp; conditioning</option>
           <option>PCOS, thyroid or hormonal training</option>
@@ -374,7 +374,7 @@ const headerNumbers = (branchShort) => `
     <a href="tel:+919281022896"><span>Malakpet</span>092810 22896</a>
     <a href="tel:+919849340257"><span>Attapur</span>098493 40257</a>
     <a href="tel:+919281022891"><span>Saidabad</span>092810 22891</a>
-    <a href="https://wa.me/${WA}?text=Hi%2C%20I%27d%20like%20to%20book%20a%20free%20trial%20at%20the%20${branchShort}%20branch." target="_blank" rel="noopener"><span>WhatsApp</span>98493 40257</a>
+    <a href="https://wa.me/${WA}?text=Hi%2C%20I%27d%20like%20to%20book%20a%20trial%20session%20at%20the%20${branchShort}%20branch." target="_blank" rel="noopener"><span>WhatsApp</span>98493 40257</a>
   </div>
 </div>`;
 
@@ -485,7 +485,7 @@ const footer = (branch) => `
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6.6 3.5 9 8l-2 1.6a12.5 12.5 0 0 0 6.9 6.9L15.5 14l4.5 2.4v3.1a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3.5 5.7a2 2 0 0 1 2-2.2h1.1Z"/></svg>
     Call
   </a>
-  <a href="https://wa.me/${branch.wa}?text=${encodeURIComponent(`Hi, I'd like to book a free trial at the ${branch.short} branch.`)}" target="_blank" rel="noopener">
+  <a href="https://wa.me/${branch.wa}?text=${encodeURIComponent(`Hi, I'd like to book a trial session at the ${branch.short} branch.`)}" target="_blank" rel="noopener">
     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
     WhatsApp
   </a>
@@ -500,7 +500,7 @@ function page(b) {
   const mapSrc = `https://maps.google.com/maps?q=${b.geo.lat},${b.geo.lng}&z=17&hl=en&output=embed`;
   const dirUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(b.address)}`;
   const gbpUrl = `https://www.google.com/maps/search/${encodeURIComponent('Platinum Fitness Club Women Exclusive ' + b.short + ' Hyderabad')}`;
-  const waUrl = `https://wa.me/${b.wa}?text=${encodeURIComponent(b.slug === 'attapur' ? "Hi, I saw the Attapur 1+1 Months offer. I'd like a free trial — please share plan inclusions and trial slots." : b.slug === 'saidabad' ? "Hi, I saw the Saidabad 6+1 Months offer. I'd like a free trial at Saidabad — please share plan inclusions and trial slots." : `Hi, I'd like to book a free trial at the ${b.short} branch.`)}`;
+  const waUrl = `https://wa.me/${b.wa}?text=${encodeURIComponent(b.slug === 'attapur' ? "Hi, I saw the Attapur 1+1 Months offer. I'd like a trial session — please share plan inclusions and trial slots." : b.slug === 'saidabad' ? "Hi, I saw the Saidabad 6+1 Months offer. I'd like a trial session at Saidabad — please share plan inclusions and trial slots." : `Hi, I'd like to book a trial session at the ${b.short} branch.`)}`;
 
   const sameAs = [SOCIAL.facebook, SOCIAL.instagram, ...(b.slug === 'saidabad' ? [SOCIAL.instagramSaidabad] : [])];
 
@@ -563,9 +563,9 @@ function page(b) {
         makesOffer: [
           {
             '@type': 'Offer',
-            name: 'Free trial and body assessment',
-            description: 'One complimentary trial session with a body assessment and branch walkthrough, Monday to Saturday.',
-            category: 'Trial membership',
+            name: 'Trial session and body assessment',
+            description: 'One trial session with a body assessment and branch walkthrough, Monday to Saturday. The ₹500 trial fee is adjusted towards your membership package when you join.',
+            category: 'Trial session',
             availability: 'https://schema.org/InStock'
           },
           ...(b.slug === 'saidabad'
@@ -754,7 +754,7 @@ ${header(b)}
               ${b.rating} · ${b.reviews} Google reviews
             </span>
             <span class="pill pill--live" data-hours data-open="${b.open}" data-close="${b.close}">Open · closes ${b.closeLabel}</span>
-            <span class="pill">Free trial &amp; body assessment</span>
+            <span class="pill">₹500 trial &amp; body assessment</span>
             ${b.slug === 'attapur' ? '<span class="pill">Limited offer: 1+1 months — 2 months total</span>' : b.slug === 'saidabad' ? '<span class="pill">Limited offer: 6+1 months — 7 months total</span>' : ''}
             <span class="pill">${b.members} active members</span>
           </div>
@@ -763,11 +763,11 @@ ${header(b)}
           <div class="branch-hero__actions">
             <a class="btn btn--teal" href="tel:${b.phoneRaw}">Call ${b.short} branch · ${b.phoneDisplay}</a>
             <a class="btn btn--outline-light" href="${waUrl}" target="_blank" rel="noopener">
-              WhatsApp — book my free trial
+              WhatsApp — book my ₹500 trial
               ${ico.arrow}
             </a>
           </div>
-          <p style="margin-top:10px;font-size:.85rem;opacity:.85">Free trial includes a tour and body assessment with a female trainer, Mon–Sat. We confirm your plan and inclusions in writing before you pay.</p>
+          <p style="margin-top:10px;font-size:.85rem;opacity:.85">Your ₹500 trial session includes a tour and body assessment with a female trainer, Mon–Sat — and the ₹500 is adjusted towards your package when you join. We confirm your plan and inclusions in writing before you pay.</p>
         </div>
 
         <aside class="branch-panel reveal-3d-right" aria-label="Branch details">
@@ -819,7 +819,7 @@ ${header(b)}
       </div>
       <div class="fact">
         ${ico.check}
-        <div><div class="fact__k">First visit</div><div class="fact__v">Free trial<small>With body assessment</small></div></div>
+        <div><div class="fact__k">First visit</div><div class="fact__v">₹500 trial session<small>Adjusted in your package · with body assessment</small></div></div>
       </div>
       <div class="fact">
         <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3" aria-hidden="true"><circle cx="6" cy="5.2" r="2.2"/><path d="M2 13v-1.4a4 4 0 0 1 8 0V13M11 4.2a2 2 0 0 1 0 4M12 13v-1.4a4 4 0 0 0-1.4-3"/></svg>
@@ -894,7 +894,7 @@ ${header(b)}
           <p class="eyebrow" data-reveal>Inside the branch</p>
           <h2 class="display-l section-head__title" data-reveal data-reveal-delay="1">A look at the floor <em class="serif-italic">at ${b.short}.</em></h2>
         </div>
-        <p class="section-head__aside" data-reveal data-reveal-delay="2">Real training, real women, real equipment. Come and see the floor for yourself on a free trial.</p>
+        <p class="section-head__aside" data-reveal data-reveal-delay="2">Real training, real women, real equipment. Come and see the floor for yourself with a ₹500 trial session.</p>
       </div>
       <div class="gallery">
         ${b.img.gallery
@@ -1038,7 +1038,7 @@ ${header(b)}
           <div class="num">${b.members}</div>
           <div class="lbl">Active members at ${b.short}</div>
           <div class="hr"></div>
-          <p>Most live within a short drive of the branch. Walk in for a free trial and see the floor at the time you would actually train.</p>
+          <p>Most live within a short drive of the branch. Walk in for a ₹500 trial session and see the floor at the time you would actually train.</p>
           <div class="nearby__chips" style="margin-top:18px">
             ${b.nearby.slice(0, 6).map((n) => `<span class="chip">${n}</span>`).join('')}
           </div>
