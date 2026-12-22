@@ -1166,3 +1166,12 @@ html{overflow-x:hidden}
 
 /* Paid/mobile: opening scene removed so CTAs are tappable at first paint */
 @media (max-width:980px){.opening{display:none!important}}
+
+/* 12+1 countdown */
+.offer__countdown{margin:22px auto 4px;text-align:center}
+.offer__countdown-label{font-weight:700;letter-spacing:.02em;margin:0 0 10px}
+.offer__countdown-units{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.offer__unit{min-width:72px;padding:10px 12px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25)}
+.offer__unit strong{display:block;font-size:1.5rem;line-height:1}
+.offer__unit small{font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;opacity:.85}
+.offer__countdown.is-ended .offer__countdown-units{opacity:.55}

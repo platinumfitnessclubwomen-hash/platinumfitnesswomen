@@ -329,6 +329,7 @@ const enquiryModal = (branchSlug) => `
       <label>
         <span>I'm interested in</span>
         <select name="interest">
+          <option>12+1 Months Programme (valid till 25 Dec, 25 slots)</option>
           <option>₹500 trial session &amp; body assessment</option>
           ${branchSlug === 'attapur' ? '<option>1+1 months offer</option><option>3+1 months offer</option>' : branchSlug === 'saidabad' ? '<option>6+1 months offer</option><option>3+1 months offer</option>' : '<option>Membership / 3 months + 1 free</option>'}
           <option>Strength &amp; conditioning</option>
@@ -501,6 +502,7 @@ function page(b) {
   const dirUrl = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(b.address)}`;
   const gbpUrl = `https://www.google.com/maps/search/${encodeURIComponent('Platinum Fitness Club Women Exclusive ' + b.short + ' Hyderabad')}`;
   const waUrl = `https://wa.me/${b.wa}?text=${encodeURIComponent(b.slug === 'attapur' ? "Hi, I saw the Attapur 1+1 Months offer. I'd like a trial session — please share plan inclusions and trial slots." : b.slug === 'saidabad' ? "Hi, I saw the Saidabad 6+1 Months offer. I'd like a trial session at Saidabad — please share plan inclusions and trial slots." : `Hi, I'd like to book a trial session at the ${b.short} branch.`)}`;
+  const waUrl12 = `https://wa.me/${b.wa}?text=${encodeURIComponent(`Hi, I saw the 12+1 Months Programme offer at ${b.short}. I'd like to book my slot — please share details.`)}`;
 
   const sameAs = [SOCIAL.facebook, SOCIAL.instagram, ...(b.slug === 'saidabad' ? [SOCIAL.instagramSaidabad] : [])];
 
@@ -567,6 +569,13 @@ function page(b) {
             description: 'One trial session with a body assessment and branch walkthrough, Monday to Saturday. The ₹500 trial fee is adjusted towards your membership package when you join.',
             category: 'Trial session',
             availability: 'https://schema.org/InStock'
+          },
+          {
+            '@type': 'Offer',
+            name: '12 months + 1 month free programme',
+            description: '12+1 months programme at all branches: twelve months of membership plus one month free. Valid till 25 December only, limited to 25 slots per branch, subject to seats available.',
+            category: 'Membership programme',
+            availability: 'https://schema.org/LimitedAvailability'
           },
           ...(b.slug === 'saidabad'
             ? [
@@ -935,7 +944,25 @@ ${header(b)}
           <a class="btn btn--light offer__btn" href="${waUrl}" target="_blank" rel="noopener">Book 3 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
       </div>
-      <p class="offer__note">Seats are limited and confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
+      <div class="offer__countdown" data-countdown="2026-12-25T23:59:59+05:30" role="timer" aria-label="Offer valid till 25th December, 25 slots only">
+        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 25th Dec only &middot; Only 25 slots</p>
+        <div class="offer__countdown-units">
+          <span class="offer__unit"><strong data-cd="d">--</strong><small>Days</small></span>
+          <span class="offer__unit"><strong data-cd="h">--</strong><small>Hours</small></span>
+          <span class="offer__unit"><strong data-cd="m">--</strong><small>Mins</small></span>
+          <span class="offer__unit"><strong data-cd="s">--</strong><small>Secs</small></span>
+        </div>
+      </div>
+        <article class="offer__card" data-tilt="5" data-reveal data-reveal-delay="2" style="border:2px solid var(--teal, #0e7c86)">
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">12 + 1 months</h3>
+            <span class="pill" style="background:#e63946;color:#fff;border-color:#e63946">25 slots only</span>
+          </div>
+          <p class="offer__card-total">13 months total</p>
+          <p class="offer__card-detail">Twelve months of membership plus one month free — our longest programme, for women ready for a full year of training. Valid till 25th December only, only 25 slots per branch.</p>
+          <a class="btn btn--light offer__btn" href="${waUrl12}" target="_blank" rel="noopener">Book 12 + 1 on WhatsApp ${ico.arrow}</a>
+        </article>
+      <p class="offer__note">12+1 offer valid till 25th December only — only 25 slots at Saidabad, confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
     </div>
   </section>`
       : b.slug === 'attapur'
@@ -963,7 +990,25 @@ ${header(b)}
           <a class="btn btn--light offer__btn" href="${waUrl}" target="_blank" rel="noopener">Book 3 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
       </div>
-      <p class="offer__note">Subject to seats available. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
+      <div class="offer__countdown" data-countdown="2026-12-25T23:59:59+05:30" role="timer" aria-label="Offer valid till 25th December, 25 slots only">
+        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 25th Dec only &middot; Only 25 slots</p>
+        <div class="offer__countdown-units">
+          <span class="offer__unit"><strong data-cd="d">--</strong><small>Days</small></span>
+          <span class="offer__unit"><strong data-cd="h">--</strong><small>Hours</small></span>
+          <span class="offer__unit"><strong data-cd="m">--</strong><small>Mins</small></span>
+          <span class="offer__unit"><strong data-cd="s">--</strong><small>Secs</small></span>
+        </div>
+      </div>
+        <article class="offer__card" data-tilt="5" data-reveal data-reveal-delay="2" style="border:2px solid var(--teal, #0e7c86)">
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">12 + 1 months</h3>
+            <span class="pill" style="background:#e63946;color:#fff;border-color:#e63946">25 slots only</span>
+          </div>
+          <p class="offer__card-total">13 months total</p>
+          <p class="offer__card-detail">Twelve months of membership plus one month free — our longest programme, for women ready for a full year of training. Valid till 25th December only, only 25 slots per branch.</p>
+          <a class="btn btn--light offer__btn" href="${waUrl12}" target="_blank" rel="noopener">Book 12 + 1 on WhatsApp ${ico.arrow}</a>
+        </article>
+      <p class="offer__note">12+1 offer valid till 25th December only — only 25 slots at Attapur, confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
     </div>
   </section>`
       : `<section class="section section--tight offer grain">
@@ -974,6 +1019,28 @@ ${header(b)}
         <p class="offer__note">The current offer for new members at ${b.short}, subject to seats available. Message the branch for the plan sheet and we will confirm your inclusions in writing.</p>
       </div>
       <a class="btn btn--light" href="${waUrl}" target="_blank" rel="noopener" data-reveal data-reveal-delay="2">Ask about 3+1 ${ico.arrow}</a>
+    </div>
+    <div class="wrap" style="margin-top:36px">
+      <div class="offer__countdown" data-countdown="2026-12-25T23:59:59+05:30" role="timer" aria-label="12 plus 1 months programme valid till 25th December, 25 slots only">
+        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 25th Dec only &middot; Only 25 slots</p>
+        <div class="offer__countdown-units">
+          <span class="offer__unit"><strong data-cd="d">--</strong><small>Days</small></span>
+          <span class="offer__unit"><strong data-cd="h">--</strong><small>Hours</small></span>
+          <span class="offer__unit"><strong data-cd="m">--</strong><small>Mins</small></span>
+          <span class="offer__unit"><strong data-cd="s">--</strong><small>Secs</small></span>
+        </div>
+      </div>
+      <div class="offer__plans" style="margin-top:20px">
+        <article class="offer__card" data-tilt="5" data-reveal>
+          <div class="offer__card-head">
+            <h3 class="offer__card-name">12 + 1 months</h3>
+            <span class="pill" style="background:#e63946;color:#fff;border-color:#e63946">25 slots only</span>
+          </div>
+          <p class="offer__card-total">13 months total</p>
+          <p class="offer__card-detail">Twelve months of membership plus one month free at Malakpet. Valid till 25th December only — only 25 slots, confirmed first-come.</p>
+          <a class="btn btn--light offer__btn" href="${waUrl12}" target="_blank" rel="noopener">Book 12 + 1 on WhatsApp ${ico.arrow}</a>
+        </article>
+      </div>
     </div>
   </section>`
   }
@@ -1163,7 +1230,7 @@ ${footer(b)}
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg></button>
 ${enquiryModal(b.slug)}
 ${openingScene()}
-<script src="assets/js/main.js?v=6" defer></script>
+<script src="assets/js/main.js?v=7" defer></script>
 </body>
 </html>`;
 }

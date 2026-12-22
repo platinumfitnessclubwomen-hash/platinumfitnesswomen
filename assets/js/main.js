@@ -52,6 +52,42 @@
     if (e.key === 'Escape' && document.body.classList.contains('menu-open')) closeMenu();
   });
 
+  /* ---------- Offer countdown (daily timer to 25 Dec 2026 IST) ---------- */
+  (function () {
+    var boxes = document.querySelectorAll('[data-countdown]');
+    if (!boxes.length) return;
+    function pad(n) { return (n < 10 ? '0' : '') + n; }
+    function tick() {
+      boxes.forEach(function (box) {
+        var target = new Date(box.getAttribute('data-countdown')).getTime();
+        var diff = target - Date.now();
+        var els = {
+          d: box.querySelector('[data-cd="d"]'),
+          h: box.querySelector('[data-cd="h"]'),
+          m: box.querySelector('[data-cd="m"]'),
+          s: box.querySelector('[data-cd="s"]')
+        };
+        if (diff <= 0) {
+          box.classList.add('is-ended');
+          if (els.d) els.d.textContent = '0';
+          if (els.h) els.h.textContent = '00';
+          if (els.m) els.m.textContent = '00';
+          if (els.s) els.s.textContent = '00';
+          var lab = box.querySelector('.offer__countdown-label');
+          if (lab) lab.textContent = 'Offer ended on 25th December';
+          return;
+        }
+        var sec = Math.floor(diff / 1000);
+        if (els.d) els.d.textContent = Math.floor(sec / 86400);
+        if (els.h) els.h.textContent = pad(Math.floor(sec % 86400 / 3600));
+        if (els.m) els.m.textContent = pad(Math.floor(sec % 3600 / 60));
+        if (els.s) els.s.textContent = pad(sec % 60);
+      });
+    }
+    tick();
+    setInterval(tick, 1000);
+  })();
+
   /* ---------- Reveal on scroll ---------- */
   var revealEls = document.querySelectorAll('[data-reveal]');
   if (revealEls.length) {
