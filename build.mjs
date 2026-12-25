@@ -38,10 +38,21 @@ const photo = (name) => `assets/img/src/${name}.jpg`;
 
 /* Intrinsic dimensions (post-compression) for CLS-safe lazy images */
 const IMG_DIMS = {
-  'w-bike': [1067, 1600], 'w-cardio': [1200, 799], 'w-class1': [1600, 1067], 'w-class2': [1600, 1067],
-  'w-group': [1200, 800], 'w-incl': [1067, 1600], 'w-latpull': [1067, 1600], 'w-lift': [1067, 1600],
-  'w-pair': [1067, 1600], 'w-power': [1200, 675], 'w-senior1': [1200, 800], 'w-senior2': [1054, 1600],
-  'w-trainer': [1067, 1600], 'w-trainer2': [1400, 935], 'w-weights': [1067, 1600]
+  'w-bike': [1067, 1600],
+  'w-cardio': [1200, 799],
+  'w-class1': [1200, 800],
+  'w-class2': [1200, 800],
+  'w-group': [1200, 800],
+  'w-incl': [1067, 1600],
+  'w-latpull': [1067, 1600],
+  'w-lift': [1067, 1600],
+  'w-pair': [1067, 1600],
+  'w-power': [1200, 675],
+  'w-senior1': [1200, 800],
+  'w-senior2': [1054, 1600],
+  'w-trainer': [1067, 1600],
+  'w-trainer2': [1200, 801],
+  'w-weights': [1067, 1600]
 };
 const dimsFor = (p) => IMG_DIMS[String(p).split('/').pop().replace(/\.jpg$/, '')] || [1600, 1067];
 
@@ -232,7 +243,7 @@ const branches = [
       gallery: ['w-cardio', 'w-bike', 'w-incl']
     },
     title: "Women's Gym in Saidabad, Hyderabad | Gym-Only | Platinum",
-    meta: 'Women-only gym in Saidabad above Ratnadeep, Zahoor Bagh. 4.9 from 54 Google reviews. Strength, cardio & personal training; no group classes. Try a free session.',
+    meta: 'Women-only gym in Saidabad above Ratnadeep, Zahoor Bagh. 4.9 from 54 Google reviews. Strength, cardio & personal training; no group classes. ₹500 trial session, adjusted in your package.',
     rating: '4.9',
     reviews: '54',
     members: '500+',
