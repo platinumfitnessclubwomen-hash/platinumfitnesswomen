@@ -90,8 +90,9 @@
 
   /* ---------- Reveal on scroll ---------- */
   var revealEls = document.querySelectorAll('[data-reveal]');
+  var isMobileReveal = window.matchMedia && window.matchMedia('(max-width: 900px)').matches;
   if (revealEls.length) {
-    if (reduceMotion || !('IntersectionObserver' in window)) {
+    if (reduceMotion || isMobileReveal || !('IntersectionObserver' in window)) {
       revealEls.forEach(function (el) { el.classList.add('is-in'); });
     } else {
       var io = new IntersectionObserver(function (entries) {
@@ -217,7 +218,8 @@
   updateProgress();
 
   /* ---------- Gallery: gentle scroll parallax + lightbox ---------- */
-  var galleryImgs = Array.prototype.slice.call(document.querySelectorAll('.gallery__img,.story__photo,.studio__photo,.experience__photo'));
+  var smallScreen = window.matchMedia && window.matchMedia('(max-width: 900px)').matches;
+  var galleryImgs = smallScreen ? [] : Array.prototype.slice.call(document.querySelectorAll('.gallery__img,.story__photo,.studio__photo,.experience__photo'));
   if (galleryImgs.length && !reduceMotion) {
     var galleryRaf = null;
     var moveGallery = function () {
@@ -378,17 +380,7 @@
       });
       el.addEventListener('mouseleave', function () { el.classList.remove('tilt-active'); el.style.transform = ''; });
     });
-    var glow = document.createElement('div');
-    glow.className = 'glow-cursor';
-    glow.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(glow);
-    var gx = window.innerWidth / 2, gy = window.innerHeight / 2, gtx = gx, gty = gy;
-    document.addEventListener('mousemove', function (e) { gtx = e.clientX; gty = e.clientY; });
-    (function glowLoop() {
-      gx += (gtx - gx) * 0.12; gy += (gty - gy) * 0.12;
-      glow.style.transform = 'translate(' + (gx - 210) + 'px,' + (gy - 210) + 'px)';
-      window.requestAnimationFrame(glowLoop);
-    })();
+
   }
 
   /* ---------- Animated counters ---------- */

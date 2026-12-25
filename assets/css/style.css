@@ -869,6 +869,11 @@ html.js [data-reveal-delay="4"]{transition-delay:.32s}
   .hero__photo,.branch-hero__photo{transform:none;filter:grayscale(.12) contrast(1.02) brightness(.74);opacity:.48}
   .hero__glow,.spin-badge,.glow-cursor{display:none !important}
   .gallery{grid-template-rows:repeat(2,220px)}
+  html.js [data-reveal],html.js .reveal-3d-left[data-reveal],html.js .reveal-3d-right[data-reveal]{transform:none}
+  [data-tilt]{transform:none !important;will-change:auto}
+  [data-tilt]::after{display:none}
+  .enquiry__backdrop{backdrop-filter:none}
+  .hero__arches{display:none}
 }
 
 /* ---------- Enquiry popup ---------- */
