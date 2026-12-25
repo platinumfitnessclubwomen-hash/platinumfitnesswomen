@@ -432,21 +432,22 @@
   if (opening) {
     var seenOpening = false;
     try { seenOpening = window.sessionStorage.getItem('pf-opening') === '1'; } catch (err) {}
-    if (seenOpening) {
+    var isSmall = window.matchMedia && window.matchMedia('(max-width: 900px)').matches;
+    if (seenOpening || isSmall) {
       opening.remove();
     } else {
       var finishOpening = function () {
         if (!opening || opening.classList.contains('is-done')) return;
         opening.classList.add('is-done');
         try { window.sessionStorage.setItem('pf-opening', '1'); } catch (err) {}
-        window.setTimeout(function () { if (opening && opening.remove) opening.remove(); }, 750);
+        window.setTimeout(function () { if (opening && opening.remove) opening.remove(); }, 450);
       };
       var skipOpening = opening.querySelector('.opening__skip');
       if (skipOpening) skipOpening.addEventListener('click', finishOpening);
       opening.addEventListener('click', function (e) {
         if (e.target === opening) finishOpening();
       });
-      window.setTimeout(finishOpening, reduceMotion ? 300 : 1200);
+      window.setTimeout(finishOpening, reduceMotion ? 200 : 900);
     }
   }
 })();

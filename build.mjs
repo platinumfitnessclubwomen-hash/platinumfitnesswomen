@@ -38,9 +38,9 @@ const photo = (name) => `assets/img/src/${name}.jpg`;
 
 /* Intrinsic dimensions (post-compression) for CLS-safe lazy images */
 const IMG_DIMS = {
-  'w-bike': [1067, 1600], 'w-cardio': [1400, 933], 'w-class1': [1600, 1067], 'w-class2': [1600, 1067],
-  'w-group': [1600, 1067], 'w-incl': [1067, 1600], 'w-latpull': [1067, 1600], 'w-lift': [1067, 1600],
-  'w-pair': [1067, 1600], 'w-power': [1400, 788], 'w-senior1': [1200, 800], 'w-senior2': [1054, 1600],
+  'w-bike': [1067, 1600], 'w-cardio': [1200, 799], 'w-class1': [1600, 1067], 'w-class2': [1600, 1067],
+  'w-group': [1200, 800], 'w-incl': [1067, 1600], 'w-latpull': [1067, 1600], 'w-lift': [1067, 1600],
+  'w-pair': [1067, 1600], 'w-power': [1200, 675], 'w-senior1': [1200, 800], 'w-senior2': [1054, 1600],
   'w-trainer': [1067, 1600], 'w-trainer2': [1400, 935], 'w-weights': [1067, 1600]
 };
 const dimsFor = (p) => IMG_DIMS[String(p).split('/').pop().replace(/\.jpg$/, '')] || [1600, 1067];
@@ -308,7 +308,7 @@ const enquiryModal = (branchSlug) => `
   <div class="enquiry__panel" role="dialog" aria-modal="true" aria-labelledby="enquiry-title" aria-describedby="enquiry-desc">
     <button class="enquiry__close" type="button" data-enquiry-close aria-label="Close enquiry form">&times;</button>
     <div class="enquiry__head">
-      <img class="enquiry__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="180" height="46">
+      <img class="enquiry__logo" src="assets/img/logo-web.webp" alt="Platinum Fitness Club Women Exclusive - women-only gym Hyderabad" width="180" height="46" loading="lazy" decoding="async">
       <p class="eyebrow">Women-only · Hyderabad</p>
       <h2 class="display-m" id="enquiry-title">We're here to help</h2>
       <p id="enquiry-desc">Tell us what you need. Your answers open in WhatsApp to 98493 40257, ready to send.</p>
@@ -357,11 +357,11 @@ const enquiryModal = (branchSlug) => `
 const openingScene = () => `
 <div class="opening" id="opening">
   <div class="opening__side opening__side--dark">
-    <img class="opening__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club" width="420" height="190">
+    <img class="opening__logo" src="assets/img/logo-web.webp" alt="Platinum Fitness Club Women Exclusive logo" width="420" height="190" loading="eager" decoding="async">
     <span class="opening__label">Platinum Fitness Club</span>
   </div>
   <div class="opening__side opening__side--cream">
-    <img class="opening__logo" src="assets/img/src/stronger-every-day.png" alt="Stronger Every Day" width="420" height="241">
+    <img class="opening__logo" src="assets/img/stronger-every-day.webp" alt="Stronger Every Day - Platinum Fitness Club women-only gym" width="420" height="241" loading="eager" decoding="async">
     <span class="opening__label">Stronger Every Day</span>
   </div>
   <div class="opening__rule" aria-hidden="true"></div>
@@ -385,9 +385,9 @@ const header = (branch) => `
   ${headerNumbers(branch.short)}
   <div class="wrap header__inner">
     <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive — home">
-      <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
+      <img class="brand__logo" src="assets/img/logo-web.webp" alt="Platinum Fitness Club Women Exclusive - women-only gym in Hyderabad" width="200" height="52" loading="eager" decoding="async">
       <span class="brand__divider" aria-hidden="true"></span>
-      <img class="brand__logo brand__logo--second" src="assets/img/src/stronger-every-day.png" alt="Stronger Every Day" width="150" height="86">
+      <img class="brand__logo brand__logo--second" src="assets/img/stronger-every-day.webp" alt="Stronger Every Day - Platinum Fitness Club Hyderabad" width="150" height="86" loading="eager" decoding="async">
     </a>
     <nav class="nav" aria-label="Primary">
       <a class="nav__link" href="./">Home</a>
@@ -417,7 +417,7 @@ const header = (branch) => `
     <a class="drawer__link" href="./#membership"><span>05</span>Membership</a>
   </nav>
   <div class="drawer__brand">
-    <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="190" height="48">
+    <img class="brand__logo" src="assets/img/logo-web.webp" alt="Platinum Fitness Club Women Exclusive logo" width="190" height="48" loading="lazy" decoding="async">
   </div>
   <div class="drawer__foot">
     <p class="micro" style="color:var(--muted-light)">${branch.short} · Women-only</p>
@@ -431,7 +431,7 @@ const footer = (branch) => `
     <div class="footer__grid">
       <div class="footer__brand">
         <a class="brand" href="./" aria-label="Platinum Fitness Club Women Exclusive — home">
-          <img class="brand__logo brand__logo--footer" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive" width="200" height="52">
+          <img class="brand__logo brand__logo--footer" src="assets/img/logo-web.webp" alt="Platinum Fitness Club Women Exclusive - women-only gym in Hyderabad" width="200" height="52" loading="eager" decoding="async">
         </a>
         <p class="footer__blurb">A women-only fitness club in Hyderabad. Three branches, female trainers, and programmes built around real women's bodies and schedules.</p>
         <div class="footer__social">
@@ -661,7 +661,7 @@ function page(b) {
 <meta name="geo.placename" content="${b.locality}, Hyderabad">
 <meta name="geo.position" content="${b.geo.lat};${b.geo.lng}">
 <meta name="ICBM" content="${b.geo.lat}, ${b.geo.lng}">
-<link rel="preload" as="image" href="${b.img.hero}" fetchpriority="high">
+<link rel="preload" as="image" href="${b.img.hero.replace('assets/img/src/','assets/img/').replace('.jpg','.webp')}" type="image/webp" fetchpriority="high">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="${BRAND}">
@@ -685,7 +685,7 @@ function page(b) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/style.css?v=9">
+<link rel="stylesheet" href="assets/css/style.css?v=10">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 ${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
@@ -703,7 +703,7 @@ ${header(b)}
 <main id="main">
 
   <section class="branch-hero grain" data-word="${b.short}">
-    <div class="branch-hero__photo" style="background-image:url('${b.img.hero}')" aria-hidden="true"></div>
+    <img class="branch-hero__photo" src="${b.img.hero.replace('assets/img/src/','assets/img/').replace('.jpg','.webp')}" alt="Women-only gym at Platinum Fitness Club ${b.short} branch Hyderabad - strength training and cardio for women" width="1200" height="800" fetchpriority="high" decoding="async">
     <div class="hero__glow" aria-hidden="true"></div>
     <div class="spin-badge" aria-hidden="true"><svg viewBox="0 0 120 120"><defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#circ">Women Only · Hyderabad · Stronger Every Day · </textPath></text><circle cx="60" cy="60" r="5" fill="#B76E79"/></svg></div>
     <div class="wrap branch-hero__inner">
@@ -746,7 +746,7 @@ ${header(b)}
 
         <aside class="branch-panel reveal-3d-right" aria-label="Branch details">
           <div class="branch-panel__brand">
-            <img class="brand__logo" src="assets/img/src/logo-web.png" alt="Platinum Fitness Club Women Exclusive — ${b.short}" width="180" height="46">
+            <img class="brand__logo" src="assets/img/logo-web.webp" alt="Platinum Fitness Club Women Exclusive - women-only gym ${b.short} Hyderabad" width="180" height="46" loading="lazy" decoding="async">
             <span class="micro">${b.short} branch</span>
           </div>
           <dl style="margin:0">
@@ -820,7 +820,7 @@ ${header(b)}
         </div>
       </div>
       <div class="story__art reveal-3d-left" data-reveal data-reveal-delay="2">
-        <img class="story__photo" src="${b.img.story}" alt="Women training at the ${b.short} branch" width="${dimsFor(b.img.story)[0]}" height="${dimsFor(b.img.story)[1]}" loading="lazy" decoding="async">
+        <img class="story__photo" src="${b.img.story.replace('assets/img/src/','assets/img/').replace('.jpg','.webp')}" alt="Women strength training at Platinum Fitness Club women-only gym ${b.short} Hyderabad" width="${dimsFor(b.img.story)[0]}" height="${dimsFor(b.img.story)[1]}" loading="lazy" decoding="async">
         <div class="story__frame" aria-hidden="true"></div>
         <span class="story__monogram" aria-hidden="true">${b.initials}</span>
         <div class="story__caption">
@@ -844,7 +844,7 @@ ${header(b)}
         ${b.programmes
           .map(
             (p, i) => `<article class="program program--wide program--photo" data-tilt="6" data-reveal data-reveal-delay="${i % 2}">
-          <div class="program__bg" style="background-image:url('${photo(b.img.work[i])}')" aria-hidden="true"></div>
+          <div class="program__bg" style="background-image:url('${photo(b.img.work[i]).replace('assets/img/src/','assets/img/').replace('.jpg','.webp')}')" aria-hidden="true"></div>
           <div class="program__body">
             <div class="program__top">
               <span class="program__no">0${i + 1}</span>
@@ -874,7 +874,7 @@ ${header(b)}
         ${b.img.gallery
           .map(
             (g, i) => `<figure class="gallery__item gallery__item--${i + 1}" data-tilt="3" data-reveal data-reveal-delay="${i}">
-          <img class="gallery__img" src="${photo(g)}" alt="Women training at Platinum ${b.short}" width="${dimsFor(g)[0]}" height="${dimsFor(g)[1]}" loading="lazy" decoding="async">
+          <img class="gallery__img" src="${photo(g).replace('assets/img/src/','assets/img/').replace('.jpg','.webp')}" alt="${['Women strength workout at ladies gym in ' + b.short + ' Hyderabad','Female personal trainer coaching women at Platinum Fitness Club ' + b.short,'Women-only gym floor and equipment at Platinum ' + b.short + ' Hyderabad'][i] || ('Women training at Platinum Fitness Club ' + b.short + ' women-only gym Hyderabad')}" width="${dimsFor(g)[0]}" height="${dimsFor(g)[1]}" loading="lazy" decoding="async">
           <figcaption><span class="micro">0${i + 1} · ${b.short}</span><span>${['The strength floor', 'Trained by women', 'A floor that is yours'][i]}</span></figcaption>
         </figure>`
           )
@@ -1140,7 +1140,7 @@ ${header(b)}
   </section>
 
   <section class="section section--tight cta-band grain">
-    <div class="cta-band__photo" style="background-image:url('${b.img.hero}')" aria-hidden="true"></div>
+    <div class="cta-band__photo" style="background-image:url('${b.img.hero.replace('assets/img/src/','assets/img/').replace('.jpg','.webp')}')" aria-hidden="true"></div>
     <div class="cta-band__arches" aria-hidden="true">
       <svg width="100%" height="100%" viewBox="0 0 1400 500" preserveAspectRatio="xMidYMid slice" fill="none">
         <g stroke="#FBF5F2" stroke-opacity=".5">
@@ -1181,7 +1181,7 @@ ${footer(b)}
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg></button>
 ${enquiryModal(b.slug)}
 ${openingScene()}
-<script src="assets/js/main.js?v=7" defer></script>
+<script src="assets/js/main.js?v=8" defer></script>
 </body>
 </html>`;
 }
