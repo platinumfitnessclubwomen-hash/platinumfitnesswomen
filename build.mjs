@@ -696,7 +696,7 @@ function page(b) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet"></noscript>
-<link rel="stylesheet" href="assets/css/style.css?v=11">
+<link rel="stylesheet" href="assets/css/style.css?v=12">
 <script>document.documentElement.classList.add('js');</script>
 <script type="application/ld+json">
 ${JSON.stringify(schema, (k, v) => (v === undefined ? undefined : v), 2)}
@@ -1192,6 +1192,16 @@ ${footer(b)}
 <button class="to-top" type="button" aria-label="Back to top"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M8 13V3M4 7l4-4 4 4"/></svg></button>
 ${enquiryModal(b.slug)}
 ${openingScene()}
+<div class="lead-float" aria-label="Quick contact">
+  <a class="lead-float__btn lead-float__btn--call" href="tel:${b.phoneRaw}" aria-label="Call ${b.short} branch">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.6 3.5 9 8l-2 1.6a12.5 12.5 0 0 0 6.9 6.9L15.5 14l4.5 2.4v3.1a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 3.5 5.7a2 2 0 0 1 2-2.2h1.1Z"/></svg>
+    Call ${b.short}
+  </a>
+  <a class="lead-float__btn lead-float__btn--wa" href="https://wa.me/${b.wa}?text=${encodeURIComponent(`Hi, I'd like to book a ₹500 trial session at the ${b.short} branch.`)}" target="_blank" rel="noopener" aria-label="WhatsApp ${b.short} branch">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Z"/></svg>
+    WhatsApp
+  </a>
+</div>
 <script src="assets/js/main.js?v=9" defer></script>
 </body>
 </html>`;

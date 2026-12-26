@@ -1178,6 +1178,24 @@ html{overflow-x:hidden}
 /* Paid/mobile: opening scene removed so CTAs are tappable at first paint */
 @media (max-width:980px){.opening{display:none!important}}
 
+/* Lead-first contact: desktop floating Call + WhatsApp, mobile uses .mobile-cta */
+.hero__quicklink{margin:14px 0 0;font-size:.78rem;letter-spacing:.06em;opacity:.82}
+.hero__quicklink a{color:var(--teal-bright);text-decoration:underline;text-underline-offset:3px}
+.lead-float{display:none;position:fixed;right:20px;bottom:24px;z-index:96;gap:10px;align-items:center}
+.lead-float__btn{display:inline-flex;align-items:center;gap:9px;min-height:48px;padding:0 18px;border-radius:999px;font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;box-shadow:0 16px 40px -12px rgba(22,15,26,.55);transition:transform .25s var(--ease),box-shadow .25s var(--ease)}
+.lead-float__btn:hover{transform:translateY(-3px)}
+.lead-float__btn svg{width:18px;height:18px;flex:none}
+.lead-float__btn--call{background:var(--ink);color:var(--cream);border:1px solid rgba(251,245,242,.28)}
+.lead-float__btn--wa{background:var(--teal);color:#fff;border:1px solid rgba(255,255,255,.2)}
+@media (min-width:1094px){
+  .lead-float{display:flex}
+  .to-top{bottom:88px}
+}
+@media (max-width:640px){
+  .hero__actions .btn{font-size:.68rem;letter-spacing:.02em}
+  .hero__quicklink{font-size:.72rem}
+}
+
 /* 12+1 countdown */
 .offer__countdown{margin:22px auto 4px;text-align:center}
 .offer__countdown-label{font-weight:700;letter-spacing:.02em;margin:0 0 10px}
