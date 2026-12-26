@@ -340,7 +340,7 @@ const enquiryModal = (branchSlug) => `
       <label>
         <span>I'm interested in</span>
         <select name="interest">
-          <option>12+1 Months Programme (valid till 25 Dec, 25 slots)</option>
+          <option>12+1 Months Programme (valid till 31 Dec, 25 slots)</option>
           <option>₹500 trial session &amp; body assessment</option>
           <option>45% OFF on actual price</option>
           <option>Strength &amp; conditioning</option>
@@ -585,7 +585,7 @@ function page(b) {
           {
             '@type': 'Offer',
             name: '12 months + 1 month free programme',
-            description: '12+1 months programme at all branches: twelve months of membership plus one month free. Valid till 25 December only, limited to 25 slots per branch, subject to seats available.',
+            description: '12+1 months programme at all branches: twelve months of membership plus one month free. Valid till 31 December only, limited to 25 slots per branch, subject to seats available.',
             category: 'Membership programme',
             availability: 'https://schema.org/LimitedAvailability'
           },
@@ -918,12 +918,12 @@ ${header(b)}
             <span class="pill" style="background:#e63946;color:#fff;border-color:#e63946">25 slots only</span>
           </div>
           <p class="offer__card-total">13 months total</p>
-          <p class="offer__card-detail">Twelve months of membership plus one month free — our longest programme, for women ready for a full year of training at Saidabad. Valid till 25th December only, only 25 slots.</p>
+          <p class="offer__card-detail">Twelve months of membership plus one month free — our longest programme, for women ready for a full year of training at Saidabad. Valid till 31st December only, only 25 slots.</p>
           <a class="btn btn--light offer__btn" href="${waUrl12}" target="_blank" rel="noopener">Book 12 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
       </div>
-      <div class="offer__countdown" data-countdown="2026-12-25T23:59:59+05:30" role="timer" aria-label="12 plus 1 months programme valid till 25th December, 25 slots only at Saidabad">
-        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 25th Dec only &middot; Only 25 slots</p>
+      <div class="offer__countdown" data-countdown="2026-12-31T23:59:59+05:30" role="timer" aria-label="12 plus 1 months programme valid till 31st December, 25 slots only at Saidabad">
+        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 31st Dec only &middot; Only 25 slots</p>
         <div class="offer__countdown-units">
           <span class="offer__unit"><strong data-cd="d">--</strong><small>Days</small></span>
           <span class="offer__unit"><strong data-cd="h">--</strong><small>Hours</small></span>
@@ -931,7 +931,7 @@ ${header(b)}
           <span class="offer__unit"><strong data-cd="s">--</strong><small>Secs</small></span>
         </div>
       </div>
-      <p class="offer__note">12+1 offer valid till 25th December only — only 25 slots at Saidabad, confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
+      <p class="offer__note">12+1 offer valid till 31st December only — only 25 slots at Saidabad, confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
     </div>
   </section>`
       : b.slug === 'attapur'
@@ -957,12 +957,12 @@ ${header(b)}
             <span class="pill" style="background:#e63946;color:#fff;border-color:#e63946">25 slots only</span>
           </div>
           <p class="offer__card-total">13 months total</p>
-          <p class="offer__card-detail">Twelve months of membership plus one month free — our longest programme, for women ready for a full year of training at Attapur. Valid till 25th December only, only 25 slots.</p>
+          <p class="offer__card-detail">Twelve months of membership plus one month free — our longest programme, for women ready for a full year of training at Attapur. Valid till 31st December only, only 25 slots.</p>
           <a class="btn btn--light offer__btn" href="${waUrl12}" target="_blank" rel="noopener">Book 12 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
       </div>
-      <div class="offer__countdown" data-countdown="2026-12-25T23:59:59+05:30" role="timer" aria-label="12 plus 1 months programme valid till 25th December, 25 slots only at Attapur">
-        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 25th Dec only &middot; Only 25 slots</p>
+      <div class="offer__countdown" data-countdown="2026-12-31T23:59:59+05:30" role="timer" aria-label="12 plus 1 months programme valid till 31st December, 25 slots only at Attapur">
+        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 31st Dec only &middot; Only 25 slots</p>
         <div class="offer__countdown-units">
           <span class="offer__unit"><strong data-cd="d">--</strong><small>Days</small></span>
           <span class="offer__unit"><strong data-cd="h">--</strong><small>Hours</small></span>
@@ -970,7 +970,7 @@ ${header(b)}
           <span class="offer__unit"><strong data-cd="s">--</strong><small>Secs</small></span>
         </div>
       </div>
-      <p class="offer__note">12+1 offer valid till 25th December only — only 25 slots at Attapur, confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
+      <p class="offer__note">12+1 offer valid till 31st December only — only 25 slots at Attapur, confirmed first-come. Message the branch to check availability; we confirm your plan and inclusions in writing before you pay.</p>
     </div>
   </section>`
       : `<section class="section section--tight offer grain">
@@ -983,8 +983,8 @@ ${header(b)}
       <a class="btn btn--light" href="${waUrl45}" target="_blank" rel="noopener" data-reveal data-reveal-delay="2">Claim 45% OFF ${ico.arrow}</a>
     </div>
     <div class="wrap" style="margin-top:36px">
-      <div class="offer__countdown" data-countdown="2026-12-25T23:59:59+05:30" role="timer" aria-label="12 plus 1 months programme valid till 25th December, 25 slots only">
-        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 25th Dec only &middot; Only 25 slots</p>
+      <div class="offer__countdown" data-countdown="2026-12-31T23:59:59+05:30" role="timer" aria-label="12 plus 1 months programme valid till 31st December, 25 slots only">
+        <p class="offer__countdown-label">12+1 Months Programme &middot; Valid till 31st Dec only &middot; Only 25 slots</p>
         <div class="offer__countdown-units">
           <span class="offer__unit"><strong data-cd="d">--</strong><small>Days</small></span>
           <span class="offer__unit"><strong data-cd="h">--</strong><small>Hours</small></span>
@@ -999,7 +999,7 @@ ${header(b)}
             <span class="pill" style="background:#e63946;color:#fff;border-color:#e63946">25 slots only</span>
           </div>
           <p class="offer__card-total">13 months total</p>
-          <p class="offer__card-detail">Twelve months of membership plus one month free at Malakpet. Valid till 25th December only — only 25 slots, confirmed first-come.</p>
+          <p class="offer__card-detail">Twelve months of membership plus one month free at Malakpet. Valid till 31st December only — only 25 slots, confirmed first-come.</p>
           <a class="btn btn--light offer__btn" href="${waUrl12}" target="_blank" rel="noopener">Book 12 + 1 on WhatsApp ${ico.arrow}</a>
         </article>
       </div>

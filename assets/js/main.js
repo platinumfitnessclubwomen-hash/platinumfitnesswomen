@@ -52,7 +52,7 @@
     if (e.key === 'Escape' && document.body.classList.contains('menu-open')) closeMenu();
   });
 
-  /* ---------- Offer countdown (daily timer to 25 Dec 2026 IST) ---------- */
+  /* ---------- Offer countdown (daily timer to 31 Dec 2026 IST) ---------- */
   (function () {
     var boxes = document.querySelectorAll('[data-countdown]');
     if (!boxes.length) return;
@@ -74,7 +74,7 @@
           if (els.m) els.m.textContent = '00';
           if (els.s) els.s.textContent = '00';
           var lab = box.querySelector('.offer__countdown-label');
-          if (lab) lab.textContent = 'Offer ended on 25th December';
+          if (lab) lab.textContent = 'Offer ended on 31st December';
           return;
         }
         var sec = Math.floor(diff / 1000);
